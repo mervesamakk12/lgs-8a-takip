@@ -1,8 +1,8 @@
 {
   "className": "8-A",
-  "currentTopic": "Üslü İfadeler İlk 50 soru",
-  "currentDate": "2026-10-26",
-  "updatedAt": 1793123097781,
+  "currentTopic": "Karekök Muba test",
+  "currentDate": "2026-12-02",
+  "updatedAt": 1796309363187,
   "students": [
     {
       "id": "no_94",
@@ -12,8 +12,8 @@
       "p1Phone": "05425722000",
       "p2Name": "",
       "p2Phone": "",
-      "score": 10,
-      "streak": 1,
+      "score": 40,
+      "streak": 2,
       "extraSources": [],
       "exam1": {
         "rank": 11,
@@ -71,8 +71,8 @@
       "p1Phone": "05469044408",
       "p2Name": "SELMA YABATU (Anne)",
       "p2Phone": "05439044434",
-      "score": 25,
-      "streak": 2,
+      "score": 55,
+      "streak": 4,
       "extraSources": [],
       "exam1": {
         "rank": 4,
@@ -173,8 +173,8 @@
       "p1Phone": "05439443357",
       "p2Name": "DİLŞAH POLAT (Anne)",
       "p2Phone": "05413122896",
-      "score": 50,
-      "streak": 3,
+      "score": 125,
+      "streak": 8,
       "extraSources": [],
       "exam1": {
         "rank": 24,
@@ -234,8 +234,8 @@
       "p1Phone": "05428185583",
       "p2Name": "MERYEM İKİER (Anne)",
       "p2Phone": "05428186583",
-      "score": 15,
-      "streak": 1,
+      "score": 125,
+      "streak": 6,
       "extraSources": [],
       "exam1": {
         "rank": 1,
@@ -287,8 +287,8 @@
       "p1Phone": "05365894360",
       "p2Name": "MUHAMMED HAYDAR (Baba)",
       "p2Phone": "05382282219",
-      "score": 20,
-      "streak": 1,
+      "score": 100,
+      "streak": 5,
       "extraSources": [],
       "exam1": {
         "rank": 23,
@@ -389,8 +389,8 @@
       "p1Phone": "05428408663",
       "p2Name": "EYÜP LUZUM (Baba)",
       "p2Phone": "05415873328",
-      "score": 45,
-      "streak": 3,
+      "score": 90,
+      "streak": 0,
       "extraSources": [],
       "exam1": {
         "rank": 6,
@@ -440,8 +440,8 @@
       "p1Phone": "05435102852",
       "p2Name": "MEHMET KOYUNCU",
       "p2Phone": "",
-      "score": 15,
-      "streak": 1,
+      "score": 60,
+      "streak": 0,
       "extraSources": [],
       "exam1": {
         "rank": 9,
@@ -499,7 +499,7 @@
       "p1Phone": "05422739736",
       "p2Name": "BESRA ELİŞ (Anne)",
       "p2Phone": "05416427271",
-      "score": -10,
+      "score": -25,
       "streak": 0,
       "extraSources": [],
       "exam1": {
@@ -556,8 +556,8 @@
       "p1Phone": "05424432729",
       "p2Name": "TELLİ KALUL (Anne)",
       "p2Phone": "05455702065",
-      "score": 15,
-      "streak": 1,
+      "score": 70,
+      "streak": 5,
       "extraSources": [],
       "exam1": {
         "rank": 17,
@@ -617,8 +617,8 @@
       "p1Phone": "05466063963",
       "p2Name": "AHMET DEVECİ (Baba)",
       "p2Phone": "05413902228",
-      "score": 30,
-      "streak": 2,
+      "score": 90,
+      "streak": 0,
       "extraSources": [],
       "exam1": {
         "rank": 19,
@@ -668,8 +668,8 @@
       "p1Phone": "05427358626",
       "p2Name": "ZÜBEYDE GÜRKAN (Anne)",
       "p2Phone": "05455816331",
-      "score": 25,
-      "streak": 2,
+      "score": 65,
+      "streak": 0,
       "extraSources": [],
       "exam1": {
         "rank": 5,
@@ -721,8 +721,8 @@
       "p1Phone": "05419215477",
       "p2Name": "AYŞEGÜL GÜNEŞ (Abla)",
       "p2Phone": "05437174708",
-      "score": 15,
-      "streak": 1,
+      "score": 5,
+      "streak": 0,
       "extraSources": [],
       "exam1": {
         "rank": 99,
@@ -774,8 +774,8 @@
       "p1Phone": "05422529179",
       "p2Name": "AYSEL KUTLU (Anne)",
       "p2Phone": "05465964023",
-      "score": 15,
-      "streak": 1,
+      "score": 85,
+      "streak": 6,
       "extraSources": [],
       "exam1": {
         "rank": 20,
@@ -827,8 +827,8 @@
       "p1Phone": "05433867660",
       "p2Name": "MEHMET ASLANDAĞ (Baba)",
       "p2Phone": "05415403268",
-      "score": 35,
-      "streak": 2,
+      "score": 115,
+      "streak": 7,
       "extraSources": [],
       "exam1": {
         "rank": 14,
@@ -880,8 +880,8 @@
       "p1Phone": "05438023221",
       "p2Name": "BEKİR ŞEYHUN (Baba)",
       "p2Phone": "05444157824",
-      "score": 25,
-      "streak": 2,
+      "score": 145,
+      "streak": 7,
       "extraSources": [],
       "exam1": {
         "rank": 10,
@@ -1001,8 +1001,8 @@
       "p1Phone": "05330158206",
       "p2Name": "FATMA CİN (Anne)",
       "p2Phone": "05468236476",
-      "score": 10,
-      "streak": 1,
+      "score": 40,
+      "streak": 2,
       "extraSources": [],
       "exam1": {
         "rank": 3,
@@ -1060,8 +1060,8 @@
       "p1Phone": "05413667642",
       "p2Name": "MEHMET ŞERİF PAÇAL (Baba)",
       "p2Phone": "05462492306",
-      "score": 20,
-      "streak": 2,
+      "score": 60,
+      "streak": 0,
       "extraSources": [],
       "exam1": {
         "rank": 18,
@@ -1115,8 +1115,8 @@
       "p1Phone": "05389729442",
       "p2Name": "SAKİNE YILDIRIM (Anne)",
       "p2Phone": "05447475050",
-      "score": 25,
-      "streak": 1,
+      "score": 0,
+      "streak": 0,
       "extraSources": [],
       "exam1": {
         "rank": 13,
@@ -1169,8 +1169,8 @@
       "p1Phone": "05426103880",
       "p2Name": "SİNAN ÇELİK (Baba)",
       "p2Phone": "05435736391",
-      "score": 15,
-      "streak": 1,
+      "score": 35,
+      "streak": 0,
       "extraSources": [],
       "exam1": {
         "rank": 7,
@@ -1220,8 +1220,8 @@
       "p1Phone": "05538593763",
       "p2Name": "ÜVEYŞ ÇİDACI (Anne)",
       "p2Phone": "05459771647",
-      "score": 10,
-      "streak": 1,
+      "score": 5,
+      "streak": 0,
       "extraSources": [],
       "exam1": {
         "rank": 8,
@@ -1276,8 +1276,8 @@
       "p1Phone": "05423483655",
       "p2Name": "MAKBULE BAŞKUT (Anne)",
       "p2Phone": "05433263589",
-      "score": 30,
-      "streak": 2,
+      "score": 70,
+      "streak": 0,
       "extraSources": [],
       "exam1": {
         "rank": 2,
@@ -1327,8 +1327,8 @@
       "p1Phone": "05365534171",
       "p2Name": "MUHAMMET EFE ACAR (Abi)",
       "p2Phone": "05364778903",
-      "score": 20,
-      "streak": 2,
+      "score": 90,
+      "streak": 7,
       "extraSources": [],
       "exam1": {
         "rank": 15,
@@ -1391,8 +1391,8 @@
       "p1Phone": "05427698226",
       "p2Name": "MEHMET EMİN İSTER (Baba)",
       "p2Phone": "05427696998",
-      "score": 30,
-      "streak": 2,
+      "score": 95,
+      "streak": 6,
       "extraSources": [],
       "exam1": {
         "rank": 22,
@@ -1442,7 +1442,7 @@
       "p1Phone": "05431554494",
       "p2Name": "",
       "p2Phone": "",
-      "score": 0,
+      "score": -10,
       "streak": 0,
       "extraSources": [],
       "exam1": {
@@ -1493,7 +1493,7 @@
       "p1Phone": "05444317127",
       "p2Name": "",
       "p2Phone": "",
-      "score": 30,
+      "score": 65,
       "streak": 2,
       "extraSources": [],
       "exam1": {
@@ -2286,6 +2286,766 @@
         "board": false
       },
       "no_9135": {
+        "hw": null,
+        "review": false,
+        "board": false
+      }
+    },
+    "2026-10-30": {
+      "no_94": {
+        "hw": "full",
+        "review": false,
+        "board": false
+      },
+      "no_107": {
+        "hw": null,
+        "review": false,
+        "board": false
+      },
+      "no_126": {
+        "hw": null,
+        "review": false,
+        "board": false
+      },
+      "no_158": {
+        "hw": "full",
+        "review": false,
+        "board": false
+      },
+      "no_160": {
+        "hw": "full",
+        "review": true,
+        "board": false
+      },
+      "no_193": {
+        "hw": "full",
+        "review": false,
+        "board": false
+      },
+      "no_262": {
+        "hw": null,
+        "review": false,
+        "board": false
+      },
+      "no_396": {
+        "hw": null,
+        "review": false,
+        "board": false
+      },
+      "no_421": {
+        "hw": "full",
+        "review": false,
+        "board": false
+      },
+      "no_424": {
+        "hw": "none",
+        "review": false,
+        "board": false
+      },
+      "no_505": {
+        "hw": "full",
+        "review": false,
+        "board": false
+      },
+      "no_602": {
+        "hw": "full",
+        "review": false,
+        "board": false
+      },
+      "no_614": {
+        "hw": "full",
+        "review": false,
+        "board": false
+      },
+      "no_727": {
+        "hw": null,
+        "review": false,
+        "board": false
+      },
+      "no_771": {
+        "hw": "full",
+        "review": false,
+        "board": false
+      },
+      "no_777": {
+        "hw": "full",
+        "review": false,
+        "board": false
+      },
+      "no_805": {
+        "hw": "full",
+        "review": false,
+        "board": false
+      },
+      "no_807": {
+        "hw": null,
+        "review": false,
+        "board": false
+      },
+      "no_921": {
+        "hw": "full",
+        "review": false,
+        "board": false
+      },
+      "no_957": {
+        "hw": "full",
+        "review": false,
+        "board": false
+      },
+      "no_984": {
+        "hw": "none",
+        "review": false,
+        "board": false
+      },
+      "no_1014": {
+        "hw": "full",
+        "review": true,
+        "board": false
+      },
+      "no_1115": {
+        "hw": null,
+        "review": false,
+        "board": false
+      },
+      "no_1132": {
+        "hw": "full",
+        "review": false,
+        "board": false
+      },
+      "no_1144": {
+        "hw": "full",
+        "review": false,
+        "board": false
+      },
+      "no_1150": {
+        "hw": "full",
+        "review": false,
+        "board": false
+      },
+      "no_1154": {
+        "hw": null,
+        "review": false,
+        "board": false
+      },
+      "no_1168": {
+        "hw": "full",
+        "review": false,
+        "board": false
+      },
+      "no_9133": {
+        "hw": null,
+        "review": false,
+        "board": false
+      },
+      "no_9134": {
+        "hw": null,
+        "review": false,
+        "board": false
+      }
+    },
+    "2026-11-02": {
+      "no_94": {
+        "hw": "half",
+        "review": false,
+        "board": false
+      },
+      "no_107": {
+        "hw": null,
+        "review": false,
+        "board": false
+      },
+      "no_126": {
+        "hw": null,
+        "review": false,
+        "board": false
+      },
+      "no_158": {
+        "hw": "full",
+        "review": false,
+        "board": false
+      },
+      "no_160": {
+        "hw": "full",
+        "review": false,
+        "board": false
+      },
+      "no_193": {
+        "hw": "full",
+        "review": false,
+        "board": false
+      },
+      "no_262": {
+        "hw": null,
+        "review": false,
+        "board": false
+      },
+      "no_396": {
+        "hw": "full",
+        "review": false,
+        "board": false
+      },
+      "no_421": {
+        "hw": "full",
+        "review": false,
+        "board": false
+      },
+      "no_424": {
+        "hw": "none",
+        "review": false,
+        "board": false
+      },
+      "no_505": {
+        "hw": "full",
+        "review": false,
+        "board": false
+      },
+      "no_602": {
+        "hw": "full",
+        "review": false,
+        "board": false
+      },
+      "no_614": {
+        "hw": "full",
+        "review": false,
+        "board": false
+      },
+      "no_727": {
+        "hw": null,
+        "review": false,
+        "board": false
+      },
+      "no_771": {
+        "hw": "full",
+        "review": false,
+        "board": false
+      },
+      "no_777": {
+        "hw": "full",
+        "review": false,
+        "board": false
+      },
+      "no_805": {
+        "hw": "full",
+        "review": false,
+        "board": false
+      },
+      "no_807": {
+        "hw": "none",
+        "review": false,
+        "board": false
+      },
+      "no_921": {
+        "hw": "none",
+        "review": false,
+        "board": false
+      },
+      "no_957": {
+        "hw": "full",
+        "review": false,
+        "board": false
+      },
+      "no_984": {
+        "hw": "none",
+        "review": false,
+        "board": false
+      },
+      "no_1014": {
+        "hw": "full",
+        "review": false,
+        "board": false
+      },
+      "no_1115": {
+        "hw": "full",
+        "review": false,
+        "board": false
+      },
+      "no_1132": {
+        "hw": "half",
+        "review": false,
+        "board": false
+      },
+      "no_1144": {
+        "hw": "full",
+        "review": false,
+        "board": false
+      },
+      "no_1150": {
+        "hw": "full",
+        "review": false,
+        "board": false
+      },
+      "no_1154": {
+        "hw": null,
+        "review": false,
+        "board": false
+      },
+      "no_1168": {
+        "hw": null,
+        "review": false,
+        "board": false
+      },
+      "no_9133": {
+        "hw": null,
+        "review": false,
+        "board": false
+      },
+      "no_9134": {
+        "hw": null,
+        "review": false,
+        "board": false
+      }
+    },
+    "2026-11-09": {
+      "no_94": {
+        "hw": "none",
+        "review": false,
+        "board": false
+      },
+      "no_107": {
+        "hw": "full",
+        "review": false,
+        "board": false
+      },
+      "no_126": {
+        "hw": null,
+        "review": false,
+        "board": false
+      },
+      "no_158": {
+        "hw": "full",
+        "review": false,
+        "board": false
+      },
+      "no_160": {
+        "hw": "full",
+        "review": false,
+        "board": false
+      },
+      "no_193": {
+        "hw": "full",
+        "review": false,
+        "board": false
+      },
+      "no_262": {
+        "hw": null,
+        "review": false,
+        "board": false
+      },
+      "no_396": {
+        "hw": "full",
+        "review": false,
+        "board": false
+      },
+      "no_421": {
+        "hw": "full",
+        "review": false,
+        "board": false
+      },
+      "no_424": {
+        "hw": "none",
+        "review": false,
+        "board": false
+      },
+      "no_505": {
+        "hw": "half",
+        "review": false,
+        "board": false
+      },
+      "no_602": {
+        "hw": "full",
+        "review": false,
+        "board": false
+      },
+      "no_614": {
+        "hw": "full",
+        "review": false,
+        "board": false
+      },
+      "no_727": {
+        "hw": "none",
+        "review": false,
+        "board": false
+      },
+      "no_771": {
+        "hw": "full",
+        "review": false,
+        "board": false
+      },
+      "no_777": {
+        "hw": "full",
+        "review": false,
+        "board": false
+      },
+      "no_805": {
+        "hw": "full",
+        "review": false,
+        "board": false
+      },
+      "no_807": {
+        "hw": "full",
+        "review": false,
+        "board": false
+      },
+      "no_921": {
+        "hw": "full",
+        "review": false,
+        "board": false
+      },
+      "no_957": {
+        "hw": "full",
+        "review": false,
+        "board": false
+      },
+      "no_984": {
+        "hw": "none",
+        "review": false,
+        "board": false
+      },
+      "no_1014": {
+        "hw": "none",
+        "review": false,
+        "board": false
+      },
+      "no_1115": {
+        "hw": "none",
+        "review": false,
+        "board": false
+      },
+      "no_1132": {
+        "hw": "full",
+        "review": false,
+        "board": false
+      },
+      "no_1144": {
+        "hw": "full",
+        "review": false,
+        "board": false
+      },
+      "no_1150": {
+        "hw": "half",
+        "review": false,
+        "board": false
+      },
+      "no_1154": {
+        "hw": "none",
+        "review": false,
+        "board": false
+      },
+      "no_1168": {
+        "hw": "none",
+        "review": false,
+        "board": false
+      },
+      "no_9133": {
+        "hw": null,
+        "review": false,
+        "board": false
+      },
+      "no_9134": {
+        "hw": null,
+        "review": false,
+        "board": false
+      }
+    },
+    "2026-11-11": {
+      "no_94": {
+        "hw": "full",
+        "review": false,
+        "board": false
+      },
+      "no_107": {
+        "hw": "full",
+        "review": false,
+        "board": false
+      },
+      "no_126": {
+        "hw": null,
+        "review": false,
+        "board": false
+      },
+      "no_158": {
+        "hw": "full",
+        "review": false,
+        "board": false
+      },
+      "no_160": {
+        "hw": "full",
+        "review": false,
+        "board": false
+      },
+      "no_193": {
+        "hw": null,
+        "review": false,
+        "board": false
+      },
+      "no_262": {
+        "hw": null,
+        "review": false,
+        "board": false
+      },
+      "no_396": {
+        "hw": "half",
+        "review": false,
+        "board": false
+      },
+      "no_421": {
+        "hw": "full",
+        "review": false,
+        "board": false
+      },
+      "no_424": {
+        "hw": "half",
+        "review": false,
+        "board": false
+      },
+      "no_505": {
+        "hw": "full",
+        "review": false,
+        "board": false
+      },
+      "no_602": {
+        "hw": "full",
+        "review": false,
+        "board": false
+      },
+      "no_614": {
+        "hw": "none",
+        "review": false,
+        "board": false
+      },
+      "no_727": {
+        "hw": "none",
+        "review": false,
+        "board": false
+      },
+      "no_771": {
+        "hw": "full",
+        "review": false,
+        "board": false
+      },
+      "no_777": {
+        "hw": "full",
+        "review": false,
+        "board": false
+      },
+      "no_805": {
+        "hw": "full",
+        "review": false,
+        "board": false
+      },
+      "no_807": {
+        "hw": null,
+        "review": false,
+        "board": false
+      },
+      "no_921": {
+        "hw": "half",
+        "review": false,
+        "board": false
+      },
+      "no_957": {
+        "hw": "half",
+        "review": false,
+        "board": false
+      },
+      "no_984": {
+        "hw": "none",
+        "review": false,
+        "board": false
+      },
+      "no_1014": {
+        "hw": "none",
+        "review": false,
+        "board": false
+      },
+      "no_1115": {
+        "hw": "none",
+        "review": false,
+        "board": false
+      },
+      "no_1132": {
+        "hw": "full",
+        "review": false,
+        "board": false
+      },
+      "no_1144": {
+        "hw": "full",
+        "review": false,
+        "board": false
+      },
+      "no_1150": {
+        "hw": "full",
+        "review": false,
+        "board": false
+      },
+      "no_1154": {
+        "hw": null,
+        "review": false,
+        "board": false
+      },
+      "no_1168": {
+        "hw": "full",
+        "review": false,
+        "board": false
+      },
+      "no_9133": {
+        "hw": null,
+        "review": false,
+        "board": false
+      },
+      "no_9134": {
+        "hw": null,
+        "review": false,
+        "board": false
+      }
+    },
+    "2026-12-02": {
+      "no_94": {
+        "hw": "full",
+        "review": false,
+        "board": false
+      },
+      "no_107": {
+        "hw": null,
+        "review": false,
+        "board": false
+      },
+      "no_126": {
+        "hw": null,
+        "review": false,
+        "board": false
+      },
+      "no_158": {
+        "hw": "full",
+        "review": false,
+        "board": false
+      },
+      "no_160": {
+        "hw": "full",
+        "review": false,
+        "board": false
+      },
+      "no_193": {
+        "hw": "full",
+        "review": false,
+        "board": false
+      },
+      "no_262": {
+        "hw": null,
+        "review": false,
+        "board": false
+      },
+      "no_396": {
+        "hw": "none",
+        "review": false,
+        "board": false
+      },
+      "no_421": {
+        "hw": "none",
+        "review": false,
+        "board": false
+      },
+      "no_424": {
+        "hw": "none",
+        "review": false,
+        "board": false
+      },
+      "no_505": {
+        "hw": "full",
+        "review": false,
+        "board": false
+      },
+      "no_602": {
+        "hw": "none",
+        "review": false,
+        "board": false
+      },
+      "no_614": {
+        "hw": "half",
+        "review": false,
+        "board": false
+      },
+      "no_727": {
+        "hw": null,
+        "review": false,
+        "board": false
+      },
+      "no_771": {
+        "hw": "full",
+        "review": false,
+        "board": false
+      },
+      "no_777": {
+        "hw": "full",
+        "review": false,
+        "board": false
+      },
+      "no_805": {
+        "hw": "full",
+        "review": false,
+        "board": false
+      },
+      "no_807": {
+        "hw": "none",
+        "review": false,
+        "board": false
+      },
+      "no_921": {
+        "hw": "full",
+        "review": false,
+        "board": false
+      },
+      "no_957": {
+        "hw": "none",
+        "review": false,
+        "board": false
+      },
+      "no_984": {
+        "hw": "none",
+        "review": false,
+        "board": false
+      },
+      "no_1014": {
+        "hw": "none",
+        "review": false,
+        "board": false
+      },
+      "no_1115": {
+        "hw": "none",
+        "review": false,
+        "board": false
+      },
+      "no_1132": {
+        "hw": "none",
+        "review": false,
+        "board": false
+      },
+      "no_1144": {
+        "hw": "full",
+        "review": false,
+        "board": false
+      },
+      "no_1150": {
+        "hw": "full",
+        "review": false,
+        "board": false
+      },
+      "no_1154": {
+        "hw": "none",
+        "review": false,
+        "board": false
+      },
+      "no_1168": {
+        "hw": "full",
+        "review": false,
+        "board": false
+      },
+      "no_9133": {
+        "hw": null,
+        "review": false,
+        "board": false
+      },
+      "no_9134": {
         "hw": null,
         "review": false,
         "board": false
