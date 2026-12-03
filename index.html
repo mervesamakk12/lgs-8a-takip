@@ -1082,7 +1082,7 @@
   <div class="toolbar">
     <div class="tabs">
       <button class="tab-btn active" onclick="switchTab('checkTab', this)">📋 Günlük Kontrol (32)</button>
-      <button class="tab-btn" onclick="switchTab('examTab', this)">📊 MEBİ & İSEM Deneme Analizi</button>
+      <button class="tab-btn" onclick="switchTab('examTab', this)">📊 Deneme Analizi (İNTRO TG • MEBİ • İSEM)</button>
       <button class="tab-btn" onclick="switchTab('leaderboardTab', this)">🏆 Liderlik & Podyum</button>
       <button class="tab-btn" onclick="switchTab('rewardsTab', this)">🎁 Ödül Pazarı & Çark</button>
       <button class="tab-btn" onclick="switchTab('formulasTab', this)">⚡ Üslü İfadeler Kural Kartı</button>
@@ -1195,69 +1195,106 @@
 
   <!-- SEKME: MEBİ & İSEM DENEME ANALİZİ & ÖDÜL -->
   <div id="examTab" class="tab-panel">
-    <!-- Okul Şubeler Karşılaştırma Özeti -->
-    <div style="background:rgba(30,41,59,0.95); border:2px solid #10b981; border-radius:18px; padding:18px; margin-bottom:16px;">
-      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; margin-bottom:12px;">
+    <!-- Deneme Seçici ve İNTRO TG Okul Şubeler + Kazanım Özeti -->
+    <div style="background:rgba(30,41,59,0.95); border:2px solid #38bdf8; border-radius:18px; padding:18px; margin-bottom:16px;">
+      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; margin-bottom:14px;">
         <div>
-          <h2 style="font-size:20px; color:#6ee7b7;">🏆 MEBİ 1. Deneme Okul Şubeler Matematik Karşılaştırması</h2>
+          <h2 style="font-size:20px; color:#38bdf8;">📊 8-A Matematik 3 Deneme Gelişim & Kazanım Takip Merkezi</h2>
           <p style="font-size:13px; color:#cbd5e1; margin-top:4px;">
-            <b>8-A Sınıfımız</b> "Boş Bırakma ve Soru Seçme" taktiğiyle yanlış ortalamasını <b>2,6'ya</b> düşürdü, <b>25 öğrenciden 18'i (+) pozitif net</b> çıkardı ve 8-C, 8-D, 8-E, 8-F şubelerinin tamamını açık ara geride bıraktı!
+            <b>3. Deneme (İlçe Geneli İNTRO TG - Süreç Odaklı Değerlendirme 2):</b> 8-A sınıfımız <b>250,2 LGS Puan Ortalaması</b> ile 8-B'nin ardından <b>Okul 2.si</b> oldu! Ömer Acar (<b>+2,67 Net</b>), Enes Kalul (<b>+2,67 Net</b>), Sinan Şeyhun (<b>+2,33 Net</b>), Elifnur Cin (<b>+2,00 Net</b>), Ecrin Turan (<b>+2,00 Net</b>) ve Salim Güngördi (<b>+2,00 Net</b>) zirvede!
           </p>
         </div>
         <div class="teacher-only" style="display:flex; gap:8px; flex-wrap:wrap;">
-          <button class="action-btn btn-unlock" onclick="rewardMebiImprovers()">🚀 Netini Artıranlara Toplu +15p Ver</button>
-          <button class="action-btn btn-board" onclick="rewardMebiTopNets()">🏅 MEBİ 2+ Net Yapanlara +15p Ver</button>
+          <button class="action-btn btn-unlock" onclick="rewardIntroImprovers()">🚀 İNTRO'da Net Artıranlara +15p Ver</button>
+          <button class="action-btn btn-board" onclick="rewardIntroTopNets()">🏅 İNTRO 2+ Net Yapanlara +15p Ver</button>
         </div>
       </div>
 
-      <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(185px, 1fr)); gap:10px;">
+      <!-- İNTRO TG Okul Şubeler Karşılaştırması -->
+      <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(175px, 1fr)); gap:10px; margin-bottom:14px;">
         <div style="background:#0f172a; border:1px solid #475569; border-radius:12px; padding:10px 12px;">
-          <div style="font-size:11px; color:#94a3b8; font-weight:800;">8-B ŞUBESİ (20 Öğr)</div>
-          <div style="font-size:20px; font-weight:900; color:#facc15;">5,65 Mat Net</div>
-          <div style="font-size:11px; color:#cbd5e1;">Ort: 6,9D / 3,8Y • Puan: 322,7</div>
+          <div style="font-size:11px; color:#94a3b8; font-weight:800;">8-B ŞUBESİ (19 Öğr)</div>
+          <div style="font-size:19px; font-weight:900; color:#facc15;">+6,56 Mat Net</div>
+          <div style="font-size:11px; color:#cbd5e1;">Ort: 8,2D / 4,9Y • Puan: 336,6</div>
         </div>
-        <div style="background:linear-gradient(135deg, rgba(16,185,129,0.25), #0f172a); border:2px solid #10b981; border-radius:12px; padding:10px 12px;">
-          <div style="font-size:11px; color:#6ee7b7; font-weight:900;">🌟 8-A ŞUBESİ (25 Öğr)</div>
-          <div style="font-size:20px; font-weight:900; color:#10b981;">+1,40 Mat Net</div>
-          <div style="font-size:11px; color:#e2e8f0;">Ort: 2,3D / <b>2,6Y</b> • <b>18 Öğr (+) Net!</b></div>
-        </div>
-        <div style="background:#0f172a; border:1px solid #334155; border-radius:12px; padding:10px 12px;">
-          <div style="font-size:11px; color:#94a3b8; font-weight:800;">8-D ŞUBESİ (18 Öğr)</div>
-          <div style="font-size:20px; font-weight:900; color:#cbd5e1;">0,52 Mat Net</div>
-          <div style="font-size:11px; color:#94a3b8;">Ort: 1,1D / 1,8Y • Puan: 205,3</div>
+        <div style="background:linear-gradient(135deg, rgba(56,189,248,0.25), #0f172a); border:2px solid #38bdf8; border-radius:12px; padding:10px 12px;">
+          <div style="font-size:11px; color:#7dd3fc; font-weight:900;">🌟 8-A ŞUBESİ (22 Öğr)</div>
+          <div style="font-size:19px; font-weight:900; color:#38bdf8;">+0,64 Mat Net</div>
+          <div style="font-size:11px; color:#e2e8f0;"><b>Puan: 250,2 (Okul 2.si!)</b> • 11 (+) Net</div>
         </div>
         <div style="background:#0f172a; border:1px solid #334155; border-radius:12px; padding:10px 12px;">
-          <div style="font-size:11px; color:#94a3b8; font-weight:800;">8-E ŞUBESİ (21 Öğr)</div>
-          <div style="font-size:20px; font-weight:900; color:#cbd5e1;">0,08 Mat Net</div>
-          <div style="font-size:11px; color:#94a3b8;">Ort: 0,9D / 2,5Y • Puan: 186,5</div>
+          <div style="font-size:11px; color:#94a3b8; font-weight:800;">8-D ŞUBESİ (14 Öğr)</div>
+          <div style="font-size:19px; font-weight:900; color:#cbd5e1;">+0,71 Mat Net</div>
+          <div style="font-size:11px; color:#94a3b8;">Ort: 1,3D / 1,7Y • Puan: 220,9</div>
+        </div>
+        <div style="background:#0f172a; border:1px solid #334155; border-radius:12px; padding:10px 12px;">
+          <div style="font-size:11px; color:#94a3b8; font-weight:800;">8-C ŞUBESİ (18 Öğr)</div>
+          <div style="font-size:19px; font-weight:900; color:#cbd5e1;">+0,63 Mat Net</div>
+          <div style="font-size:11px; color:#94a3b8;">Ort: 2,6D / 5,9Y • Puan: 217,7</div>
+        </div>
+        <div style="background:#0f172a; border:1px solid #334155; border-radius:12px; padding:10px 12px;">
+          <div style="font-size:11px; color:#94a3b8; font-weight:800;">8-F ŞUBESİ (22 Öğr)</div>
+          <div style="font-size:19px; font-weight:900; color:#cbd5e1;">+0,59 Mat Net</div>
+          <div style="font-size:11px; color:#94a3b8;">Ort: 3,2D / 7,8Y • Puan: 211,1</div>
         </div>
         <div style="background:#0f172a; border:1px solid #7f1d1d; border-radius:12px; padding:10px 12px;">
-          <div style="font-size:11px; color:#fca5a5; font-weight:800;">8-C ŞUBESİ (21 Öğr)</div>
-          <div style="font-size:20px; font-weight:900; color:#ef4444;">-0,03 Mat Net</div>
-          <div style="font-size:11px; color:#fca5a5;">Ort: 2,6D / <b>8,0Y (Sallama!)</b></div>
+          <div style="font-size:11px; color:#fca5a5; font-weight:800;">8-E ŞUBESİ (17 Öğr)</div>
+          <div style="font-size:19px; font-weight:900; color:#ef4444;">-0,14 Mat Net</div>
+          <div style="font-size:11px; color:#fca5a5;">Ort: 0,4D / 1,6Y • Puan: 207,4</div>
         </div>
-        <div style="background:#0f172a; border:1px solid #7f1d1d; border-radius:12px; padding:10px 12px;">
-          <div style="font-size:11px; color:#fca5a5; font-weight:800;">8-F ŞUBESİ (23 Öğr)</div>
-          <div style="font-size:20px; font-weight:900; color:#ef4444;">-0,48 Mat Net</div>
-          <div style="font-size:11px; color:#fca5a5;">Ort: 2,9D / <b>10,0Y (15 Öğr Eksi!)</b></div>
+      </div>
+
+      <!-- 8-A İNTRO TG Matematik Kazanım Röntgeni -->
+      <div style="background:#0f172a; border:1px solid #334155; border-radius:14px; padding:12px 14px;">
+        <div style="font-size:13px; font-weight:900; color:#facc15; margin-bottom:8px;">🎯 8-A Sınıfı İNTRO TG Matematik Konu / Kazanım Başarı Röntgeni (22 Öğrenci)</div>
+        <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(230px, 1fr)); gap:8px; font-size:12px;">
+          <div style="background:rgba(16,185,129,0.12); border-left:3px solid #10b981; padding:6px 10px; border-radius:6px;">
+            <b style="color:#6ee7b7;">✅ En Başarılı Kazanımlar:</b><br>
+            • Karekök Toplama-Çıkarma: <b>%22,7</b> (5D 4Y)<br>
+            • Karekök Çarpma-Bölme: <b>%18,2</b> (8D 2Y)<br>
+            • Ondalık Çözümleme: <b>%18,2</b> (4D 4Y)<br>
+            • Aralarında Asal Sayılar: <b>%13,6</b> (6D 1Y)
+          </div>
+          <div style="background:rgba(245,158,11,0.12); border-left:3px solid #f59e0b; padding:6px 10px; border-radius:6px;">
+            <b style="color:#fde047;">⚠️ Orta / Dikkat İsteyen Kazanımlar:</b><br>
+            • Üslü Temel Kurallar: <b>%9,1</b> (4D 9Y)<br>
+            • a√b ve Kök İçine Alma: <b>%9,1</b> (4D 1Y)<br>
+            • Çarpanlar ve Katlar: <b>%4,5</b> (1D 5Y)<br>
+            • Bilimsel Gösterim: <b>%2,3</b> (1D 9Y)
+          </div>
+          <div style="background:rgba(239,68,68,0.12); border-left:3px solid #ef4444; padding:6px 10px; border-radius:6px;">
+            <b style="color:#fca5a5;">🚨 Derste Tekrar Edilecek (%0) Kazanımlar:</b><br>
+            • Karekök Tahmin (Hangi 2 Sayı Arası): <b>0D 11Y!</b><br>
+            • Tam Sayıların Kuvvetleri: <b>0D 7Y!</b><br>
+            • EBOB - EKOK Problemleri: <b>0D 2Y (42 Boş)</b><br>
+            • Tam Kare & 10'un Kuvvetleri: <b>0D 2Y</b>
+          </div>
         </div>
       </div>
     </div>
 
-    <!-- 8-A Öğrenci Bazlı MEBİ vs İSEM Gelişim Tablosu -->
+    <!-- Görünüm Filtresi -->
+    <div style="display:flex; gap:8px; margin-bottom:12px; flex-wrap:wrap;">
+      <button id="btnSortIntro" class="action-btn btn-unlock" onclick="setExamSortMode('intro')">📊 İNTRO TG Netine Göre Sırala (Son Deneme)</button>
+      <button id="btnSortMebi" class="action-btn btn-board" onclick="setExamSortMode('mebi')">📈 MEBİ Netine Göre Sırala</button>
+      <button id="btnSortPuan" class="action-btn btn-board" onclick="setExamSortMode('puan')">🏆 İNTRO LGS Puanına Göre Sırala</button>
+    </div>
+
+    <!-- 8-A Öğrenci Bazlı 3 Deneme (İSEM -> MEBİ -> İNTRO TG) Gelişim Tablosu -->
     <div style="overflow-x:auto;">
       <table class="parent-table">
         <thead>
           <tr>
-            <th>MEBİ Sıra</th>
+            <th>Sıra</th>
             <th>Öğrenci</th>
-            <th>MEBİ Mat (D / Y / B)</th>
-            <th>MEBİ Mat Net</th>
-            <th>Önceki (İSEM) Net</th>
-            <th>Net Gelişimi</th>
-            <th>MEBİ Fen & Tür Net</th>
-            <th>MEBİ Puan</th>
-            <th>Gelişim & Koçluk Notu</th>
+            <th>1. İSEM Net</th>
+            <th>2. MEBİ Net</th>
+            <th style="background:rgba(56,189,248,0.2); color:#7dd3fc;">3. İNTRO Mat (D/Y/B)</th>
+            <th style="background:rgba(56,189,248,0.25); color:#38bdf8;">3. İNTRO Mat Net</th>
+            <th>MEBİ ➔ İNTRO Fark</th>
+            <th>İNTRO Fen & Tür</th>
+            <th>İNTRO Puan (Yüzdelik)</th>
+            <th>Kazanım Analizi & Koçluk Notu</th>
             <th class="teacher-only">Ödül Ver</th>
           </tr>
         </thead>
@@ -1405,8 +1442,11 @@
 
   <!-- Alt Yedekleme Çubuğu (Sadece Öğretmen Modunda) -->
   <div class="teacher-only" style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; font-size:13px; color:var(--text-muted);">
-    <div>💾 Tüm değişiklikler hem cihazınıza hem de canlı senkronizasyon odasına otomatik kaydedilir.</div>
+    <div id="cloudBackupStatusText">☁️ Kalıcı Bulut Veritabanı + Çift Yerel Hafıza (Ezilme Korumalı) Aktif</div>
     <div style="display:flex; gap:8px; flex-wrap:wrap;">
+      <button class="chk-btn full" onclick="pushSyncNow()">☁️ Buluta Kaydet & Eşitle</button>
+      <button class="chk-btn" onclick="pullFromCloud(false)">⬇️ Buluttan Çek</button>
+      <button class="chk-btn extra-src" onclick="copyTextBackupForWhatsapp()">📲 WhatsApp Puan Özeti Kopyala</button>
       <button class="chk-btn" onclick="exportData()">📥 Yedek İndir (.json)</button>
       <button class="chk-btn" onclick="document.getElementById('importFile').click()">📤 Yedek Yükle</button>
       <input type="file" id="importFile" style="display:none;" accept=".json" onchange="importData(event)">
@@ -1705,6 +1745,14 @@
   const SYNC_ROOM_ID = 'merve_samak_8a_lgs_2026';
   const MQTT_TOPIC_STATE = `ms_akademi/${SYNC_ROOM_ID}/state`;
   const MQTT_TOPIC_ACTION = `ms_akademi/${SYNC_ROOM_ID}/action`;
+  // Kalıcı HTTPS Bulut Veritabanı (MEB/FATİH 443 portunda da sorunsuz çalışır, sunucu kapanınca silinmez!)
+  const CLOUD_SCORES_URL = 'https://textdb.dev/api/data/ms_8a_lgs_merve_2026_puanlar_v5';
+  const CLOUD_DAYS_URL = 'https://textdb.dev/api/data/ms_8a_lgs_merve_2026_gunler_v5';
+  const IDB_NAME = 'MS_Akademi_8A_Kalici_DB';
+  const IDB_STORE = 'kv';
+  let cloudBootDone = false;
+  let cloudSaveTimer = null;
+  let lastCloudScoreMag = 0;
 
   // 8A_VELİ_İLETİŞİM_TAM_LİSTE.xlsx dosyasından alınan gerçek 8-A sınıf listesi (32 Öğrenci)
   const defaultStudents8A = [
@@ -1742,7 +1790,7 @@
     { id: 'no_9252', no: '9252', name: 'NASREDDİN ALABDULĞAFUR', p1Name: 'ZEYNEP EĞİT (Anne)',           p1Phone: '05431088883', p2Name: 'İBRAHİM ALABDULĞAFUR (Baba)',   p2Phone: '05432373617', score: 0, streak: 0 }
   ];
 
-  const BAKED_SYNC_STATE = {"className": "8-A", "currentTopic": "Üslü İfadeler İlk 50 soru", "currentDate": "2026-10-26", "updatedAt": 1793123087781, "students": [{"id": "no_94", "no": "94", "name": "SALİM GÜNGÖRDİ", "p1Name": "YASİN GÜNGÖRDİ (Baba)", "p1Phone": "05425722000", "p2Name": "", "p2Phone": "", "score": 10, "streak": 1, "extraSources": [], "exam1": {"rank": 11, "matD": 5, "matY": 7, "matNet": 2.67, "fenD": 8, "fenY": 12, "totalNet": 27.67, "lgsScore": 283.09, "note": "🔥 5 DOĞRU! Ancak 7 yanlış salladığı için neti yarıya düşmüş."}, "mebi1": {"matD": 5, "matY": 3, "matB": 12, "matNet": 4.0, "fenNet": -0.33, "turNet": -2.67, "puan": 222.01, "diff": 1.33, "note": "🚀 SÜPER SIÇRAMA! İSEM'den +1.33 Net artışla 4.0 Nete çıktı (5D 3Y)!"}}, {"id": "no_107", "no": "107", "name": "NEHİR YABATU", "p1Name": "İBRAHİM YABATU (Baba)", "p1Phone": "05469044408", "p2Name": "SELMA YABATU (Anne)", "p2Phone": "05439044434", "score": 25, "streak": 2, "extraSources": [], "exam1": {"rank": 4, "matD": 1, "matY": 5, "matNet": -0.67, "fenD": 9, "fenY": 7, "totalNet": 34.99, "lgsScore": 299.77, "note": "⚠️ Türkçe 14D, Din 10D çok iyi; Matematikte bilmediğini boş bırakmalı."}, "mebi1": {"matD": 2, "matY": 3, "matB": 15, "matNet": 1.0, "fenNet": 2.67, "turNet": 3.0, "puan": 247.97, "diff": 1.67, "note": "🌟 BÜYÜK GELİŞİM! Sallamayı azalttı ve netini +1.67 Net artırdı!"}}, {"id": "no_126", "no": "126", "name": "AHMET ÇELİKLİ", "p1Name": "BİŞAR ÇELİKLİ (Baba)", "p1Phone": "05435278344", "p2Name": "", "p2Phone": "", "score": 0, "streak": 0, "extraSources": [], "exam1": {"rank": 99, "matD": 0, "matY": 0, "matNet": 0.0, "fenD": 0, "fenY": 0, "totalNet": 0.0, "lgsScore": 0.0, "note": "Denemeye Girmedi"}, "mebi1": {"matD": 0, "matY": 0, "matB": 20, "matNet": 0.0, "fenNet": 0.0, "turNet": 0.0, "puan": 0.0, "diff": 0.0, "note": "Sınava Girmedi"}}, {"id": "no_158", "no": "158", "name": "AHMET POLAT", "p1Name": "DENİZ POLAT (Baba)", "p1Phone": "05439443357", "p2Name": "DİLŞAH POLAT (Anne)", "p2Phone": "05413122896", "score": 50, "streak": 3, "extraSources": [], "exam1": {"rank": 24, "matD": 2, "matY": 10, "matNet": -1.33, "fenD": 8, "fenY": 8, "totalNet": 4.67, "lgsScore": 215.88, "note": "🚨 Ödev lideri (50p) ama denemede 10 yanlış sallamış! Sadece bildiği 5 soruyu çözmeli."}, "mebi1": {"matD": 4, "matY": 7, "matB": 9, "matNet": 1.67, "fenNet": 3.33, "turNet": 0.67, "puan": 220.91, "diff": 3.0, "note": "🌟 BÜYÜK GELİŞİM! Sallamayı azalttı ve netini +3.0 Net artırdı!"}}, {"id": "no_160", "no": "160", "name": "NİSANUR İKİER", "p1Name": "HALİT İKİER (Baba)", "p1Phone": "05428185583", "p2Name": "MERYEM İKİER (Anne)", "p2Phone": "05428186583", "score": 15, "streak": 1, "extraSources": [], "exam1": {"rank": 1, "matD": 8, "matY": 5, "matNet": 6.33, "fenD": 14, "fenY": 6, "totalNet": 42.67, "lgsScore": 341.65, "note": "🌟 Sınıf 1.'si & Mat Lideri! 5 yanlışı azaltırsa 8+ nete çıkar."}, "mebi1": {"matD": 5, "matY": 2, "matB": 13, "matNet": 4.33, "fenNet": 2.0, "turNet": 2.0, "puan": 244.35, "diff": -2.0, "note": "👑 SINIF ZİRVESİ! 5 Doğru 2 Yanlış (4.33 Net) ile lider!"}}, {"id": "no_193", "no": "193", "name": "EVA HAYDAR", "p1Name": "ŞİRİN HAYDAR (Anne)", "p1Phone": "05365894360", "p2Name": "MUHAMMED HAYDAR (Baba)", "p2Phone": "05382282219", "score": 20, "streak": 1, "extraSources": [], "exam1": {"rank": 23, "matD": 6, "matY": 10, "matNet": 2.67, "fenD": 4, "fenY": 12, "totalNet": 9.0, "lgsScore": 223.26, "note": "🚨 6 DOĞRU ile en çok doğru yapan 2. öğrenci! Ama 10 yanlış sallayarak kendine yazık etmiş!"}, "mebi1": {"matD": 4, "matY": 8, "matB": 8, "matNet": 1.33, "fenNet": -1.0, "turNet": -0.67, "puan": 208.59, "diff": -1.34, "note": "⚠️ 4 Doğrusu var ama hâlâ 8 yanlış işaretlemiş. Yanlışları kesmeli!"}}, {"id": "no_262", "no": "262", "name": "ABDULĞANİ ALKAN", "p1Name": "SALAHADDİN ALKAN (Baba)", "p1Phone": "05422470808", "p2Name": "", "p2Phone": "", "score": 0, "streak": 0, "extraSources": [], "exam1": {"rank": 99, "matD": 0, "matY": 0, "matNet": 0.0, "fenD": 0, "fenY": 0, "totalNet": 0.0, "lgsScore": 0.0, "note": "Denemeye Girmedi"}, "mebi1": {"matD": 0, "matY": 0, "matB": 20, "matNet": 0.0, "fenNet": 0.0, "turNet": 0.0, "puan": 0.0, "diff": 0.0, "note": "Sınava Girmedi"}}, {"id": "no_396", "no": "396", "name": "DİJLE NEVAL LUZUM", "p1Name": "AYSEL LUZUM (Anne)", "p1Phone": "05428408663", "p2Name": "EYÜP LUZUM (Baba)", "p2Phone": "05415873328", "score": 45, "streak": 3, "extraSources": [], "exam1": {"rank": 6, "matD": 0, "matY": 0, "matNet": 0.0, "fenD": 10, "fenY": 7, "totalNet": 31.01, "lgsScore": 290.46, "note": "⏱️ SÜRE TUZAĞI: Fen 10D yaptı, Matematik kitapçığına hiç dokunmadı (Tamamen Boş)!"}, "mebi1": {"matD": 2, "matY": 0, "matB": 18, "matNet": 2.0, "fenNet": 2.33, "turNet": 3.67, "puan": 239.96, "diff": 2.0, "note": "🌟 BÜYÜK GELİŞİM! Sallamayı azalttı ve netini +2.0 Net artırdı!"}}, {"id": "no_421", "no": "421", "name": "ECRİN TURAN", "p1Name": "AYŞE TURAN (Anne)", "p1Phone": "05435102852", "p2Name": "MEHMET KOYUNCU", "p2Phone": "", "score": 15, "streak": 1, "extraSources": [], "exam1": {"rank": 9, "matD": 3, "matY": 5, "matNet": 1.33, "fenD": 11, "fenY": 9, "totalNet": 27.67, "lgsScore": 285.81, "note": "👍 3 Doğru var, Fen 11D iyi; Matematikte sallamayı bırakmalı."}, "mebi1": {"matD": 1, "matY": 6, "matB": 13, "matNet": -1.0, "fenNet": 3.33, "turNet": -1.0, "puan": 215.67, "diff": -2.33, "note": "⚠️ 1 Doğrusu var ama hâlâ 6 yanlış işaretlemiş. Yanlışları kesmeli!"}}, {"id": "no_424", "no": "424", "name": "EDA YAĞMUR ELİŞ", "p1Name": "MEHMET ELİŞ (Baba)", "p1Phone": "05422739736", "p2Name": "BESRA ELİŞ (Anne)", "p2Phone": "05416427271", "score": -10, "streak": 0, "extraSources": [], "exam1": {"rank": 25, "matD": 0, "matY": 0, "matNet": 0.0, "fenD": 2, "fenY": 18, "totalNet": -10.0, "lgsScore": 161.51, "note": "❌ Tüm denemede 60 yanlış işaretlemiş, birebir rehberlik gerekli."}, "mebi1": {"matD": 0, "matY": 1, "matB": 19, "matNet": -0.33, "fenNet": 1.33, "turNet": -2.0, "puan": 203.48, "diff": -0.33, "note": "👍 0D 1Y (19 Boş) - Sallamayı kontrol altına aldı."}}, {"id": "no_505", "no": "505", "name": "ENES KALUL", "p1Name": "EYLEM KALUL (Abla)", "p1Phone": "05424432729", "p2Name": "TELLİ KALUL (Anne)", "p2Phone": "05455702065", "score": 15, "streak": 1, "extraSources": [], "exam1": {"rank": 17, "matD": 3, "matY": 5, "matNet": 1.33, "fenD": 8, "fenY": 10, "totalNet": 22.67, "lgsScore": 264.76, "note": "👍 3 Doğru yakalamış, 5 yanlışı boş bıraksa 3 net!"}, "mebi1": {"matD": 3, "matY": 3, "matB": 14, "matNet": 2.0, "fenNet": 5.67, "turNet": 0.33, "puan": 238.41, "diff": 0.67, "note": "📈 Netini +0.67 artırdı (3D 3Y, 14 Boş)."}}, {"id": "no_602", "no": "602", "name": "İLKNUR DEVECİ", "p1Name": "ZELİHA DEVECİ (Anne)", "p1Phone": "05466063963", "p2Name": "AHMET DEVECİ (Baba)", "p2Phone": "05413902228", "score": 30, "streak": 2, "extraSources": [], "exam1": {"rank": 19, "matD": 3, "matY": 5, "matNet": 1.33, "fenD": 10, "fenY": 10, "totalNet": 20.34, "lgsScore": 256.6, "note": "👍 3 Doğru yapmış, yanlış işaretlemeyi azaltmalı."}, "mebi1": {"matD": 2, "matY": 4, "matB": 14, "matNet": 0.67, "fenNet": 0.33, "turNet": 3.0, "puan": 229.97, "diff": -0.66, "note": "👍 2D 4Y (14 Boş) - Sallamayı kontrol altına aldı."}}, {"id": "no_614", "no": "614", "name": "ZEYNEP SUDE GÜRKAN", "p1Name": "MEHMET GÜRKAN (Baba)", "p1Phone": "05427358626", "p2Name": "ZÜBEYDE GÜRKAN (Anne)", "p2Phone": "05455816331", "score": 25, "streak": 2, "extraSources": [], "exam1": {"rank": 5, "matD": 4, "matY": 6, "matNet": 2.0, "fenD": 9, "fenY": 11, "totalNet": 31.0, "lgsScore": 290.71, "note": "👍 4 Doğru güzel başlangıç! 6 yanlışı boş bıraksa 4.00 net olacaktı."}, "mebi1": {"matD": 0, "matY": 0, "matB": 20, "matNet": 0.0, "fenNet": 0.0, "turNet": 0.0, "puan": 0.0, "diff": 0.0, "note": "Sınava Girmedi"}}, {"id": "no_727", "no": "727", "name": "TUBA GÜNEŞ", "p1Name": "GÜLER GÜNEŞ (Anne)", "p1Phone": "05419215477", "p2Name": "AYŞEGÜL GÜNEŞ (Abla)", "p2Phone": "05437174708", "score": 15, "streak": 1, "extraSources": [], "exam1": {"rank": 99, "matD": 0, "matY": 0, "matNet": 0.0, "fenD": 0, "fenY": 0, "totalNet": 0.0, "lgsScore": 0.0, "note": "Denemeye Girmedi"}, "mebi1": {"matD": 1, "matY": 0, "matB": 19, "matNet": 1.0, "fenNet": 3.0, "turNet": -2.33, "puan": 220.32, "diff": 1.0, "note": "🎯 SIFIR HATA! 1 Doğru 0 Yanlış! Boş bırakma taktiğini harika uyguladı!"}}, {"id": "no_771", "no": "771", "name": "KÜBRA KUTLU", "p1Name": "SEYDİ KUTLU (Baba)", "p1Phone": "05422529179", "p2Name": "AYSEL KUTLU (Anne)", "p2Phone": "05465964023", "score": 15, "streak": 1, "extraSources": [], "exam1": {"rank": 20, "matD": 1, "matY": 7, "matNet": -1.33, "fenD": 11, "fenY": 9, "totalNet": 21.68, "lgsScore": 252.24, "note": "⚠️ Fen 11D güzel ama Matematikte 7 yanlış sallamış."}, "mebi1": {"matD": 4, "matY": 3, "matB": 13, "matNet": 3.0, "fenNet": -0.33, "turNet": 2.33, "puan": 229.61, "diff": 4.33, "note": "🚀 SÜPER SIÇRAMA! İSEM'den +4.33 Net artışla 3.0 Nete çıktı (4D 3Y)!"}}, {"id": "no_777", "no": "777", "name": "ZEYNEP ASLANDAĞ", "p1Name": "AYŞE ASLANDAĞ (Anne)", "p1Phone": "05433867660", "p2Name": "MEHMET ASLANDAĞ (Baba)", "p2Phone": "05415403268", "score": 35, "streak": 2, "extraSources": [], "exam1": {"rank": 14, "matD": 5, "matY": 5, "matNet": 3.33, "fenD": 11, "fenY": 8, "totalNet": 26.66, "lgsScore": 274.77, "note": "🌟 5 DOĞRU (3.33 Net) ile Matematik netinde sınıf 2.'si!"}, "mebi1": {"matD": 1, "matY": 1, "matB": 18, "matNet": 0.67, "fenNet": 1.33, "turNet": -0.33, "puan": 216.33, "diff": -2.66, "note": "👍 1D 1Y (18 Boş) - Sallamayı kontrol altına aldı."}}, {"id": "no_805", "no": "805", "name": "SİNAN ŞEYHUN", "p1Name": "VASFİYE ŞEYHUN (Anne)", "p1Phone": "05438023221", "p2Name": "BEKİR ŞEYHUN (Baba)", "p2Phone": "05444157824", "score": 25, "streak": 2, "extraSources": [], "exam1": {"rank": 10, "matD": 4, "matY": 7, "matNet": 1.67, "fenD": 9, "fenY": 11, "totalNet": 28.66, "lgsScore": 285.34, "note": "⚠️ 4 Doğru yapmış ama 7 yanlış yüzünden neti 1.67'ye düşmüş."}, "mebi1": {"matD": 4, "matY": 4, "matB": 12, "matNet": 2.67, "fenNet": 2.67, "turNet": 0.0, "puan": 237.31, "diff": 1.0, "note": "📈 Netini +1.0 artırdı (4D 4Y, 12 Boş)."}}, {"id": "no_807", "no": "807", "name": "ELİF NUR ORHAN", "p1Name": "ARZU ORHAN (Anne)", "p1Phone": "05422959222", "p2Name": "MESUT ORHAN (Baba)", "p2Phone": "05467271482", "score": 15, "streak": 0, "extraSources": [], "exam1": {"rank": 16, "matD": 1, "matY": 5, "matNet": -0.67, "fenD": 8, "fenY": 10, "totalNet": 25.33, "lgsScore": 268.25, "note": "⚠️ 5 yanlış işaretlemiş, sadece emin olduğu kazanım sorularını çözmeli."}, "mebi1": {"matD": 1, "matY": 5, "matB": 14, "matNet": -0.67, "fenNet": 1.0, "turNet": 3.33, "puan": 225.54, "diff": 0.0, "note": "👍 1D 5Y (14 Boş) - Sallamayı kontrol altına aldı."}}, {"id": "no_921", "no": "921", "name": "ELİFNUR CİN", "p1Name": "MEHMET CİN (Baba)", "p1Phone": "05330158206", "p2Name": "FATMA CİN (Anne)", "p2Phone": "05468236476", "score": 10, "streak": 1, "extraSources": [], "exam1": {"rank": 3, "matD": 0, "matY": 1, "matNet": -0.33, "fenD": 11, "fenY": 5, "totalNet": 38.0, "lgsScore": 316.86, "note": "⏱️ SÜRE TUZAĞI: Türkçe 16D, Fen 11D yaptı ama Matematiğe hiç geçemedi!"}, "mebi1": {"matD": 0, "matY": 0, "matB": 20, "matNet": 0.0, "fenNet": 1.67, "turNet": 3.67, "puan": 218.35, "diff": 0.33, "note": "📈 Netini +0.33 artırdı (0D 0Y, 20 Boş)."}}, {"id": "no_957", "no": "957", "name": "HİCRET PAÇAL", "p1Name": "HACİRE PAÇAL (Anne)", "p1Phone": "05413667642", "p2Name": "MEHMET ŞERİF PAÇAL (Baba)", "p2Phone": "05462492306", "score": 20, "streak": 2, "extraSources": [], "exam1": {"rank": 18, "matD": 2, "matY": 4, "matNet": 0.67, "fenD": 8, "fenY": 11, "totalNet": 23.34, "lgsScore": 259.21, "note": "👍 2 Doğru var, kazanım tekrarlarıyla 5 doğruyu hedeflemeli."}, "mebi1": {"matD": 4, "matY": 1, "matB": 15, "matNet": 3.67, "fenNet": 6.0, "turNet": 6.33, "puan": 286.33, "diff": 3.0, "note": "🚀 SÜPER SIÇRAMA! İSEM'den +3.0 Net artışla 3.67 Nete çıktı (4D 1Y)!"}}, {"id": "no_984", "no": "984", "name": "KADİR YILDIRIM", "p1Name": "LOKMAN YILDIRIM (Baba)", "p1Phone": "05389729442", "p2Name": "SAKİNE YILDIRIM (Anne)", "p2Phone": "05447475050", "score": 25, "streak": 1, "extraSources": [], "exam1": {"rank": 13, "matD": 1, "matY": 6, "matNet": -1.0, "fenD": 5, "fenY": 9, "totalNet": 30.33, "lgsScore": 280.58, "note": "⚠️ Türkçe 14D, Din 10D harika ama Matematikte 6 yanlış sallamış."}, "mebi1": {"matD": 0, "matY": 0, "matB": 20, "matNet": 0.0, "fenNet": 5.67, "turNet": 5.33, "puan": 253.24, "diff": 1.0, "note": "📈 Netini +1.0 artırdı (0D 0Y, 20 Boş)."}}, {"id": "no_1014", "no": "1014", "name": "MELEK NUR ÇELİK", "p1Name": "SAADET ÇELİK (Anne)", "p1Phone": "05426103880", "p2Name": "SİNAN ÇELİK (Baba)", "p2Phone": "05435736391", "score": 15, "streak": 1, "extraSources": [], "exam1": {"rank": 7, "matD": 4, "matY": 6, "matNet": 2.0, "fenD": 7, "fenY": 8, "totalNet": 29.66, "lgsScore": 286.47, "note": "👍 4 Doğru yakalamış! Emin olmadığı 6 soruyu boş bırakmalı."}, "mebi1": {"matD": 1, "matY": 0, "matB": 19, "matNet": 1.0, "fenNet": 4.67, "turNet": 1.33, "puan": 240.43, "diff": -1.0, "note": "🎯 SIFIR HATA! 1 Doğru 0 Yanlış! Boş bırakma taktiğini harika uyguladı!"}}, {"id": "no_1115", "no": "1115", "name": "MUHAMMED MURSİ ÇİDACI", "p1Name": "TUBA ÇİDACI (Abla)", "p1Phone": "05538593763", "p2Name": "ÜVEYŞ ÇİDACI (Anne)", "p2Phone": "05459771647", "score": 10, "streak": 1, "extraSources": [], "exam1": {"rank": 8, "matD": 4, "matY": 3, "matNet": 3.0, "fenD": 6, "fenY": 10, "totalNet": 28.33, "lgsScore": 286.24, "note": "👏 4 Doğru 3 Yanlış (3.00 Net) - Sınıftaki en dengeli matematik netlerinden!"}, "mebi1": {"matD": 0, "matY": 0, "matB": 20, "matNet": 0.0, "fenNet": 3.0, "turNet": 2.33, "puan": 226.67, "diff": -3.0, "note": "⏱️ Matematikte tüm soruları (20B) boş bırakmış, kolay soru seçmeli."}}, {"id": "no_1132", "no": "1132", "name": "MUSTAFA BAŞKUT", "p1Name": "HANİFİ BAŞKUT (Baba)", "p1Phone": "05423483655", "p2Name": "MAKBULE BAŞKUT (Anne)", "p2Phone": "05433263589", "score": 30, "streak": 2, "extraSources": [], "exam1": {"rank": 2, "matD": 0, "matY": 1, "matNet": -0.33, "fenD": 16, "fenY": 3, "totalNet": 43.34, "lgsScore": 327.67, "note": "⏱️ SÜRE TUZAĞI: Fen'den 16D 3Y yaptı ama Matematiğe hiç vakit bırakmadı!"}, "mebi1": {"matD": 1, "matY": 1, "matB": 18, "matNet": 0.67, "fenNet": 7.0, "turNet": 7.0, "puan": 280.01, "diff": 1.0, "note": "📈 Netini +1.0 artırdı (1D 1Y, 18 Boş)."}}, {"id": "no_1144", "no": "1144", "name": "ÖMER ACAR", "p1Name": "SABAHAT ACAR (Anne)", "p1Phone": "05365534171", "p2Name": "MUHAMMET EFE ACAR (Abi)", "p2Phone": "05364778903", "score": 20, "streak": 2, "extraSources": [], "exam1": {"rank": 15, "matD": 6, "matY": 10, "matNet": 2.67, "fenD": 6, "fenY": 13, "totalNet": 23.67, "lgsScore": 271.49, "note": "🚨 6 DOĞRU ile en çok doğru yapan 2. öğrenci! Ama 10 yanlışla 3.33 netini çöpe atmış!"}, "mebi1": {"matD": 3, "matY": 9, "matB": 8, "matNet": 0.0, "fenNet": 0.67, "turNet": 1.0, "puan": 211.56, "diff": -2.67, "note": "⚠️ 3 Doğrusu var ama hâlâ 9 yanlış işaretlemiş. Yanlışları kesmeli!"}}, {"id": "no_1150", "no": "1150", "name": "ÖMER FARUK İSTER", "p1Name": "İPEK İSTER (Anne)", "p1Phone": "05427698226", "p2Name": "MEHMET EMİN İSTER (Baba)", "p2Phone": "05427696998", "score": 30, "streak": 2, "extraSources": [], "exam1": {"rank": 22, "matD": 3, "matY": 16, "matNet": -2.33, "fenD": 6, "fenY": 14, "totalNet": 11.32, "lgsScore": 225.24, "note": "🚨 REKOR SALLAMA: 3 Doğrusu var ama 16 YANLIŞ işaretlemiş! Boş bırakması şart!"}, "mebi1": {"matD": 2, "matY": 1, "matB": 17, "matNet": 1.67, "fenNet": -3.67, "turNet": 1.33, "puan": 202.78, "diff": 4.0, "note": "🌟 BÜYÜK GELİŞİM! Sallamayı azalttı ve netini +4.0 Net artırdı!"}}, {"id": "no_1154", "no": "1154", "name": "RABİA ÇELİK", "p1Name": "İDE ÇELİK (Anne)", "p1Phone": "05431554494", "p2Name": "", "p2Phone": "", "score": 0, "streak": 0, "extraSources": [], "exam1": {"rank": 21, "matD": 1, "matY": 2, "matNet": 0.33, "fenD": 4, "fenY": 9, "totalNet": 8.66, "lgsScore": 229.51, "note": "🌱 Çok yanlış yapmamış (1D 2Y), temel kazanım sorusu seçmeli."}, "mebi1": {"matD": 3, "matY": 0, "matB": 17, "matNet": 3.0, "fenNet": 6.33, "turNet": 4.67, "puan": 265.94, "diff": 2.67, "note": "🚀 SÜPER SIÇRAMA! İSEM'den +2.67 Net artışla 3.0 Nete çıktı (3D 0Y)!"}}, {"id": "no_1168", "no": "1168", "name": "RÜMEYSA SIĞIRCI", "p1Name": "ÖZLEM SIĞIRCI (Anne)", "p1Phone": "05444317127", "p2Name": "", "p2Phone": "", "score": 30, "streak": 2, "extraSources": [], "exam1": {"rank": 12, "matD": 5, "matY": 6, "matNet": 3.0, "fenD": 9, "fenY": 10, "totalNet": 25.0, "lgsScore": 280.68, "note": "🔥 5 DOĞRU (3.00 Net)! Yanlışları boş bıraksa 5 nete çıkacak."}, "mebi1": {"matD": 4, "matY": 4, "matB": 12, "matNet": 2.67, "fenNet": -2.0, "turNet": 5.33, "puan": 243.75, "diff": -0.33, "note": "👍 4D 4Y (12 Boş) - Sallamayı kontrol altına aldı."}}, {"id": "no_9133", "no": "9133", "name": "YAĞMUR ÖZBAKIRCI", "p1Name": "ALİ ÖZBAKIRCI (Baba)", "p1Phone": "05422003865", "p2Name": "ÖZLEM ÖZBAKIRCI (Anne)", "p2Phone": "05426723865", "score": 0, "streak": 0, "extraSources": [], "exam1": {"rank": 99, "matD": 0, "matY": 0, "matNet": 0.0, "fenD": 0, "fenY": 0, "totalNet": 0.0, "lgsScore": 0.0, "note": "Denemeye Girmedi"}, "mebi1": {"matD": 0, "matY": 0, "matB": 20, "matNet": 0.0, "fenNet": 0.0, "turNet": 0.0, "puan": 0.0, "diff": 0.0, "note": "Sınava Girmedi"}}, {"id": "no_9134", "no": "9134", "name": "İBRAHİM ELİSA ELCELLO", "p1Name": "İBRAHİM ELCELLO (Baba)", "p1Phone": "05418998843", "p2Name": "", "p2Phone": "", "score": 0, "streak": 0, "extraSources": [], "exam1": {"rank": 99, "matD": 0, "matY": 0, "matNet": 0.0, "fenD": 0, "fenY": 0, "totalNet": 0.0, "lgsScore": 0.0, "note": "Denemeye Girmedi"}, "mebi1": {"matD": 0, "matY": 0, "matB": 20, "matNet": 0.0, "fenNet": 0.0, "turNet": 0.0, "puan": 0.0, "diff": 0.0, "note": "Sınava Girmedi"}}], "dailyRecords": {"2026-10-21": {"no_94": {"hw": null, "review": false, "board": false}, "no_107": {"hw": null, "review": false, "board": false}, "no_126": {"hw": null, "review": false, "board": false}, "no_158": {"hw": null, "review": false, "board": false}, "no_160": {"hw": null, "review": false, "board": false}, "no_193": {"hw": null, "review": false, "board": false}, "no_262": {"hw": null, "review": false, "board": false}, "no_396": {"hw": null, "review": false, "board": false}, "no_421": {"hw": null, "review": false, "board": false}, "no_424": {"hw": null, "review": false, "board": false}, "no_505": {"hw": null, "review": false, "board": false}, "no_602": {"hw": null, "review": false, "board": false}, "no_614": {"hw": null, "review": false, "board": false}, "no_727": {"hw": null, "review": false, "board": false}, "no_771": {"hw": null, "review": false, "board": false}, "no_777": {"hw": null, "review": false, "board": false}, "no_805": {"hw": null, "review": false, "board": false}, "no_807": {"hw": null, "review": false, "board": false}, "no_921": {"hw": null, "review": false, "board": false}, "no_957": {"hw": null, "review": false, "board": false}, "no_984": {"hw": null, "review": false, "board": false}, "no_1014": {"hw": null, "review": false, "board": false}, "no_1115": {"hw": null, "review": false, "board": false}, "no_1132": {"hw": null, "review": false, "board": false}, "no_1144": {"hw": null, "review": false, "board": false}, "no_1150": {"hw": null, "review": false, "board": false}, "no_1154": {"hw": null, "review": false, "board": false}, "no_1168": {"hw": null, "review": false, "board": false}, "no_9133": {"hw": null, "review": false, "board": false}, "no_9134": {"hw": null, "review": false, "board": false}, "no_9135": {"hw": null, "review": false, "board": false}, "no_9252": {"hw": "full", "review": false, "board": false}}, "2026-10-22": {"no_94": {"hw": "none", "review": false, "board": true}, "no_107": {"hw": "half", "review": false, "board": false}, "no_126": {"hw": null, "review": false, "board": false}, "no_158": {"hw": "full", "review": false, "board": false}, "no_160": {"hw": "full", "review": false, "board": false}, "no_193": {"hw": "full", "review": false, "board": false}, "no_262": {"hw": null, "review": false, "board": false}, "no_396": {"hw": "full", "review": false, "board": false}, "no_421": {"hw": "full", "review": false, "board": false}, "no_424": {"hw": "none", "review": false, "board": false}, "no_505": {"hw": "none", "review": false, "board": false}, "no_602": {"hw": "half", "review": false, "board": false}, "no_614": {"hw": "half", "review": false, "board": false}, "no_727": {"hw": "half", "review": false, "board": true}, "no_771": {"hw": "full", "review": false, "board": false}, "no_777": {"hw": "full", "review": false, "board": false}, "no_805": {"hw": "half", "review": false, "board": false}, "no_807": {"hw": "full", "review": false, "board": false}, "no_921": {"hw": "half", "review": false, "board": false}, "no_957": {"hw": "none", "review": false, "board": false}, "no_984": {"hw": "half", "review": false, "board": false}, "no_1014": {"hw": "none", "review": false, "board": false}, "no_1115": {"hw": "full", "review": false, "board": true}, "no_1132": {"hw": "full", "review": false, "board": false}, "no_1144": {"hw": "none", "review": false, "board": false}, "no_1150": {"hw": "half", "review": false, "board": false}, "no_1154": {"hw": "none", "review": false, "board": false}, "no_1168": {"hw": "half", "review": false, "board": false}, "no_9133": {"hw": null, "review": false, "board": false}, "no_9134": {"hw": null, "review": false, "board": false}, "no_9135": {"hw": null, "review": false, "board": false}, "no_9252": {"hw": null, "review": false, "board": false}}, "2026-10-23": {"no_94": {"hw": "full", "review": false, "board": false}, "no_107": {"hw": "full", "review": false, "board": false}, "no_126": {"hw": null, "review": false, "board": false}, "no_158": {"hw": "full", "review": false, "board": true}, "no_160": {"hw": "none", "review": false, "board": false}, "no_193": {"hw": null, "review": false, "board": true}, "no_262": {"hw": null, "review": false, "board": false}, "no_396": {"hw": "full", "review": false, "board": true}, "no_421": {"hw": "none", "review": false, "board": false}, "no_424": {"hw": "none", "review": false, "board": false}, "no_505": {"hw": "full", "review": false, "board": false}, "no_602": {"hw": "full", "review": false, "board": false}, "no_614": {"hw": "full", "review": false, "board": false}, "no_727": {"hw": "none", "review": false, "board": false}, "no_771": {"hw": "none", "review": false, "board": false}, "no_777": {"hw": "half", "review": false, "board": true}, "no_805": {"hw": "full", "review": false, "board": false}, "no_807": {"hw": "full", "review": false, "board": false}, "no_921": {"hw": "none", "review": false, "board": false}, "no_957": {"hw": "full", "review": false, "board": true}, "no_984": {"hw": "full", "review": false, "board": true}, "no_1014": {"hw": "half", "review": false, "board": false}, "no_1115": {"hw": "none", "review": false, "board": false}, "no_1132": {"hw": "half", "review": false, "board": false}, "no_1144": {"hw": "full", "review": false, "board": true}, "no_1150": {"hw": "full", "review": false, "board": true}, "no_1154": {"hw": null, "review": false, "board": false}, "no_1168": {"hw": "full", "review": false, "board": true}, "no_9133": {"hw": null, "review": false, "board": false}, "no_9134": {"hw": null, "review": false, "board": false}, "no_9135": {"hw": null, "review": false, "board": false}, "no_9252": {"hw": null, "review": false, "board": false}}, "2026-10-26": {"no_94": {"hw": null, "review": false, "board": false}, "no_107": {"hw": "full", "review": false, "board": false}, "no_126": {"hw": null, "review": false, "board": false}, "no_158": {"hw": "full", "review": true, "board": false}, "no_160": {"hw": "full", "review": false, "board": false}, "no_193": {"hw": null, "review": false, "board": true}, "no_262": {"hw": null, "review": false, "board": false}, "no_396": {"hw": "full", "review": false, "board": false}, "no_421": {"hw": "full", "review": false, "board": false}, "no_424": {"hw": null, "review": false, "board": false}, "no_505": {"hw": "half", "review": false, "board": true}, "no_602": {"hw": "full", "review": false, "board": true}, "no_614": {"hw": "full", "review": false, "board": false}, "no_727": {"hw": "full", "review": false, "board": false}, "no_771": {"hw": "full", "review": false, "board": false}, "no_777": {"hw": "full", "review": false, "board": true}, "no_805": {"hw": "full", "review": false, "board": false}, "no_807": {"hw": "none", "review": false, "board": false}, "no_921": {"hw": "full", "review": false, "board": false}, "no_957": {"hw": "full", "review": false, "board": false}, "no_984": {"hw": null, "review": false, "board": true}, "no_1014": {"hw": "full", "review": false, "board": true}, "no_1115": {"hw": null, "review": false, "board": false}, "no_1132": {"hw": "full", "review": false, "board": true}, "no_1144": {"hw": "full", "review": false, "board": false}, "no_1150": {"hw": "full", "review": false, "board": false}, "no_1154": {"hw": null, "review": false, "board": true}, "no_1168": {"hw": "full", "review": false, "board": false}, "no_9133": {"hw": null, "review": false, "board": false}, "no_9134": {"hw": null, "review": false, "board": false}, "no_9135": {"hw": null, "review": false, "board": false}}}};
+  const BAKED_SYNC_STATE = {"className": "8-A", "currentTopic": "Üslü İfadeler İlk 50 soru", "currentDate": "2026-10-26", "updatedAt": 1793123097781, "students": [{"id": "no_94", "no": "94", "name": "SALİM GÜNGÖRDİ", "p1Name": "YASİN GÜNGÖRDİ (Baba)", "p1Phone": "05425722000", "p2Name": "", "p2Phone": "", "score": 10, "streak": 1, "extraSources": [], "exam1": {"rank": 11, "matD": 5, "matY": 7, "matNet": 2.67, "fenD": 8, "fenY": 12, "totalNet": 27.67, "lgsScore": 283.09, "note": "🔥 5 DOĞRU! Ancak 7 yanlış salladığı için neti yarıya düşmüş."}, "mebi1": {"matD": 5, "matY": 3, "matB": 12, "matNet": 4.0, "fenNet": -0.33, "turNet": -2.67, "puan": 222.01, "diff": 1.33, "note": "🚀 SÜPER SIÇRAMA! İSEM'den +1.33 Net artışla 4.0 Nete çıktı (5D 3Y)!"}, "intro1": {"matD": 3, "matY": 3, "matB": 14, "matNet": 2.0, "fenNet": 1.67, "turNet": 4.33, "topNet": 21.0, "puan": 252.86, "yuzdelik": 60.05, "subeSira": 12, "okulSira": 35, "diffMebi": -2.0, "dogruKaz": ["a√b ve Kök İçine Alma", "Aralarında Asal Sayılar", "Ondalık Çözümleme"], "yanlisKaz": ["Üslü Temel Kurallar", "Karekök Tahmin (İki Sayı Arası)", "Tam Sayı Kuvvetleri"], "note": "🌟 İSTİKRARLI BAŞARI! 3D 3Y (2.0 Net) ile üst grupta! ✅ Doğru: a√b ve Kök İçine Alma, Aralarında Asal Sayılar, Ondalık Çözümleme. ❌ Yanlış: Üslü Temel Kurallar, Karekök Tahmin (İki Sayı Arası), Tam Sayı Kuvvetleri."}}, {"id": "no_107", "no": "107", "name": "NEHİR YABATU", "p1Name": "İBRAHİM YABATU (Baba)", "p1Phone": "05469044408", "p2Name": "SELMA YABATU (Anne)", "p2Phone": "05439044434", "score": 25, "streak": 2, "extraSources": [], "exam1": {"rank": 4, "matD": 1, "matY": 5, "matNet": -0.67, "fenD": 9, "fenY": 7, "totalNet": 34.99, "lgsScore": 299.77, "note": "⚠️ Türkçe 14D, Din 10D çok iyi; Matematikte bilmediğini boş bırakmalı."}, "mebi1": {"matD": 2, "matY": 3, "matB": 15, "matNet": 1.0, "fenNet": 2.67, "turNet": 3.0, "puan": 247.97, "diff": 1.67, "note": "🌟 BÜYÜK GELİŞİM! Sallamayı azalttı ve netini +1.67 Net artırdı!"}, "intro1": {"matD": 0, "matY": 0, "matB": 20, "matNet": 0.0, "fenNet": 0.0, "turNet": 0.0, "topNet": 0.0, "puan": 0.0, "yuzdelik": 0.0, "subeSira": 99, "okulSira": 999, "diffMebi": 0.0, "dogruKaz": [], "yanlisKaz": [], "note": "Sınava Girmedi"}}, {"id": "no_126", "no": "126", "name": "AHMET ÇELİKLİ", "p1Name": "BİŞAR ÇELİKLİ (Baba)", "p1Phone": "05435278344", "p2Name": "", "p2Phone": "", "score": 0, "streak": 0, "extraSources": [], "exam1": {"rank": 99, "matD": 0, "matY": 0, "matNet": 0.0, "fenD": 0, "fenY": 0, "totalNet": 0.0, "lgsScore": 0.0, "note": "Denemeye Girmedi"}, "mebi1": {"matD": 0, "matY": 0, "matB": 20, "matNet": 0.0, "fenNet": 0.0, "turNet": 0.0, "puan": 0.0, "diff": 0.0, "note": "Sınava Girmedi"}, "intro1": {"matD": 0, "matY": 0, "matB": 20, "matNet": 0.0, "fenNet": 0.0, "turNet": 0.0, "topNet": 0.0, "puan": 0.0, "yuzdelik": 0.0, "subeSira": 99, "okulSira": 999, "diffMebi": 0.0, "dogruKaz": [], "yanlisKaz": [], "note": "Sınava Girmedi"}}, {"id": "no_158", "no": "158", "name": "AHMET POLAT", "p1Name": "DENİZ POLAT (Baba)", "p1Phone": "05439443357", "p2Name": "DİLŞAH POLAT (Anne)", "p2Phone": "05413122896", "score": 50, "streak": 3, "extraSources": [], "exam1": {"rank": 24, "matD": 2, "matY": 10, "matNet": -1.33, "fenD": 8, "fenY": 8, "totalNet": 4.67, "lgsScore": 215.88, "note": "🚨 Ödev lideri (50p) ama denemede 10 yanlış sallamış! Sadece bildiği 5 soruyu çözmeli."}, "mebi1": {"matD": 4, "matY": 7, "matB": 9, "matNet": 1.67, "fenNet": 3.33, "turNet": 0.67, "puan": 220.91, "diff": 3.0, "note": "🌟 BÜYÜK GELİŞİM! Sallamayı azalttı ve netini +3.0 Net artırdı!"}, "intro1": {"matD": 3, "matY": 7, "matB": 10, "matNet": 0.67, "fenNet": 6.67, "turNet": 2.67, "topNet": 15.68, "puan": 246.17, "yuzdelik": 63.66, "subeSira": 15, "okulSira": 42, "diffMebi": -1.0, "dogruKaz": ["Üslü Temel Kurallar", "Karekök Çarpma/Bölme"], "yanlisKaz": ["Bilimsel Gösterim", "Karekök Tahmin (İki Sayı Arası)", "Çarpanlar ve Katlar", "a√b ve Kök İçine Alma", "EBOB - EKOK Problemleri", "Ondalık Çözümleme"], "note": "👍 3D 7Y (10B = 0.67 Net). ✅ Doğru: Üslü Temel Kurallar, Karekök Çarpma/Bölme. ❌ Yanlış: Bilimsel Gösterim, Karekök Tahmin (İki Sayı Arası), Çarpanlar ve Katlar."}}, {"id": "no_160", "no": "160", "name": "NİSANUR İKİER", "p1Name": "HALİT İKİER (Baba)", "p1Phone": "05428185583", "p2Name": "MERYEM İKİER (Anne)", "p2Phone": "05428186583", "score": 15, "streak": 1, "extraSources": [], "exam1": {"rank": 1, "matD": 8, "matY": 5, "matNet": 6.33, "fenD": 14, "fenY": 6, "totalNet": 42.67, "lgsScore": 341.65, "note": "🌟 Sınıf 1.'si & Mat Lideri! 5 yanlışı azaltırsa 8+ nete çıkar."}, "mebi1": {"matD": 5, "matY": 2, "matB": 13, "matNet": 4.33, "fenNet": 2.0, "turNet": 2.0, "puan": 244.35, "diff": -2.0, "note": "👑 SINIF ZİRVESİ! 5 Doğru 2 Yanlış (4.33 Net) ile lider!"}, "intro1": {"matD": 0, "matY": 1, "matB": 19, "matNet": -0.33, "fenNet": 4.0, "turNet": 6.0, "topNet": 26.67, "puan": 265.39, "yuzdelik": 53.68, "subeSira": 5, "okulSira": 25, "diffMebi": -4.66, "dogruKaz": [], "yanlisKaz": ["Çarpanlar ve Katlar"], "note": "⚠️ 0 Doğru 1 Yanlış (-0.33 Net). ❌ Yanlış: Çarpanlar ve Katlar."}}, {"id": "no_193", "no": "193", "name": "EVA HAYDAR", "p1Name": "ŞİRİN HAYDAR (Anne)", "p1Phone": "05365894360", "p2Name": "MUHAMMED HAYDAR (Baba)", "p2Phone": "05382282219", "score": 20, "streak": 1, "extraSources": [], "exam1": {"rank": 23, "matD": 6, "matY": 10, "matNet": 2.67, "fenD": 4, "fenY": 12, "totalNet": 9.0, "lgsScore": 223.26, "note": "🚨 6 DOĞRU ile en çok doğru yapan 2. öğrenci! Ama 10 yanlış sallayarak kendine yazık etmiş!"}, "mebi1": {"matD": 4, "matY": 8, "matB": 8, "matNet": 1.33, "fenNet": -1.0, "turNet": -0.67, "puan": 208.59, "diff": -1.34, "note": "⚠️ 4 Doğrusu var ama hâlâ 8 yanlış işaretlemiş. Yanlışları kesmeli!"}, "intro1": {"matD": 0, "matY": 0, "matB": 20, "matNet": 0.0, "fenNet": 0.0, "turNet": 0.0, "topNet": 0.0, "puan": 0.0, "yuzdelik": 0.0, "subeSira": 99, "okulSira": 999, "diffMebi": 0.0, "dogruKaz": [], "yanlisKaz": [], "note": "Sınava Girmedi"}}, {"id": "no_262", "no": "262", "name": "ABDULĞANİ ALKAN", "p1Name": "SALAHADDİN ALKAN (Baba)", "p1Phone": "05422470808", "p2Name": "", "p2Phone": "", "score": 0, "streak": 0, "extraSources": [], "exam1": {"rank": 99, "matD": 0, "matY": 0, "matNet": 0.0, "fenD": 0, "fenY": 0, "totalNet": 0.0, "lgsScore": 0.0, "note": "Denemeye Girmedi"}, "mebi1": {"matD": 0, "matY": 0, "matB": 20, "matNet": 0.0, "fenNet": 0.0, "turNet": 0.0, "puan": 0.0, "diff": 0.0, "note": "Sınava Girmedi"}, "intro1": {"matD": 0, "matY": 0, "matB": 20, "matNet": 0.0, "fenNet": 0.0, "turNet": 0.0, "topNet": 0.0, "puan": 0.0, "yuzdelik": 0.0, "subeSira": 99, "okulSira": 999, "diffMebi": 0.0, "dogruKaz": [], "yanlisKaz": [], "note": "Sınava Girmedi"}}, {"id": "no_396", "no": "396", "name": "DİJLE NEVAL LUZUM", "p1Name": "AYSEL LUZUM (Anne)", "p1Phone": "05428408663", "p2Name": "EYÜP LUZUM (Baba)", "p2Phone": "05415873328", "score": 45, "streak": 3, "extraSources": [], "exam1": {"rank": 6, "matD": 0, "matY": 0, "matNet": 0.0, "fenD": 10, "fenY": 7, "totalNet": 31.01, "lgsScore": 290.46, "note": "⏱️ SÜRE TUZAĞI: Fen 10D yaptı, Matematik kitapçığına hiç dokunmadı (Tamamen Boş)!"}, "mebi1": {"matD": 2, "matY": 0, "matB": 18, "matNet": 2.0, "fenNet": 2.33, "turNet": 3.67, "puan": 239.96, "diff": 2.0, "note": "🌟 BÜYÜK GELİŞİM! Sallamayı azalttı ve netini +2.0 Net artırdı!"}, "intro1": {"matD": 0, "matY": 0, "matB": 20, "matNet": 0.0, "fenNet": 1.67, "turNet": 4.67, "topNet": 20.01, "puan": 246.67, "yuzdelik": 63.32, "subeSira": 14, "okulSira": 41, "diffMebi": -2.0, "dogruKaz": [], "yanlisKaz": [], "note": "⏱️ SÜRE / TERCİH SORUNU! Puanı yüksek (246.67) ama Matematikte 20 soruyu da boş bırakmış (0D 0Y)!"}}, {"id": "no_421", "no": "421", "name": "ECRİN TURAN", "p1Name": "AYŞE TURAN (Anne)", "p1Phone": "05435102852", "p2Name": "MEHMET KOYUNCU", "p2Phone": "", "score": 15, "streak": 1, "extraSources": [], "exam1": {"rank": 9, "matD": 3, "matY": 5, "matNet": 1.33, "fenD": 11, "fenY": 9, "totalNet": 27.67, "lgsScore": 285.81, "note": "👍 3 Doğru var, Fen 11D iyi; Matematikte sallamayı bırakmalı."}, "mebi1": {"matD": 1, "matY": 6, "matB": 13, "matNet": -1.0, "fenNet": 3.33, "turNet": -1.0, "puan": 215.67, "diff": -2.33, "note": "⚠️ 1 Doğrusu var ama hâlâ 6 yanlış işaretlemiş. Yanlışları kesmeli!"}, "intro1": {"matD": 3, "matY": 3, "matB": 14, "matNet": 2.0, "fenNet": -2.0, "turNet": 6.33, "topNet": 22.33, "puan": 251.56, "yuzdelik": 60.72, "subeSira": 13, "okulSira": 36, "diffMebi": 3.0, "dogruKaz": ["Karekök Toplama/Çıkarma", "Karekök Çarpma/Bölme", "Aralarında Asal Sayılar"], "yanlisKaz": ["Üslü Temel Kurallar", "Bilimsel Gösterim", "Karekök Tahmin (İki Sayı Arası)"], "note": "🚀 BÜYÜK SIÇRAMA! MEBİ'ye göre netini +3.0 Net artırdı (3D 3Y)! ✅ Doğru: Karekök Toplama/Çıkarma, Karekök Çarpma/Bölme, Aralarında Asal Sayılar. ❌ Yanlış: Üslü Temel Kurallar, Bilimsel Gösterim, Karekök Tahmin (İki Sayı Arası)."}}, {"id": "no_424", "no": "424", "name": "EDA YAĞMUR ELİŞ", "p1Name": "MEHMET ELİŞ (Baba)", "p1Phone": "05422739736", "p2Name": "BESRA ELİŞ (Anne)", "p2Phone": "05416427271", "score": -10, "streak": 0, "extraSources": [], "exam1": {"rank": 25, "matD": 0, "matY": 0, "matNet": 0.0, "fenD": 2, "fenY": 18, "totalNet": -10.0, "lgsScore": 161.51, "note": "❌ Tüm denemede 60 yanlış işaretlemiş, birebir rehberlik gerekli."}, "mebi1": {"matD": 0, "matY": 1, "matB": 19, "matNet": -0.33, "fenNet": 1.33, "turNet": -2.0, "puan": 203.48, "diff": -0.33, "note": "👍 0D 1Y (19 Boş) - Sallamayı kontrol altına aldı."}, "intro1": {"matD": 0, "matY": 5, "matB": 15, "matNet": -1.67, "fenNet": 1.33, "turNet": 2.67, "topNet": 2.33, "puan": 205.22, "yuzdelik": 87.46, "subeSira": 22, "okulSira": 85, "diffMebi": -1.34, "dogruKaz": [], "yanlisKaz": ["Karekök Toplama/Çıkarma", "Üslü Temel Kurallar", "Bilimsel Gösterim", "Karekök Tahmin (İki Sayı Arası)", "Tam Sayı Kuvvetleri"], "note": "⚠️ 0 Doğru 5 Yanlış (-1.67 Net). ❌ Yanlış: Karekök Toplama/Çıkarma, Üslü Temel Kurallar, Bilimsel Gösterim."}}, {"id": "no_505", "no": "505", "name": "ENES KALUL", "p1Name": "EYLEM KALUL (Abla)", "p1Phone": "05424432729", "p2Name": "TELLİ KALUL (Anne)", "p2Phone": "05455702065", "score": 15, "streak": 1, "extraSources": [], "exam1": {"rank": 17, "matD": 3, "matY": 5, "matNet": 1.33, "fenD": 8, "fenY": 10, "totalNet": 22.67, "lgsScore": 264.76, "note": "👍 3 Doğru yakalamış, 5 yanlışı boş bıraksa 3 net!"}, "mebi1": {"matD": 3, "matY": 3, "matB": 14, "matNet": 2.0, "fenNet": 5.67, "turNet": 0.33, "puan": 238.41, "diff": 0.67, "note": "📈 Netini +0.67 artırdı (3D 3Y, 14 Boş)."}, "intro1": {"matD": 4, "matY": 4, "matB": 12, "matNet": 2.67, "fenNet": 2.0, "turNet": 2.67, "topNet": 15.67, "puan": 242.57, "yuzdelik": 65.67, "subeSira": 16, "okulSira": 43, "diffMebi": 0.67, "dogruKaz": ["Bilimsel Gösterim", "Karekök Çarpma/Bölme", "Çarpanlar ve Katlar", "a√b ve Kök İçine Alma"], "yanlisKaz": ["Karekök Tahmin (İki Sayı Arası)", "Tam Sayı Kuvvetleri", "Aralarında Asal Sayılar", "Ondalık Çözümleme"], "note": "👑 SINIF ZİRVESİ & SÜPER SIÇRAMA! MEBİ'den +0.67 Net artışla 2.67 Nete çıktı (4D 4Y)! ✅ Doğru: Bilimsel Gösterim, Karekök Çarpma/Bölme, Çarpanlar ve Katlar, a√b ve Kök İçine Alma. ❌ Yanlış: Karekök Tahmin (İki Sayı Arası), Tam Sayı Kuvvetleri, Aralarında Asal Sayılar."}}, {"id": "no_602", "no": "602", "name": "İLKNUR DEVECİ", "p1Name": "ZELİHA DEVECİ (Anne)", "p1Phone": "05466063963", "p2Name": "AHMET DEVECİ (Baba)", "p2Phone": "05413902228", "score": 30, "streak": 2, "extraSources": [], "exam1": {"rank": 19, "matD": 3, "matY": 5, "matNet": 1.33, "fenD": 10, "fenY": 10, "totalNet": 20.34, "lgsScore": 256.6, "note": "👍 3 Doğru yapmış, yanlış işaretlemeyi azaltmalı."}, "mebi1": {"matD": 2, "matY": 4, "matB": 14, "matNet": 0.67, "fenNet": 0.33, "turNet": 3.0, "puan": 229.97, "diff": -0.66, "note": "👍 2D 4Y (14 Boş) - Sallamayı kontrol altına aldı."}, "intro1": {"matD": 0, "matY": 0, "matB": 20, "matNet": 0.0, "fenNet": 0.0, "turNet": 0.0, "topNet": 0.0, "puan": 0.0, "yuzdelik": 0.0, "subeSira": 99, "okulSira": 999, "diffMebi": 0.0, "dogruKaz": [], "yanlisKaz": [], "note": "Sınava Girmedi"}}, {"id": "no_614", "no": "614", "name": "ZEYNEP SUDE GÜRKAN", "p1Name": "MEHMET GÜRKAN (Baba)", "p1Phone": "05427358626", "p2Name": "ZÜBEYDE GÜRKAN (Anne)", "p2Phone": "05455816331", "score": 25, "streak": 2, "extraSources": [], "exam1": {"rank": 5, "matD": 4, "matY": 6, "matNet": 2.0, "fenD": 9, "fenY": 11, "totalNet": 31.0, "lgsScore": 290.71, "note": "👍 4 Doğru güzel başlangıç! 6 yanlışı boş bıraksa 4.00 net olacaktı."}, "mebi1": {"matD": 0, "matY": 0, "matB": 20, "matNet": 0.0, "fenNet": 0.0, "turNet": 0.0, "puan": 0.0, "diff": 0.0, "note": "Sınava Girmedi"}, "intro1": {"matD": 0, "matY": 1, "matB": 19, "matNet": -0.33, "fenNet": 0.0, "turNet": 10.67, "topNet": 22.34, "puan": 260.29, "yuzdelik": 56.23, "subeSira": 8, "okulSira": 29, "diffMebi": -0.33, "dogruKaz": [], "yanlisKaz": ["Bilimsel Gösterim"], "note": "⚠️ 0 Doğru 1 Yanlış (-0.33 Net). ❌ Yanlış: Bilimsel Gösterim."}}, {"id": "no_727", "no": "727", "name": "TUBA GÜNEŞ", "p1Name": "GÜLER GÜNEŞ (Anne)", "p1Phone": "05419215477", "p2Name": "AYŞEGÜL GÜNEŞ (Abla)", "p2Phone": "05437174708", "score": 15, "streak": 1, "extraSources": [], "exam1": {"rank": 99, "matD": 0, "matY": 0, "matNet": 0.0, "fenD": 0, "fenY": 0, "totalNet": 0.0, "lgsScore": 0.0, "note": "Denemeye Girmedi"}, "mebi1": {"matD": 1, "matY": 0, "matB": 19, "matNet": 1.0, "fenNet": 3.0, "turNet": -2.33, "puan": 220.32, "diff": 1.0, "note": "🎯 SIFIR HATA! 1 Doğru 0 Yanlış! Boş bırakma taktiğini harika uyguladı!"}, "intro1": {"matD": 0, "matY": 1, "matB": 19, "matNet": -0.33, "fenNet": 4.67, "turNet": 7.33, "topNet": 23.01, "puan": 263.72, "yuzdelik": 54.48, "subeSira": 6, "okulSira": 27, "diffMebi": -1.33, "dogruKaz": [], "yanlisKaz": ["Üslü Temel Kurallar"], "note": "⚠️ 0 Doğru 1 Yanlış (-0.33 Net). ❌ Yanlış: Üslü Temel Kurallar."}}, {"id": "no_771", "no": "771", "name": "KÜBRA KUTLU", "p1Name": "SEYDİ KUTLU (Baba)", "p1Phone": "05422529179", "p2Name": "AYSEL KUTLU (Anne)", "p2Phone": "05465964023", "score": 15, "streak": 1, "extraSources": [], "exam1": {"rank": 20, "matD": 1, "matY": 7, "matNet": -1.33, "fenD": 11, "fenY": 9, "totalNet": 21.68, "lgsScore": 252.24, "note": "⚠️ Fen 11D güzel ama Matematikte 7 yanlış sallamış."}, "mebi1": {"matD": 4, "matY": 3, "matB": 13, "matNet": 3.0, "fenNet": -0.33, "turNet": 2.33, "puan": 229.61, "diff": 4.33, "note": "🚀 SÜPER SIÇRAMA! İSEM'den +4.33 Net artışla 3.0 Nete çıktı (4D 3Y)!"}, "intro1": {"matD": 0, "matY": 1, "matB": 19, "matNet": -0.33, "fenNet": 0.0, "turNet": 2.33, "topNet": 11.0, "puan": 220.82, "yuzdelik": 78.28, "subeSira": 20, "okulSira": 66, "diffMebi": -3.33, "dogruKaz": [], "yanlisKaz": ["Çarpanlar ve Katlar"], "note": "⚠️ 0 Doğru 1 Yanlış (-0.33 Net). ❌ Yanlış: Çarpanlar ve Katlar."}}, {"id": "no_777", "no": "777", "name": "ZEYNEP ASLANDAĞ", "p1Name": "AYŞE ASLANDAĞ (Anne)", "p1Phone": "05433867660", "p2Name": "MEHMET ASLANDAĞ (Baba)", "p2Phone": "05415403268", "score": 35, "streak": 2, "extraSources": [], "exam1": {"rank": 14, "matD": 5, "matY": 5, "matNet": 3.33, "fenD": 11, "fenY": 8, "totalNet": 26.66, "lgsScore": 274.77, "note": "🌟 5 DOĞRU (3.33 Net) ile Matematik netinde sınıf 2.'si!"}, "mebi1": {"matD": 1, "matY": 1, "matB": 18, "matNet": 0.67, "fenNet": 1.33, "turNet": -0.33, "puan": 216.33, "diff": -2.66, "note": "👍 1D 1Y (18 Boş) - Sallamayı kontrol altına aldı."}, "intro1": {"matD": 0, "matY": 1, "matB": 19, "matNet": -0.33, "fenNet": 2.67, "turNet": 5.33, "topNet": 13.67, "puan": 238.03, "yuzdelik": 68.37, "subeSira": 17, "okulSira": 46, "diffMebi": -1.0, "dogruKaz": [], "yanlisKaz": ["Ondalık Çözümleme"], "note": "⚠️ 0 Doğru 1 Yanlış (-0.33 Net). ❌ Yanlış: Ondalık Çözümleme."}}, {"id": "no_805", "no": "805", "name": "SİNAN ŞEYHUN", "p1Name": "VASFİYE ŞEYHUN (Anne)", "p1Phone": "05438023221", "p2Name": "BEKİR ŞEYHUN (Baba)", "p2Phone": "05444157824", "score": 25, "streak": 2, "extraSources": [], "exam1": {"rank": 10, "matD": 4, "matY": 7, "matNet": 1.67, "fenD": 9, "fenY": 11, "totalNet": 28.66, "lgsScore": 285.34, "note": "⚠️ 4 Doğru yapmış ama 7 yanlış yüzünden neti 1.67'ye düşmüş."}, "mebi1": {"matD": 4, "matY": 4, "matB": 12, "matNet": 2.67, "fenNet": 2.67, "turNet": 0.0, "puan": 237.31, "diff": 1.0, "note": "📈 Netini +1.0 artırdı (4D 4Y, 12 Boş)."}, "intro1": {"matD": 5, "matY": 8, "matB": 7, "matNet": 2.33, "fenNet": 0.33, "turNet": 5.33, "topNet": 23.32, "puan": 256.9, "yuzdelik": 57.99, "subeSira": 10, "okulSira": 31, "diffMebi": -0.34, "dogruKaz": ["Karekök Toplama/Çıkarma", "Karekök Çarpma/Bölme", "Aralarında Asal Sayılar", "Ondalık Çözümleme"], "yanlisKaz": ["Üslü Temel Kurallar", "Bilimsel Gösterim", "Karekök Tahmin (İki Sayı Arası)", "Çarpanlar ve Katlar", "Tam Kare Sayılar", "Tam Sayı Kuvvetleri"], "note": "🌟 İSTİKRARLI BAŞARI! 5D 8Y (2.33 Net) ile üst grupta! ✅ Doğru: Karekök Toplama/Çıkarma, Karekök Çarpma/Bölme, Aralarında Asal Sayılar, Ondalık Çözümleme. ❌ Yanlış: Üslü Temel Kurallar, Bilimsel Gösterim, Karekök Tahmin (İki Sayı Arası)."}}, {"id": "no_807", "no": "807", "name": "ELİF NUR ORHAN", "p1Name": "ARZU ORHAN (Anne)", "p1Phone": "05422959222", "p2Name": "MESUT ORHAN (Baba)", "p2Phone": "05467271482", "score": 15, "streak": 0, "extraSources": [], "exam1": {"rank": 16, "matD": 1, "matY": 5, "matNet": -0.67, "fenD": 8, "fenY": 10, "totalNet": 25.33, "lgsScore": 268.25, "note": "⚠️ 5 yanlış işaretlemiş, sadece emin olduğu kazanım sorularını çözmeli."}, "mebi1": {"matD": 1, "matY": 5, "matB": 14, "matNet": -0.67, "fenNet": 1.0, "turNet": 3.33, "puan": 225.54, "diff": 0.0, "note": "👍 1D 5Y (14 Boş) - Sallamayı kontrol altına aldı."}, "intro1": {"matD": 2, "matY": 3, "matB": 15, "matNet": 1.0, "fenNet": 6.33, "turNet": 6.33, "topNet": 29.32, "puan": 279.45, "yuzdelik": 46.99, "subeSira": 2, "okulSira": 19, "diffMebi": 1.67, "dogruKaz": ["Karekök Toplama/Çıkarma", "Üslü Temel Kurallar"], "yanlisKaz": ["Bilimsel Gösterim", "Karekök Tahmin (İki Sayı Arası)", "Karekök Çarpma/Bölme"], "note": "🚀 BÜYÜK SIÇRAMA! MEBİ'ye göre netini +1.67 Net artırdı (2D 3Y)! ✅ Doğru: Karekök Toplama/Çıkarma, Üslü Temel Kurallar. ❌ Yanlış: Bilimsel Gösterim, Karekök Tahmin (İki Sayı Arası), Karekök Çarpma/Bölme."}}, {"id": "no_921", "no": "921", "name": "ELİFNUR CİN", "p1Name": "MEHMET CİN (Baba)", "p1Phone": "05330158206", "p2Name": "FATMA CİN (Anne)", "p2Phone": "05468236476", "score": 10, "streak": 1, "extraSources": [], "exam1": {"rank": 3, "matD": 0, "matY": 1, "matNet": -0.33, "fenD": 11, "fenY": 5, "totalNet": 38.0, "lgsScore": 316.86, "note": "⏱️ SÜRE TUZAĞI: Türkçe 16D, Fen 11D yaptı ama Matematiğe hiç geçemedi!"}, "mebi1": {"matD": 0, "matY": 0, "matB": 20, "matNet": 0.0, "fenNet": 1.67, "turNet": 3.67, "puan": 218.35, "diff": 0.33, "note": "📈 Netini +0.33 artırdı (0D 0Y, 20 Boş)."}, "intro1": {"matD": 3, "matY": 3, "matB": 14, "matNet": 2.0, "fenNet": 0.67, "turNet": 7.0, "topNet": 31.67, "puan": 274.85, "yuzdelik": 49.17, "subeSira": 3, "okulSira": 21, "diffMebi": 2.0, "dogruKaz": ["Karekök Toplama/Çıkarma", "Karekök Çarpma/Bölme", "Aralarında Asal Sayılar"], "yanlisKaz": ["Üslü Temel Kurallar", "Bilimsel Gösterim", "Karekök Tahmin (İki Sayı Arası)"], "note": "🚀 BÜYÜK SIÇRAMA! MEBİ'ye göre netini +2.0 Net artırdı (3D 3Y)! ✅ Doğru: Karekök Toplama/Çıkarma, Karekök Çarpma/Bölme, Aralarında Asal Sayılar. ❌ Yanlış: Üslü Temel Kurallar, Bilimsel Gösterim, Karekök Tahmin (İki Sayı Arası)."}}, {"id": "no_957", "no": "957", "name": "HİCRET PAÇAL", "p1Name": "HACİRE PAÇAL (Anne)", "p1Phone": "05413667642", "p2Name": "MEHMET ŞERİF PAÇAL (Baba)", "p2Phone": "05462492306", "score": 20, "streak": 2, "extraSources": [], "exam1": {"rank": 18, "matD": 2, "matY": 4, "matNet": 0.67, "fenD": 8, "fenY": 11, "totalNet": 23.34, "lgsScore": 259.21, "note": "👍 2 Doğru var, kazanım tekrarlarıyla 5 doğruyu hedeflemeli."}, "mebi1": {"matD": 4, "matY": 1, "matB": 15, "matNet": 3.67, "fenNet": 6.0, "turNet": 6.33, "puan": 286.33, "diff": 3.0, "note": "🚀 SÜPER SIÇRAMA! İSEM'den +3.0 Net artışla 3.67 Nete çıktı (4D 1Y)!"}, "intro1": {"matD": 1, "matY": 1, "matB": 18, "matNet": 0.67, "fenNet": 5.0, "turNet": 4.33, "topNet": 19.33, "puan": 253.26, "yuzdelik": 59.8, "subeSira": 11, "okulSira": 33, "diffMebi": -3.0, "dogruKaz": ["Üslü Temel Kurallar"], "yanlisKaz": ["Ondalık Çözümleme"], "note": "👍 1D 1Y (18B = 0.67 Net). ✅ Doğru: Üslü Temel Kurallar. ❌ Yanlış: Ondalık Çözümleme."}}, {"id": "no_984", "no": "984", "name": "KADİR YILDIRIM", "p1Name": "LOKMAN YILDIRIM (Baba)", "p1Phone": "05389729442", "p2Name": "SAKİNE YILDIRIM (Anne)", "p2Phone": "05447475050", "score": 25, "streak": 1, "extraSources": [], "exam1": {"rank": 13, "matD": 1, "matY": 6, "matNet": -1.0, "fenD": 5, "fenY": 9, "totalNet": 30.33, "lgsScore": 280.58, "note": "⚠️ Türkçe 14D, Din 10D harika ama Matematikte 6 yanlış sallamış."}, "mebi1": {"matD": 0, "matY": 0, "matB": 20, "matNet": 0.0, "fenNet": 5.67, "turNet": 5.33, "puan": 253.24, "diff": 1.0, "note": "📈 Netini +1.0 artırdı (0D 0Y, 20 Boş)."}, "intro1": {"matD": 0, "matY": 2, "matB": 18, "matNet": -0.67, "fenNet": 8.0, "turNet": 6.0, "topNet": 23.67, "puan": 267.85, "yuzdelik": 52.6, "subeSira": 4, "okulSira": 24, "diffMebi": -0.67, "dogruKaz": [], "yanlisKaz": ["Karekök Toplama/Çıkarma", "Tam Sayı Kuvvetleri"], "note": "⚠️ 0 Doğru 2 Yanlış (-0.67 Net). ❌ Yanlış: Karekök Toplama/Çıkarma, Tam Sayı Kuvvetleri."}}, {"id": "no_1014", "no": "1014", "name": "MELEK NUR ÇELİK", "p1Name": "SAADET ÇELİK (Anne)", "p1Phone": "05426103880", "p2Name": "SİNAN ÇELİK (Baba)", "p2Phone": "05435736391", "score": 15, "streak": 1, "extraSources": [], "exam1": {"rank": 7, "matD": 4, "matY": 6, "matNet": 2.0, "fenD": 7, "fenY": 8, "totalNet": 29.66, "lgsScore": 286.47, "note": "👍 4 Doğru yakalamış! Emin olmadığı 6 soruyu boş bırakmalı."}, "mebi1": {"matD": 1, "matY": 0, "matB": 19, "matNet": 1.0, "fenNet": 4.67, "turNet": 1.33, "puan": 240.43, "diff": -1.0, "note": "🎯 SIFIR HATA! 1 Doğru 0 Yanlış! Boş bırakma taktiğini harika uyguladı!"}, "intro1": {"matD": 0, "matY": 0, "matB": 20, "matNet": 0.0, "fenNet": 6.0, "turNet": 10.0, "topNet": 32.33, "puan": 289.33, "yuzdelik": 42.72, "subeSira": 1, "okulSira": 17, "diffMebi": -1.0, "dogruKaz": [], "yanlisKaz": [], "note": "⏱️ SÜRE / TERCİH SORUNU! Puanı yüksek (289.33) ama Matematikte 20 soruyu da boş bırakmış (0D 0Y)!"}}, {"id": "no_1115", "no": "1115", "name": "MUHAMMED MURSİ ÇİDACI", "p1Name": "TUBA ÇİDACI (Abla)", "p1Phone": "05538593763", "p2Name": "ÜVEYŞ ÇİDACI (Anne)", "p2Phone": "05459771647", "score": 10, "streak": 1, "extraSources": [], "exam1": {"rank": 8, "matD": 4, "matY": 3, "matNet": 3.0, "fenD": 6, "fenY": 10, "totalNet": 28.33, "lgsScore": 286.24, "note": "👏 4 Doğru 3 Yanlış (3.00 Net) - Sınıftaki en dengeli matematik netlerinden!"}, "mebi1": {"matD": 0, "matY": 0, "matB": 20, "matNet": 0.0, "fenNet": 3.0, "turNet": 2.33, "puan": 226.67, "diff": -3.0, "note": "⏱️ Matematikte tüm soruları (20B) boş bırakmış, kolay soru seçmeli."}, "intro1": {"matD": 2, "matY": 1, "matB": 17, "matNet": 1.67, "fenNet": 4.33, "turNet": 0.33, "topNet": 7.0, "puan": 223.78, "yuzdelik": 76.55, "subeSira": 19, "okulSira": 60, "diffMebi": 1.67, "dogruKaz": ["a√b ve Kök İçine Alma", "Aralarında Asal Sayılar"], "yanlisKaz": ["Karekök Toplama/Çıkarma"], "note": "🚀 BÜYÜK SIÇRAMA! MEBİ'ye göre netini +1.67 Net artırdı (2D 1Y)! ✅ Doğru: a√b ve Kök İçine Alma, Aralarında Asal Sayılar. ❌ Yanlış: Karekök Toplama/Çıkarma."}}, {"id": "no_1132", "no": "1132", "name": "MUSTAFA BAŞKUT", "p1Name": "HANİFİ BAŞKUT (Baba)", "p1Phone": "05423483655", "p2Name": "MAKBULE BAŞKUT (Anne)", "p2Phone": "05433263589", "score": 30, "streak": 2, "extraSources": [], "exam1": {"rank": 2, "matD": 0, "matY": 1, "matNet": -0.33, "fenD": 16, "fenY": 3, "totalNet": 43.34, "lgsScore": 327.67, "note": "⏱️ SÜRE TUZAĞI: Fen'den 16D 3Y yaptı ama Matematiğe hiç vakit bırakmadı!"}, "mebi1": {"matD": 1, "matY": 1, "matB": 18, "matNet": 0.67, "fenNet": 7.0, "turNet": 7.0, "puan": 280.01, "diff": 1.0, "note": "📈 Netini +1.0 artırdı (1D 1Y, 18 Boş)."}, "intro1": {"matD": 0, "matY": 0, "matB": 20, "matNet": 0.0, "fenNet": 4.0, "turNet": 7.0, "topNet": 20.33, "puan": 257.6, "yuzdelik": 57.65, "subeSira": 9, "okulSira": 30, "diffMebi": -0.67, "dogruKaz": [], "yanlisKaz": [], "note": "⏱️ SÜRE / TERCİH SORUNU! Puanı yüksek (257.6) ama Matematikte 20 soruyu da boş bırakmış (0D 0Y)!"}}, {"id": "no_1144", "no": "1144", "name": "ÖMER ACAR", "p1Name": "SABAHAT ACAR (Anne)", "p1Phone": "05365534171", "p2Name": "MUHAMMET EFE ACAR (Abi)", "p2Phone": "05364778903", "score": 20, "streak": 2, "extraSources": [], "exam1": {"rank": 15, "matD": 6, "matY": 10, "matNet": 2.67, "fenD": 6, "fenY": 13, "totalNet": 23.67, "lgsScore": 271.49, "note": "🚨 6 DOĞRU ile en çok doğru yapan 2. öğrenci! Ama 10 yanlışla 3.33 netini çöpe atmış!"}, "mebi1": {"matD": 3, "matY": 9, "matB": 8, "matNet": 0.0, "fenNet": 0.67, "turNet": 1.0, "puan": 211.56, "diff": -2.67, "note": "⚠️ 3 Doğrusu var ama hâlâ 9 yanlış işaretlemiş. Yanlışları kesmeli!"}, "intro1": {"matD": 5, "matY": 7, "matB": 8, "matNet": 2.67, "fenNet": -1.0, "turNet": 6.0, "topNet": 26.0, "puan": 261.74, "yuzdelik": 55.43, "subeSira": 7, "okulSira": 28, "diffMebi": 2.67, "dogruKaz": ["Karekök Toplama/Çıkarma", "Karekök Çarpma/Bölme", "a√b ve Kök İçine Alma", "Aralarında Asal Sayılar", "Ondalık Çözümleme"], "yanlisKaz": ["Üslü Temel Kurallar", "Karekök Tahmin (İki Sayı Arası)", "Karekök Çarpma/Bölme", "Çarpanlar ve Katlar", "Tam Sayı Kuvvetleri", "10'un Kuvvetleri"], "note": "👑 SINIF ZİRVESİ & SÜPER SIÇRAMA! MEBİ'den +2.67 Net artışla 2.67 Nete çıktı (5D 7Y)! ✅ Doğru: Karekök Toplama/Çıkarma, Karekök Çarpma/Bölme, a√b ve Kök İçine Alma, Aralarında Asal Sayılar, Ondalık Çözümleme. ❌ Yanlış: Üslü Temel Kurallar, Karekök Tahmin (İki Sayı Arası), Karekök Çarpma/Bölme."}}, {"id": "no_1150", "no": "1150", "name": "ÖMER FARUK İSTER", "p1Name": "İPEK İSTER (Anne)", "p1Phone": "05427698226", "p2Name": "MEHMET EMİN İSTER (Baba)", "p2Phone": "05427696998", "score": 30, "streak": 2, "extraSources": [], "exam1": {"rank": 22, "matD": 3, "matY": 16, "matNet": -2.33, "fenD": 6, "fenY": 14, "totalNet": 11.32, "lgsScore": 225.24, "note": "🚨 REKOR SALLAMA: 3 Doğrusu var ama 16 YANLIŞ işaretlemiş! Boş bırakması şart!"}, "mebi1": {"matD": 2, "matY": 1, "matB": 17, "matNet": 1.67, "fenNet": -3.67, "turNet": 1.33, "puan": 202.78, "diff": 4.0, "note": "🌟 BÜYÜK GELİŞİM! Sallamayı azalttı ve netini +4.0 Net artırdı!"}, "intro1": {"matD": 0, "matY": 0, "matB": 20, "matNet": 0.0, "fenNet": 0.0, "turNet": 0.0, "topNet": 0.0, "puan": 0.0, "yuzdelik": 0.0, "subeSira": 99, "okulSira": 999, "diffMebi": 0.0, "dogruKaz": [], "yanlisKaz": [], "note": "Sınava Girmedi"}}, {"id": "no_1154", "no": "1154", "name": "RABİA ÇELİK", "p1Name": "İDE ÇELİK (Anne)", "p1Phone": "05431554494", "p2Name": "", "p2Phone": "", "score": 0, "streak": 0, "extraSources": [], "exam1": {"rank": 21, "matD": 1, "matY": 2, "matNet": 0.33, "fenD": 4, "fenY": 9, "totalNet": 8.66, "lgsScore": 229.51, "note": "🌱 Çok yanlış yapmamış (1D 2Y), temel kazanım sorusu seçmeli."}, "mebi1": {"matD": 3, "matY": 0, "matB": 17, "matNet": 3.0, "fenNet": 6.33, "turNet": 4.67, "puan": 265.94, "diff": 2.67, "note": "🚀 SÜPER SIÇRAMA! İSEM'den +2.67 Net artışla 3.0 Nete çıktı (3D 0Y)!"}, "intro1": {"matD": 0, "matY": 0, "matB": 20, "matNet": 0.0, "fenNet": 0.0, "turNet": -0.33, "topNet": 11.0, "puan": 215.09, "yuzdelik": 81.75, "subeSira": 21, "okulSira": 69, "diffMebi": -3.0, "dogruKaz": [], "yanlisKaz": [], "note": "⏱️ Matematikte hiç kalem oynatmamış (20 Boş). Kolay karekök ve ondalık soruları seçmeli."}}, {"id": "no_1168", "no": "1168", "name": "RÜMEYSA SIĞIRCI", "p1Name": "ÖZLEM SIĞIRCI (Anne)", "p1Phone": "05444317127", "p2Name": "", "p2Phone": "", "score": 30, "streak": 2, "extraSources": [], "exam1": {"rank": 12, "matD": 5, "matY": 6, "matNet": 3.0, "fenD": 9, "fenY": 10, "totalNet": 25.0, "lgsScore": 280.68, "note": "🔥 5 DOĞRU (3.00 Net)! Yanlışları boş bıraksa 5 nete çıkacak."}, "mebi1": {"matD": 4, "matY": 4, "matB": 12, "matNet": 2.67, "fenNet": -2.0, "turNet": 5.33, "puan": 243.75, "diff": -0.33, "note": "👍 4D 4Y (12 Boş) - Sallamayı kontrol altına aldı."}, "intro1": {"matD": 2, "matY": 5, "matB": 13, "matNet": 0.33, "fenNet": 1.0, "turNet": 4.0, "topNet": 13.0, "puan": 232.07, "yuzdelik": 71.91, "subeSira": 18, "okulSira": 49, "diffMebi": -2.34, "dogruKaz": ["Üslü Temel Kurallar", "Ondalık Çözümleme"], "yanlisKaz": ["Karekök Toplama/Çıkarma", "Bilimsel Gösterim", "Karekök Tahmin (İki Sayı Arası)", "Tam Sayı Kuvvetleri"], "note": "👍 2D 5Y (13B = 0.33 Net). ✅ Doğru: Üslü Temel Kurallar, Ondalık Çözümleme. ❌ Yanlış: Karekök Toplama/Çıkarma, Bilimsel Gösterim, Karekök Tahmin (İki Sayı Arası)."}}, {"id": "no_9133", "no": "9133", "name": "YAĞMUR ÖZBAKIRCI", "p1Name": "ALİ ÖZBAKIRCI (Baba)", "p1Phone": "05422003865", "p2Name": "ÖZLEM ÖZBAKIRCI (Anne)", "p2Phone": "05426723865", "score": 0, "streak": 0, "extraSources": [], "exam1": {"rank": 99, "matD": 0, "matY": 0, "matNet": 0.0, "fenD": 0, "fenY": 0, "totalNet": 0.0, "lgsScore": 0.0, "note": "Denemeye Girmedi"}, "mebi1": {"matD": 0, "matY": 0, "matB": 20, "matNet": 0.0, "fenNet": 0.0, "turNet": 0.0, "puan": 0.0, "diff": 0.0, "note": "Sınava Girmedi"}, "intro1": {"matD": 0, "matY": 0, "matB": 20, "matNet": 0.0, "fenNet": 0.0, "turNet": 0.0, "topNet": 0.0, "puan": 0.0, "yuzdelik": 0.0, "subeSira": 99, "okulSira": 999, "diffMebi": 0.0, "dogruKaz": [], "yanlisKaz": [], "note": "Sınava Girmedi"}}, {"id": "no_9134", "no": "9134", "name": "İBRAHİM ELİSA ELCELLO", "p1Name": "İBRAHİM ELCELLO (Baba)", "p1Phone": "05418998843", "p2Name": "", "p2Phone": "", "score": 0, "streak": 0, "extraSources": [], "exam1": {"rank": 99, "matD": 0, "matY": 0, "matNet": 0.0, "fenD": 0, "fenY": 0, "totalNet": 0.0, "lgsScore": 0.0, "note": "Denemeye Girmedi"}, "mebi1": {"matD": 0, "matY": 0, "matB": 20, "matNet": 0.0, "fenNet": 0.0, "turNet": 0.0, "puan": 0.0, "diff": 0.0, "note": "Sınava Girmedi"}, "intro1": {"matD": 0, "matY": 0, "matB": 20, "matNet": 0.0, "fenNet": 0.0, "turNet": 0.0, "topNet": 0.0, "puan": 0.0, "yuzdelik": 0.0, "subeSira": 99, "okulSira": 999, "diffMebi": 0.0, "dogruKaz": [], "yanlisKaz": [], "note": "Sınava Girmedi"}}], "dailyRecords": {"2026-10-21": {"no_94": {"hw": null, "review": false, "board": false}, "no_107": {"hw": null, "review": false, "board": false}, "no_126": {"hw": null, "review": false, "board": false}, "no_158": {"hw": null, "review": false, "board": false}, "no_160": {"hw": null, "review": false, "board": false}, "no_193": {"hw": null, "review": false, "board": false}, "no_262": {"hw": null, "review": false, "board": false}, "no_396": {"hw": null, "review": false, "board": false}, "no_421": {"hw": null, "review": false, "board": false}, "no_424": {"hw": null, "review": false, "board": false}, "no_505": {"hw": null, "review": false, "board": false}, "no_602": {"hw": null, "review": false, "board": false}, "no_614": {"hw": null, "review": false, "board": false}, "no_727": {"hw": null, "review": false, "board": false}, "no_771": {"hw": null, "review": false, "board": false}, "no_777": {"hw": null, "review": false, "board": false}, "no_805": {"hw": null, "review": false, "board": false}, "no_807": {"hw": null, "review": false, "board": false}, "no_921": {"hw": null, "review": false, "board": false}, "no_957": {"hw": null, "review": false, "board": false}, "no_984": {"hw": null, "review": false, "board": false}, "no_1014": {"hw": null, "review": false, "board": false}, "no_1115": {"hw": null, "review": false, "board": false}, "no_1132": {"hw": null, "review": false, "board": false}, "no_1144": {"hw": null, "review": false, "board": false}, "no_1150": {"hw": null, "review": false, "board": false}, "no_1154": {"hw": null, "review": false, "board": false}, "no_1168": {"hw": null, "review": false, "board": false}, "no_9133": {"hw": null, "review": false, "board": false}, "no_9134": {"hw": null, "review": false, "board": false}, "no_9135": {"hw": null, "review": false, "board": false}, "no_9252": {"hw": "full", "review": false, "board": false}}, "2026-10-22": {"no_94": {"hw": "none", "review": false, "board": true}, "no_107": {"hw": "half", "review": false, "board": false}, "no_126": {"hw": null, "review": false, "board": false}, "no_158": {"hw": "full", "review": false, "board": false}, "no_160": {"hw": "full", "review": false, "board": false}, "no_193": {"hw": "full", "review": false, "board": false}, "no_262": {"hw": null, "review": false, "board": false}, "no_396": {"hw": "full", "review": false, "board": false}, "no_421": {"hw": "full", "review": false, "board": false}, "no_424": {"hw": "none", "review": false, "board": false}, "no_505": {"hw": "none", "review": false, "board": false}, "no_602": {"hw": "half", "review": false, "board": false}, "no_614": {"hw": "half", "review": false, "board": false}, "no_727": {"hw": "half", "review": false, "board": true}, "no_771": {"hw": "full", "review": false, "board": false}, "no_777": {"hw": "full", "review": false, "board": false}, "no_805": {"hw": "half", "review": false, "board": false}, "no_807": {"hw": "full", "review": false, "board": false}, "no_921": {"hw": "half", "review": false, "board": false}, "no_957": {"hw": "none", "review": false, "board": false}, "no_984": {"hw": "half", "review": false, "board": false}, "no_1014": {"hw": "none", "review": false, "board": false}, "no_1115": {"hw": "full", "review": false, "board": true}, "no_1132": {"hw": "full", "review": false, "board": false}, "no_1144": {"hw": "none", "review": false, "board": false}, "no_1150": {"hw": "half", "review": false, "board": false}, "no_1154": {"hw": "none", "review": false, "board": false}, "no_1168": {"hw": "half", "review": false, "board": false}, "no_9133": {"hw": null, "review": false, "board": false}, "no_9134": {"hw": null, "review": false, "board": false}, "no_9135": {"hw": null, "review": false, "board": false}, "no_9252": {"hw": null, "review": false, "board": false}}, "2026-10-23": {"no_94": {"hw": "full", "review": false, "board": false}, "no_107": {"hw": "full", "review": false, "board": false}, "no_126": {"hw": null, "review": false, "board": false}, "no_158": {"hw": "full", "review": false, "board": true}, "no_160": {"hw": "none", "review": false, "board": false}, "no_193": {"hw": null, "review": false, "board": true}, "no_262": {"hw": null, "review": false, "board": false}, "no_396": {"hw": "full", "review": false, "board": true}, "no_421": {"hw": "none", "review": false, "board": false}, "no_424": {"hw": "none", "review": false, "board": false}, "no_505": {"hw": "full", "review": false, "board": false}, "no_602": {"hw": "full", "review": false, "board": false}, "no_614": {"hw": "full", "review": false, "board": false}, "no_727": {"hw": "none", "review": false, "board": false}, "no_771": {"hw": "none", "review": false, "board": false}, "no_777": {"hw": "half", "review": false, "board": true}, "no_805": {"hw": "full", "review": false, "board": false}, "no_807": {"hw": "full", "review": false, "board": false}, "no_921": {"hw": "none", "review": false, "board": false}, "no_957": {"hw": "full", "review": false, "board": true}, "no_984": {"hw": "full", "review": false, "board": true}, "no_1014": {"hw": "half", "review": false, "board": false}, "no_1115": {"hw": "none", "review": false, "board": false}, "no_1132": {"hw": "half", "review": false, "board": false}, "no_1144": {"hw": "full", "review": false, "board": true}, "no_1150": {"hw": "full", "review": false, "board": true}, "no_1154": {"hw": null, "review": false, "board": false}, "no_1168": {"hw": "full", "review": false, "board": true}, "no_9133": {"hw": null, "review": false, "board": false}, "no_9134": {"hw": null, "review": false, "board": false}, "no_9135": {"hw": null, "review": false, "board": false}, "no_9252": {"hw": null, "review": false, "board": false}}, "2026-10-26": {"no_94": {"hw": null, "review": false, "board": false}, "no_107": {"hw": "full", "review": false, "board": false}, "no_126": {"hw": null, "review": false, "board": false}, "no_158": {"hw": "full", "review": true, "board": false}, "no_160": {"hw": "full", "review": false, "board": false}, "no_193": {"hw": null, "review": false, "board": true}, "no_262": {"hw": null, "review": false, "board": false}, "no_396": {"hw": "full", "review": false, "board": false}, "no_421": {"hw": "full", "review": false, "board": false}, "no_424": {"hw": null, "review": false, "board": false}, "no_505": {"hw": "half", "review": false, "board": true}, "no_602": {"hw": "full", "review": false, "board": true}, "no_614": {"hw": "full", "review": false, "board": false}, "no_727": {"hw": "full", "review": false, "board": false}, "no_771": {"hw": "full", "review": false, "board": false}, "no_777": {"hw": "full", "review": false, "board": true}, "no_805": {"hw": "full", "review": false, "board": false}, "no_807": {"hw": "none", "review": false, "board": false}, "no_921": {"hw": "full", "review": false, "board": false}, "no_957": {"hw": "full", "review": false, "board": false}, "no_984": {"hw": null, "review": false, "board": true}, "no_1014": {"hw": "full", "review": false, "board": true}, "no_1115": {"hw": null, "review": false, "board": false}, "no_1132": {"hw": "full", "review": false, "board": true}, "no_1144": {"hw": "full", "review": false, "board": false}, "no_1150": {"hw": "full", "review": false, "board": false}, "no_1154": {"hw": null, "review": false, "board": true}, "no_1168": {"hw": "full", "review": false, "board": false}, "no_9133": {"hw": null, "review": false, "board": false}, "no_9134": {"hw": null, "review": false, "board": false}, "no_9135": {"hw": null, "review": false, "board": false}}}};
   let appState = {
     className: '8-A',
     currentTopic: 'Üslü İfadeler Kazanım Testi',
@@ -1800,7 +1848,116 @@
     } catch (e) {}
   }
 
+  // KALICI HAFIZA (IndexedDB + localStorage) VE AKILLI BİRLEŞTİRME YARDIMCILARI
+  function calcScoreMagnitude(state) {
+    if (!state || !Array.isArray(state.students)) return 0;
+    return state.students.reduce((sum, s) => sum + Math.abs(Number(s.score) || 0) + (Array.isArray(s.extraSources) ? s.extraSources.length * 15 : 0), 0);
+  }
+
+  function mergeStaticMetadata(targetState) {
+    if (!targetState || !Array.isArray(targetState.students)) return;
+    targetState.students.forEach(st => {
+      const bakedSt = BAKED_SYNC_STATE.students.find(b => b.id === st.id || (b.no && b.no === st.no));
+      if (bakedSt) {
+        if (bakedSt.exam1) st.exam1 = Object.assign({}, bakedSt.exam1, st.exam1 || {});
+        if (bakedSt.mebi1) {
+          const prevMebiReward = st.mebi1 && st.mebi1.mebiRewarded;
+          st.mebi1 = Object.assign({}, bakedSt.mebi1);
+          if (prevMebiReward) st.mebi1.mebiRewarded = true;
+        }
+        if (bakedSt.intro1) {
+          const prevIntroReward = st.intro1 && st.intro1.introRewarded;
+          st.intro1 = Object.assign({}, bakedSt.intro1);
+          if (prevIntroReward) st.intro1.introRewarded = true;
+        }
+        if (!Array.isArray(st.extraSources)) st.extraSources = bakedSt.extraSources ? [...bakedSt.extraSources] : [];
+      }
+    });
+    // Eksik öğrenci varsa ekle
+    BAKED_SYNC_STATE.students.forEach(b => {
+      if (!targetState.students.some(st => st.id === b.id)) {
+        targetState.students.push(JSON.parse(JSON.stringify(b)));
+      }
+    });
+  }
+
+  function unionDailyRecords(localDays, remoteDays) {
+    const merged = Object.assign({}, localDays || {});
+    if (!remoteDays) return merged;
+    Object.keys(remoteDays).forEach(dt => {
+      if (!merged[dt]) {
+        merged[dt] = JSON.parse(JSON.stringify(remoteDays[dt]));
+      } else {
+        Object.keys(remoteDays[dt]).forEach(sid => {
+          const r = remoteDays[dt][sid];
+          const l = merged[dt][sid];
+          if (!l || (!l.hw && !l.review && !l.board)) {
+            merged[dt][sid] = r;
+          } else if (r && (r.hw || r.review || r.board)) {
+            merged[dt][sid] = {
+              hw: r.hw || l.hw,
+              review: Boolean(r.review || l.review),
+              board: Boolean(r.board || l.board)
+            };
+          }
+        });
+      }
+    });
+    return merged;
+  }
+
+  function saveToIndexedDB(stateObj) {
+    try {
+      const req = indexedDB.open(IDB_NAME, 1);
+      req.onupgradeneeded = e => {
+        const db = e.target.result;
+        if (!db.objectStoreNames.contains(IDB_STORE)) db.createObjectStore(IDB_STORE);
+      };
+      req.onsuccess = e => {
+        try {
+          const db = e.target.result;
+          const tx = db.transaction(IDB_STORE, 'readwrite');
+          tx.objectStore(IDB_STORE).put(JSON.stringify(stateObj), 'state_v5');
+        } catch (err) {}
+      };
+    } catch (err) {}
+  }
+
+  function loadFromIndexedDB(cb) {
+    try {
+      const req = indexedDB.open(IDB_NAME, 1);
+      req.onupgradeneeded = e => {
+        const db = e.target.result;
+        if (!db.objectStoreNames.contains(IDB_STORE)) db.createObjectStore(IDB_STORE);
+      };
+      req.onsuccess = e => {
+        try {
+          const db = e.target.result;
+          const tx = db.transaction(IDB_STORE, 'readonly');
+          const getReq = tx.objectStore(IDB_STORE).get('state_v5');
+          getReq.onsuccess = () => {
+            if (getReq.result) {
+              try { cb(JSON.parse(getReq.result)); return; } catch (ex) {}
+            }
+            cb(null);
+          };
+          getReq.onerror = () => cb(null);
+        } catch (err) { cb(null); }
+      };
+      req.onerror = () => cb(null);
+    } catch (err) { cb(null); }
+  }
+
+  function persistLocalAll() {
+    try { localStorage.setItem(STORAGE_KEY, JSON.stringify(appState)); } catch (e) {}
+    saveToIndexedDB(appState);
+  }
+
   function initApp() {
+    if (navigator.storage && navigator.storage.persist) {
+      navigator.storage.persist().catch(() => {});
+    }
+
     // Eski V2 verisi varsa taşı, yoksa V3'ten oku
     const savedV3 = localStorage.getItem(STORAGE_KEY);
     const savedV2 = localStorage.getItem('LGS_8A_ODEV_TAKIP_V2_REAL');
@@ -1811,22 +1968,17 @@
       try { appState = JSON.parse(savedV2); } catch (e) {}
     }
 
-    if (!appState.students || appState.students.length === 0 || (appState.updatedAt || 0) < (BAKED_SYNC_STATE.updatedAt || 0)) {
+    // KRİTİK KORUMA: Yerel hafızada öğrenci puanları varsa ASLA BAKED_SYNC_STATE ile ezme!
+    if (!appState.students || appState.students.length === 0) {
       appState = JSON.parse(JSON.stringify(BAKED_SYNC_STATE));
-      localStorage.setItem(STORAGE_KEY, JSON.stringify(appState));
     } else {
-      // Mevcut öğrencilere exam1 ve extraSources alanlarını ekle
-      appState.students.forEach(st => {
-        const bakedSt = BAKED_SYNC_STATE.students.find(b => b.id === st.id);
-        if (!st.exam1 && bakedSt && bakedSt.exam1) st.exam1 = bakedSt.exam1;
-        if (bakedSt && bakedSt.mebi1) st.mebi1 = Object.assign({}, bakedSt.mebi1, st.mebi1 || {});
-        if (!Array.isArray(st.extraSources)) st.extraSources = (bakedSt && bakedSt.extraSources) ? bakedSt.extraSources : [];
-      });
+      mergeStaticMetadata(appState);
     }
 
     if (!appState.currentDate) {
       appState.currentDate = new Date().toISOString().slice(0, 10);
     }
+    persistLocalAll();
 
     document.getElementById('hwTopicInput').value = appState.currentTopic || 'Üslü İfadeler Kazanım Testi';
     document.getElementById('hwDateInput').value = appState.currentDate;
@@ -1846,7 +1998,32 @@
 
     ensureDateRecord(appState.currentDate);
     renderAll();
+
+    // IndexedDB yedek kontrolü (Tarayıcı localStorage'ı sildiyse IndexedDB'den geri kurtarır!)
+    loadFromIndexedDB(idbState => {
+      if (idbState && Array.isArray(idbState.students)) {
+        const idbMag = calcScoreMagnitude(idbState);
+        const curMag = calcScoreMagnitude(appState);
+        if ((idbState.updatedAt || 0) > (appState.updatedAt || 0) && idbMag >= curMag) {
+          smartApplyRemoteFull(idbState, 'Cihaz Yedek Hafızası', true);
+        }
+      }
+      // Ardından Kalıcı Bulut Veritabanından son puanları çek!
+      pullFromCloud(true).finally(() => {
+        cloudBootDone = true;
+      });
+    });
+
     initLiveSync();
+
+    // 45 saniyede bir sessiz bulut kontrolü (MEB/FATİH ağında MQTT kapalı olsa bile senkron sürer!)
+    setInterval(() => {
+      if (!document.hidden) pullFromCloud(true);
+    }, 45000);
+
+    document.addEventListener('visibilitychange', () => {
+      if (!document.hidden) pullFromCloud(true);
+    });
 
     // Tahtada açık unutulursa otomatik kilitleme için tıklama/dokunma dinleyicisi
     ['click', 'touchstart', 'keydown'].forEach(evt => {
@@ -1937,7 +2114,212 @@
     return false;
   }
 
-  // CANLI SENKRONİZASYON (MQTT WebSockets ile Telefon <-> Akıllı Tahta)
+  // KALICI BULUT PAKETLEME (Compact v5: ~1.5 KB, MEB/HTTPS 443 uyumlu)
+  function packScoresForCloud(state) {
+    const s = {};
+    (state.students || []).forEach(st => {
+      const sc = Number(st.score) || 0;
+      const strk = Number(st.streak) || 0;
+      const mr = (st.mebi1 && st.mebi1.mebiRewarded) ? 1 : 0;
+      const ir = (st.intro1 && st.intro1.introRewarded) ? 1 : 0;
+      const ex = Array.isArray(st.extraSources) ? st.extraSources.map(e => [e.date || '', e.book || e.title || '', e.count || '']) : [];
+      if (sc !== 0 || strk !== 0 || mr || ir || ex.length > 0) {
+        s[st.id] = ex.length > 0 ? [sc, strk, mr, ir, ex] : [sc, strk, mr, ir];
+      }
+    });
+    return {
+      v: 5,
+      u: state.updatedAt || Date.now(),
+      cd: state.currentDate || '',
+      ct: state.currentTopic || '',
+      s: s
+    };
+  }
+
+  function packDaysForCloud(state) {
+    const allDates = Object.keys(state.dailyRecords || {}).sort().reverse();
+    const d = {};
+    let kept = 0;
+    for (const dt of allDates) {
+      if (kept >= 12) break; // Son 12 aktif gün bulutta tutulur (~2.5 KB)
+      const dayObj = state.dailyRecords[dt] || {};
+      const dayC = {};
+      let hasAny = false;
+      Object.keys(dayObj).forEach(sid => {
+        const r = dayObj[sid];
+        if (!r) return;
+        const h = r.hw === 'full' ? 'f' : (r.hw === 'half' ? 'h' : (r.hw === 'none' ? 'n' : '-'));
+        const rv = r.review ? 1 : 0;
+        const bd = r.board ? 1 : 0;
+        if (h !== '-' || rv || bd) {
+          dayC[sid] = `${h}${rv}${bd}`;
+          hasAny = true;
+        }
+      });
+      if (hasAny) {
+        d[dt] = dayC;
+        kept++;
+      }
+    }
+    return { v: 5, u: state.updatedAt || Date.now(), d: d };
+  }
+
+  function unpackCloudToFullState(packedScores, packedDays) {
+    const base = JSON.parse(JSON.stringify(BAKED_SYNC_STATE));
+    base.updatedAt = packedScores.u || 0;
+    if (packedScores.cd) base.currentDate = packedScores.cd;
+    if (packedScores.ct) base.currentTopic = packedScores.ct;
+    const scMap = packedScores.s || {};
+    base.students.forEach(st => {
+      const arr = scMap[st.id];
+      if (arr) {
+        st.score = Number(arr[0]) || 0;
+        st.streak = Number(arr[1]) || 0;
+        if (st.mebi1) st.mebi1.mebiRewarded = Boolean(arr[2]);
+        if (st.intro1) st.intro1.introRewarded = Boolean(arr[3]);
+        if (Array.isArray(arr[4])) {
+          st.extraSources = arr[4].map(e => ({ date: e[0] || '', book: e[1] || '', count: e[2] || '' }));
+        } else {
+          st.extraSources = [];
+        }
+      } else {
+        st.score = 0;
+        st.streak = 0;
+        st.extraSources = [];
+      }
+    });
+    const decodedDays = {};
+    if (packedDays && packedDays.d) {
+      Object.keys(packedDays.d).forEach(dt => {
+        decodedDays[dt] = {};
+        const dm = packedDays.d[dt];
+        Object.keys(dm).forEach(sid => {
+          const code = String(dm[sid] || '-00');
+          const hc = code[0];
+          decodedDays[dt][sid] = {
+            hw: hc === 'f' ? 'full' : (hc === 'h' ? 'half' : (hc === 'n' ? 'none' : null)),
+            review: code[1] === '1',
+            board: code[2] === '1'
+          };
+        });
+      });
+    }
+    base.dailyRecords = decodedDays;
+    return base;
+  }
+
+  function smartApplyRemoteFull(remoteState, sourceName, silent = false) {
+    if (!remoteState || !Array.isArray(remoteState.students)) return false;
+    mergeStaticMetadata(remoteState);
+
+    const localTs = appState.updatedAt || 0;
+    const remoteTs = remoteState.updatedAt || 0;
+    const localMag = calcScoreMagnitude(appState);
+    const remoteMag = calcScoreMagnitude(remoteState);
+
+    const isLocalFreshBaked = localTs <= (BAKED_SYNC_STATE.updatedAt || 0) + 1000;
+
+    // EZİLME KORUMASI: Gelen paket yerel puanları 40+ puan birden düşürüyorsa ve eski/boş bir cihaz gibi görünüyorsa EZME!
+    if (!isLocalFreshBaked && localMag > 60 && remoteMag < localMag - 40) {
+      appState.dailyRecords = unionDailyRecords(appState.dailyRecords, remoteState.dailyRecords);
+      persistLocalAll();
+      if (!silent) showToast(`🛡️ Koruma Aktif: ${sourceName} verisi daha düşük puanlı olduğu için mevcut puanlarınız korundu!`);
+      return false;
+    }
+
+    if (remoteTs > localTs || (isLocalFreshBaked && remoteTs > 0 && remoteMag > 0)) {
+      const mergedDays = unionDailyRecords(appState.dailyRecords, remoteState.dailyRecords);
+      appState = remoteState;
+      appState.dailyRecords = mergedDays;
+      mergeStaticMetadata(appState);
+      ensureDateRecord(appState.currentDate);
+      persistLocalAll();
+
+      const topicEl = document.getElementById('hwTopicInput');
+      const dateEl = document.getElementById('hwDateInput');
+      if (topicEl) topicEl.value = appState.currentTopic || '';
+      if (dateEl) dateEl.value = appState.currentDate || '';
+      renderAll();
+      if (!silent) {
+        playTone('success');
+        showToast(`☁️ ${sourceName} üzerinden güncel puanlar yüklendi!`);
+      }
+      return true;
+    }
+    return false;
+  }
+
+  async function pullFromCloud(silent = false) {
+    const statusEl = document.getElementById('cloudBackupStatusText');
+    try {
+      const [resS, resD] = await Promise.all([
+        fetch(`${CLOUD_SCORES_URL}?t=${Date.now()}`, { cache: 'no-store' }),
+        fetch(`${CLOUD_DAYS_URL}?t=${Date.now()}`, { cache: 'no-store' }).catch(() => null)
+      ]);
+      if (!resS.ok) throw new Error('Cloud fetch error');
+      const txtS = (await resS.text()).trim();
+      if (!txtS || txtS === '""' || txtS === 'null') {
+        if (!silent) showToast('☁️ Bulutta henüz yeni kayıt yok, cihazınızdaki veriler kullanılıyor.');
+        return;
+      }
+      let parsedS = JSON.parse(txtS);
+      if (typeof parsedS === 'string') parsedS = JSON.parse(parsedS);
+      if (!parsedS || !parsedS.s) return;
+
+      let parsedD = null;
+      if (resD && resD.ok) {
+        const txtD = (await resD.text()).trim();
+        if (txtD && txtD !== '""' && txtD !== 'null') {
+          try {
+            parsedD = JSON.parse(txtD);
+            if (typeof parsedD === 'string') parsedD = JSON.parse(parsedD);
+          } catch (e) {}
+        }
+      }
+
+      const fullRemote = unpackCloudToFullState(parsedS, parsedD);
+      lastCloudScoreMag = Math.max(lastCloudScoreMag, calcScoreMagnitude(fullRemote));
+      const applied = smartApplyRemoteFull(fullRemote, 'Kalıcı Bulut', silent);
+      if (statusEl) {
+        const saat = new Date().toLocaleTimeString('tr-TR', { hour: '2-digit', minute: '2-digit' });
+        statusEl.textContent = `☁️ Kalıcı Bulut Bağlı • Son Kontrol: ${saat} (Ezilme Korumalı)`;
+      }
+      if (!applied && !silent) {
+        showToast('✅ Cihazınızdaki puanlar zaten en güncel durumda!');
+      }
+    } catch (err) {
+      if (!silent) showToast('⚠️ Bulut sunucusuna ulaşılamadı, yerel hafıza aktif.');
+    }
+  }
+
+  async function pushToCloudNow(force = false) {
+    const curMag = calcScoreMagnitude(appState);
+    // Güvenlik: Eğer cihaz ilk bulut kontrolünü yapmadan düşük puanla bulutu ezmeye çalışırsa engelle
+    if (!force && lastCloudScoreMag > 60 && curMag < lastCloudScoreMag - 40) {
+      showToast('🛡️ Bulutta daha yüksek puanlı kayıt var! Üzerine yazmak için "Buluta Kaydet & Eşitle" butonunu kullanın.');
+      return;
+    }
+    const statusEl = document.getElementById('cloudBackupStatusText');
+    try {
+      const pScores = JSON.stringify(packScoresForCloud(appState));
+      const pDays = JSON.stringify(packDaysForCloud(appState));
+      const [r1, r2] = await Promise.all([
+        fetch(CLOUD_SCORES_URL, { method: 'POST', headers: { 'Content-Type': 'text/plain' }, body: pScores }),
+        fetch(CLOUD_DAYS_URL, { method: 'POST', headers: { 'Content-Type': 'text/plain' }, body: pDays })
+      ]);
+      if (r1.ok) {
+        lastCloudScoreMag = curMag;
+        const saat = new Date().toLocaleTimeString('tr-TR', { hour: '2-digit', minute: '2-digit' });
+        if (statusEl) statusEl.textContent = `✅ Kalıcı Buluta Kaydedildi (${saat}) • Asla Kaybolmaz!`;
+        const dot = document.getElementById('syncDot');
+        if (dot) dot.classList.add('online');
+      }
+    } catch (e) {
+      if (statusEl) statusEl.textContent = '💾 Çevrimdışı: Değişiklikler cihaz hafızasında güvende';
+    }
+  }
+
+  // CANLI SENKRONİZASYON (MQTT WebSockets + Kalıcı HTTPS Bulut Birlikte)
   function initLiveSync() {
     const dot = document.getElementById('syncDot');
     const txt = document.getElementById('syncStatusText');
@@ -1953,7 +2335,7 @@
 
       mqttClient.on('connect', () => {
         dot.classList.add('online');
-        txt.textContent = 'Canlı Senkron: Bağlı (Tahta ↔ Telefon)';
+        txt.textContent = 'Canlı Senkron + Kalıcı Bulut Aktif';
         mqttClient.subscribe(MQTT_TOPIC_STATE, { qos: 1 });
         mqttClient.subscribe(MQTT_TOPIC_ACTION, { qos: 0 });
       });
@@ -1964,16 +2346,7 @@
           if (data.senderId === clientId) return; // Kendi mesajımızı yoksay
 
           if (topic === MQTT_TOPIC_STATE && data.state) {
-            // Gelen veri daha yeniyse veya bizde henüz işlem yoksa güncelle
-            if ((data.state.updatedAt || 0) >= (appState.updatedAt || 0)) {
-              appState = data.state;
-              localStorage.setItem(STORAGE_KEY, JSON.stringify(appState));
-              document.getElementById('hwTopicInput').value = appState.currentTopic || '';
-              document.getElementById('hwDateInput').value = appState.currentDate || '';
-              renderAll();
-              playTone('success');
-              showToast('📲 Telefondan/Tahtadan canlı güncellendi!');
-            }
+            smartApplyRemoteFull(data.state, 'Tahta/Telefon Canlı', false);
           } else if (topic === MQTT_TOPIC_ACTION) {
             handleRemoteAction(data);
           }
@@ -1981,30 +2354,55 @@
       });
 
       mqttClient.on('offline', () => {
-        dot.classList.remove('online');
-        txt.textContent = 'Çevrimdışı (Yerel Kayıt Aktif)';
+        txt.textContent = 'Kalıcı Bulut Modu (HTTPS Aktif)';
       });
     } catch (e) {
-      txt.textContent = 'Yerel Mod';
+      txt.textContent = 'Kalıcı Bulut Modu';
     }
   }
 
-  function saveState(broadcast = true) {
+  function saveState(broadcast = true, forceCloud = false) {
     appState.updatedAt = Date.now();
-    localStorage.setItem(STORAGE_KEY, JSON.stringify(appState));
-    if (broadcast && mqttClient && mqttClient.connected) {
-      const packet = JSON.stringify({
-        senderId: clientId,
-        state: appState
-      });
-      // retain: true sayesinde telefon veya tahta sonradan açılsa bile son puan durumunu anında çeker!
-      mqttClient.publish(MQTT_TOPIC_STATE, packet, { qos: 1, retain: true });
+    persistLocalAll();
+    if (broadcast) {
+      if (mqttClient && mqttClient.connected) {
+        const packet = JSON.stringify({
+          senderId: clientId,
+          state: appState
+        });
+        mqttClient.publish(MQTT_TOPIC_STATE, packet, { qos: 1, retain: true });
+      }
+      if (cloudSaveTimer) clearTimeout(cloudSaveTimer);
+      cloudSaveTimer = setTimeout(() => {
+        pushToCloudNow(forceCloud);
+      }, forceCloud ? 10 : 500);
     }
   }
 
   function pushSyncNow() {
-    saveState(true);
-    showToast('🔄 Tüm puanlar buluta ve bağlı cihazlara gönderildi!');
+    saveState(true, true);
+    showToast('☁️ Tüm puanlar Kalıcı Buluta ve bağlı cihazlara gönderildi!');
+  }
+
+  function copyTextBackupForWhatsapp() {
+    const sorted = [...appState.students].sort((a, b) => (b.score || 0) - (a.score || 0));
+    const tarih = new Date().toLocaleDateString('tr-TR');
+    let text = `📊 *8-A LGS MATEMATİK PUAN YEDEĞİ (${tarih})*\n`;
+    text += `Konu: ${appState.currentTopic || '-'}\n\n`;
+    sorted.forEach((s, i) => {
+      const exCount = Array.isArray(s.extraSources) ? s.extraSources.length : 0;
+      const exStr = exCount > 0 ? ` | 📚${exCount} Ekstra` : '';
+      text += `${i + 1}. #${s.no} ${s.name}: *${s.score}p* (🔥${s.streak}${exStr})\n`;
+    });
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(() => {
+        showToast("📲 Puan yedeği kopyalandı! WhatsApp'tan kendinize yapıştırıp saklayabilirsiniz.");
+      }).catch(() => {
+        window.open('https://wa.me/?text=' + encodeURIComponent(text), '_blank');
+      });
+    } else {
+      window.open('https://wa.me/?text=' + encodeURIComponent(text), '_blank');
+    }
   }
 
   function broadcastAction(actionObj) {
@@ -2333,8 +2731,9 @@
           </div>
           <div class="parent-subline">
             <span class="rank-title-badge">${getRankTitle(student.score)}</span>
-            ${student.mebi1 ? `<span style="color:#38bdf8; font-weight:800;">• 📊 MEBİ: ${student.mebi1.matD}D ${student.mebi1.matY}Y (${student.mebi1.matNet} Net)</span>` : ''}
-            ${(student.mebi1 && student.mebi1.diff > 0) ? `<span style="background:rgba(16,185,129,0.2); border:1px solid #10b981; color:#6ee7b7; padding:0px 6px; border-radius:6px; font-weight:800;">🚀 +${student.mebi1.diff} Net Artış!</span>` : ''}
+            ${(student.mebi1 && student.mebi1.puan > 0) ? `<span style="color:#94a3b8; font-weight:700;">• MEBİ: ${student.mebi1.matNet}N</span>` : ''}
+            ${(student.intro1 && student.intro1.puan > 0) ? `<span style="color:#38bdf8; font-weight:800;">• 📊 İNTRO TG: ${student.intro1.matD}D ${student.intro1.matY}Y (${student.intro1.matNet} Net)</span>` : ''}
+            ${(student.intro1 && student.intro1.puan > 0 && student.intro1.diffMebi > 0) ? `<span style="background:rgba(16,185,129,0.2); border:1px solid #10b981; color:#6ee7b7; padding:0px 6px; border-radius:6px; font-weight:800;">🚀 İNTRO +${student.intro1.diffMebi} Net!</span>` : ''}
             ${isUnlocked ? `<span>• 👨‍👩‍👧 ${escapeHtml(student.p1Name || 'Veli')}</span>` : ''}
           </div>
           ${(student.extraSources && student.extraSources.length > 0) ? `
@@ -2875,53 +3274,82 @@
     showToast('Ekstra kaynak kaydı silindi (-15p).');
   }
 
-  // DENEME ANALİZİ VE ÖDÜL FONKSİYONLARI (MEBİ + İSEM KARŞILAŞTIRMALI)
+  // DENEME ANALİZİ VE ÖDÜL FONKSİYONLARI (İSEM + MEBİ + İNTRO TG 3 DENEME KARŞILAŞTIRMALI)
+  let currentExamSortMode = 'intro';
+
+  function setExamSortMode(mode) {
+    currentExamSortMode = mode;
+    renderExamTable();
+  }
+
   function renderExamTable() {
     const tbody = document.getElementById('examTableBody');
     if (!tbody) return;
     tbody.innerHTML = '';
 
     const sorted = [...appState.students].sort((a, b) => {
-      const mA = a.mebi1 ? a.mebi1.matNet : -99;
-      const mB = b.mebi1 ? b.mebi1.matNet : -99;
-      if (mB !== mA) return mB - mA;
-      return ((b.mebi1 && b.mebi1.puan) || 0) - ((a.mebi1 && a.mebi1.puan) || 0);
+      const iA = (a.intro1 && a.intro1.puan > 0) ? a.intro1.matNet : -99;
+      const iB = (b.intro1 && b.intro1.puan > 0) ? b.intro1.matNet : -99;
+      const mA = (a.mebi1 && a.mebi1.puan > 0) ? a.mebi1.matNet : -99;
+      const mB = (b.mebi1 && b.mebi1.puan > 0) ? b.mebi1.matNet : -99;
+      const pA = (a.intro1 && a.intro1.puan) || 0;
+      const pB = (b.intro1 && b.intro1.puan) || 0;
+
+      if (currentExamSortMode === 'mebi') {
+        if (mB !== mA) return mB - mA;
+        return iB - iA;
+      } else if (currentExamSortMode === 'puan') {
+        if (pB !== pA) return pB - pA;
+        return iB - iA;
+      } else {
+        if (iB !== iA) return iB - iA;
+        if (pB !== pA) return pB - pA;
+        return mB - mA;
+      }
     });
 
     sorted.forEach((s, idx) => {
-      const m = s.mebi1 || { matD: 0, matY: 0, matB: 20, matNet: 0, fenNet: 0, turNet: 0, puan: 0, diff: 0, note: '-' };
+      const ig = s.intro1 || { matD: 0, matY: 0, matB: 20, matNet: 0, fenNet: 0, turNet: 0, puan: 0, yuzdelik: 0, diffMebi: 0, note: 'Sınava Girmedi' };
+      const m = s.mebi1 || { matD: 0, matY: 0, matB: 20, matNet: 0, puan: 0 };
       const ex1 = s.exam1 || { matNet: 0, matD: 0, matY: 0, rank: 99 };
 
-      let netBadgeClass = 'exam-badge-warn';
-      if (m.matNet >= 2.0) netBadgeClass = 'exam-badge-good';
-      else if (m.matNet < 0) netBadgeClass = 'exam-badge-bad';
+      const hasIntro = ig.puan > 0;
+      const hasMebi = m.puan > 0;
+      const hasIsem = ex1.rank < 99;
 
-      const diffHtml = m.diff > 0
-        ? `<span class="exam-badge-good">🚀 +${m.diff} Net</span>`
-        : (m.diff < 0 ? `<span class="exam-badge-bad">${m.diff} Net</span>` : `<span style="color:#94a3b8;">0,00</span>`);
+      let netBadgeClass = 'exam-badge-warn';
+      if (!hasIntro) netBadgeClass = '';
+      else if (ig.matNet >= 2.0) netBadgeClass = 'exam-badge-good';
+      else if (ig.matNet < 0) netBadgeClass = 'exam-badge-bad';
+
+      let diffHtml = '<span style="color:#64748b;">-</span>';
+      if (hasIntro && hasMebi) {
+        if (ig.diffMebi > 0) diffHtml = `<span class="exam-badge-good">🚀 +${ig.diffMebi} Net</span>`;
+        else if (ig.diffMebi < 0) diffHtml = `<span class="exam-badge-bad">${ig.diffMebi} Net</span>`;
+        else diffHtml = `<span style="color:#94a3b8;">0,00</span>`;
+      }
 
       const tr = document.createElement('tr');
       tr.innerHTML = `
-        <td><b>${m.puan > 0 ? (idx + 1) + '.' : '-'}</b></td>
+        <td><b>${hasIntro ? (idx + 1) + '.' : '-'}</b></td>
         <td>
           <b>#${escapeHtml(s.no || '')} ${escapeHtml(s.name)}</b>
-          ${m.mebiRewarded ? '<span style="background:#10b981; color:#fff; font-size:10px; padding:1px 6px; border-radius:6px; margin-left:6px;">🏅 Ödül Aldı</span>' : ''}
+          ${ig.introRewarded ? '<span style="background:#38bdf8; color:#0f172a; font-weight:800; font-size:10px; padding:1px 6px; border-radius:6px; margin-left:6px;">🏅 İNTRO Ödülü</span>' : ''}
         </td>
-        <td>
-          <b style="color:#10b981;">${m.matD}D</b> /
-          <b style="color:#ef4444;">${m.matY}Y</b> /
-          <span style="color:#94a3b8;">${m.matB}B</span>
+        <td style="color:#94a3b8;">${hasIsem ? ex1.matNet + ' N (' + ex1.matD + 'D ' + ex1.matY + 'Y)' : '-'}</td>
+        <td style="color:#cbd5e1; font-weight:700;">${hasMebi ? m.matNet + ' N (' + m.matD + 'D ' + m.matY + 'Y)' : '-'}</td>
+        <td style="background:rgba(56,189,248,0.08);">
+          ${hasIntro ? `<b style="color:#10b981;">${ig.matD}D</b> / <b style="color:#ef4444;">${ig.matY}Y</b> / <span style="color:#94a3b8;">${ig.matB}B</span>` : '<span style="color:#64748b;">Girmedi</span>'}
         </td>
-        <td><span class="${netBadgeClass}">${m.matNet} Net</span></td>
-        <td style="color:#94a3b8;">${ex1.rank < 99 ? ex1.matNet + ' Net (' + ex1.matD + 'D ' + ex1.matY + 'Y)' : '-'}</td>
+        <td style="background:rgba(56,189,248,0.12);">${hasIntro ? `<span class="${netBadgeClass}">${ig.matNet} Net</span>` : '-'}</td>
         <td>${diffHtml}</td>
-        <td>Fen: <b>${m.fenNet}</b> | Tür: <b>${m.turNet}</b></td>
-        <td><b style="color:#facc15;">${m.puan > 0 ? m.puan.toFixed(1) : '-'}</b></td>
-        <td style="font-size:12px; color:#e2e8f0; max-width:290px;">${escapeHtml(m.note || '')}</td>
+        <td>${hasIntro ? `Fen: <b>${ig.fenNet}</b> | Tür: <b>${ig.turNet}</b>` : '-'}</td>
+        <td>${hasIntro ? `<b style="color:#facc15;">${ig.puan.toFixed(1)}</b> <span style="font-size:11px; color:#94a3b8;">(%${ig.yuzdelik})</span>` : '-'}</td>
+        <td style="font-size:11.5px; color:#e2e8f0; max-width:310px;">${escapeHtml(ig.note || (m.note || ''))}</td>
         <td class="teacher-only">
           <div style="display:flex; gap:5px;">
-            <button class="chk-btn full" onclick="giveExamBonus('${s.id}', 15, 'MEBİ Deneme Gelişim Ödülü')">🏅 +15p</button>
-            <button class="chk-btn extra-src" onclick="giveExamBonus('${s.id}', 25, 'MEBİ Deneme Üstün Başarı Ödülü')">🌟 +25p</button>
+            <button class="chk-btn full" onclick="giveExamBonus('${s.id}', 15, 'İNTRO TG Deneme Gelişim Ödülü')">🏅 +15p</button>
+            <button class="chk-btn extra-src" onclick="giveExamBonus('${s.id}', 25, 'İNTRO TG Deneme Üstün Başarı Ödülü')">🌟 +25p</button>
           </div>
         </td>
       `;
@@ -2934,52 +3362,52 @@
     const st = appState.students.find(s => s.id === studentId);
     if (!st) return;
     st.score += pts;
-    if (!st.mebi1) st.mebi1 = {};
-    st.mebi1.mebiRewarded = true;
+    if (!st.intro1) st.intro1 = {};
+    st.intro1.introRewarded = true;
     playTone('success');
     saveState();
     renderAll();
     showToast(`🏅 ${st.name} (${reason}) ile +${pts} Puan kazandı!`);
   }
 
-  function rewardMebiImprovers() {
+  function rewardIntroImprovers() {
     if (!requireTeacherAuth()) return;
     let count = 0;
     appState.students.forEach(s => {
-      if (s.mebi1 && s.mebi1.diff > 0 && !s.mebi1.mebiRewarded) {
+      if (s.intro1 && s.intro1.puan > 0 && s.intro1.diffMebi > 0 && !s.intro1.introRewarded) {
         s.score += 15;
-        s.mebi1.mebiRewarded = true;
+        s.intro1.introRewarded = true;
         count++;
       }
     });
     if (count === 0) {
-      showToast('Netini artıran öğrencilere zaten ödül verilmiş!');
+      showToast('İNTRO denemesinde netini artıran öğrencilere zaten ödül verilmiş!');
       return;
     }
     playTone('success');
     saveState();
     renderAll();
-    showToast(`🚀 İSEM'e göre netini artıran ${count} öğrenciye +15'er Gelişim Puanı eklendi!`);
+    showToast(`🚀 MEBİ'ye göre İNTRO'da netini artıran ${count} öğrenciye +15'er Gelişim Puanı eklendi!`);
   }
 
-  function rewardMebiTopNets() {
+  function rewardIntroTopNets() {
     if (!requireTeacherAuth()) return;
     let count = 0;
     appState.students.forEach(s => {
-      if (s.mebi1 && s.mebi1.matNet >= 2.0 && !s.mebi1.mebiRewarded) {
+      if (s.intro1 && s.intro1.puan > 0 && s.intro1.matNet >= 2.0 && !s.intro1.introRewarded) {
         s.score += 15;
-        s.mebi1.mebiRewarded = true;
+        s.intro1.introRewarded = true;
         count++;
       }
     });
     if (count === 0) {
-      showToast('2+ net yapan öğrencilere zaten ödül verilmiş!');
+      showToast('İNTRO denemesinde 2+ net yapan öğrencilere zaten ödül verilmiş!');
       return;
     }
     playTone('success');
     saveState();
     renderAll();
-    showToast(`🏅 MEBİ Denemesinde 2+ Net yapan ${count} öğrenciye +15'er Başarı Puanı eklendi!`);
+    showToast(`🏅 İNTRO TG Denemesinde 2+ Net yapan ${count} öğrenciye +15'er Başarı Puanı eklendi!`);
   }
 
   // Yardımcılar

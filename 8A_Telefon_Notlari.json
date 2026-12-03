@@ -2,7 +2,7 @@
   "className": "8-A",
   "currentTopic": "Üslü İfadeler İlk 50 soru",
   "currentDate": "2026-10-26",
-  "updatedAt": 1793123087781,
+  "updatedAt": 1793123097781,
   "students": [
     {
       "id": "no_94",
@@ -36,6 +36,31 @@
         "puan": 222.01,
         "diff": 1.33,
         "note": "🚀 SÜPER SIÇRAMA! İSEM'den +1.33 Net artışla 4.0 Nete çıktı (5D 3Y)!"
+      },
+      "intro1": {
+        "matD": 3,
+        "matY": 3,
+        "matB": 14,
+        "matNet": 2.0,
+        "fenNet": 1.67,
+        "turNet": 4.33,
+        "topNet": 21.0,
+        "puan": 252.86,
+        "yuzdelik": 60.05,
+        "subeSira": 12,
+        "okulSira": 35,
+        "diffMebi": -2.0,
+        "dogruKaz": [
+          "a√b ve Kök İçine Alma",
+          "Aralarında Asal Sayılar",
+          "Ondalık Çözümleme"
+        ],
+        "yanlisKaz": [
+          "Üslü Temel Kurallar",
+          "Karekök Tahmin (İki Sayı Arası)",
+          "Tam Sayı Kuvvetleri"
+        ],
+        "note": "🌟 İSTİKRARLI BAŞARI! 3D 3Y (2.0 Net) ile üst grupta! ✅ Doğru: a√b ve Kök İçine Alma, Aralarında Asal Sayılar, Ondalık Çözümleme. ❌ Yanlış: Üslü Temel Kurallar, Karekök Tahmin (İki Sayı Arası), Tam Sayı Kuvvetleri."
       }
     },
     {
@@ -70,6 +95,23 @@
         "puan": 247.97,
         "diff": 1.67,
         "note": "🌟 BÜYÜK GELİŞİM! Sallamayı azalttı ve netini +1.67 Net artırdı!"
+      },
+      "intro1": {
+        "matD": 0,
+        "matY": 0,
+        "matB": 20,
+        "matNet": 0.0,
+        "fenNet": 0.0,
+        "turNet": 0.0,
+        "topNet": 0.0,
+        "puan": 0.0,
+        "yuzdelik": 0.0,
+        "subeSira": 99,
+        "okulSira": 999,
+        "diffMebi": 0.0,
+        "dogruKaz": [],
+        "yanlisKaz": [],
+        "note": "Sınava Girmedi"
       }
     },
     {
@@ -103,6 +145,23 @@
         "turNet": 0.0,
         "puan": 0.0,
         "diff": 0.0,
+        "note": "Sınava Girmedi"
+      },
+      "intro1": {
+        "matD": 0,
+        "matY": 0,
+        "matB": 20,
+        "matNet": 0.0,
+        "fenNet": 0.0,
+        "turNet": 0.0,
+        "topNet": 0.0,
+        "puan": 0.0,
+        "yuzdelik": 0.0,
+        "subeSira": 99,
+        "okulSira": 999,
+        "diffMebi": 0.0,
+        "dogruKaz": [],
+        "yanlisKaz": [],
         "note": "Sınava Girmedi"
       }
     },
@@ -138,6 +197,33 @@
         "puan": 220.91,
         "diff": 3.0,
         "note": "🌟 BÜYÜK GELİŞİM! Sallamayı azalttı ve netini +3.0 Net artırdı!"
+      },
+      "intro1": {
+        "matD": 3,
+        "matY": 7,
+        "matB": 10,
+        "matNet": 0.67,
+        "fenNet": 6.67,
+        "turNet": 2.67,
+        "topNet": 15.68,
+        "puan": 246.17,
+        "yuzdelik": 63.66,
+        "subeSira": 15,
+        "okulSira": 42,
+        "diffMebi": -1.0,
+        "dogruKaz": [
+          "Üslü Temel Kurallar",
+          "Karekök Çarpma/Bölme"
+        ],
+        "yanlisKaz": [
+          "Bilimsel Gösterim",
+          "Karekök Tahmin (İki Sayı Arası)",
+          "Çarpanlar ve Katlar",
+          "a√b ve Kök İçine Alma",
+          "EBOB - EKOK Problemleri",
+          "Ondalık Çözümleme"
+        ],
+        "note": "👍 3D 7Y (10B = 0.67 Net). ✅ Doğru: Üslü Temel Kurallar, Karekök Çarpma/Bölme. ❌ Yanlış: Bilimsel Gösterim, Karekök Tahmin (İki Sayı Arası), Çarpanlar ve Katlar."
       }
     },
     {
@@ -172,6 +258,25 @@
         "puan": 244.35,
         "diff": -2.0,
         "note": "👑 SINIF ZİRVESİ! 5 Doğru 2 Yanlış (4.33 Net) ile lider!"
+      },
+      "intro1": {
+        "matD": 0,
+        "matY": 1,
+        "matB": 19,
+        "matNet": -0.33,
+        "fenNet": 4.0,
+        "turNet": 6.0,
+        "topNet": 26.67,
+        "puan": 265.39,
+        "yuzdelik": 53.68,
+        "subeSira": 5,
+        "okulSira": 25,
+        "diffMebi": -4.66,
+        "dogruKaz": [],
+        "yanlisKaz": [
+          "Çarpanlar ve Katlar"
+        ],
+        "note": "⚠️ 0 Doğru 1 Yanlış (-0.33 Net). ❌ Yanlış: Çarpanlar ve Katlar."
       }
     },
     {
@@ -206,6 +311,23 @@
         "puan": 208.59,
         "diff": -1.34,
         "note": "⚠️ 4 Doğrusu var ama hâlâ 8 yanlış işaretlemiş. Yanlışları kesmeli!"
+      },
+      "intro1": {
+        "matD": 0,
+        "matY": 0,
+        "matB": 20,
+        "matNet": 0.0,
+        "fenNet": 0.0,
+        "turNet": 0.0,
+        "topNet": 0.0,
+        "puan": 0.0,
+        "yuzdelik": 0.0,
+        "subeSira": 99,
+        "okulSira": 999,
+        "diffMebi": 0.0,
+        "dogruKaz": [],
+        "yanlisKaz": [],
+        "note": "Sınava Girmedi"
       }
     },
     {
@@ -239,6 +361,23 @@
         "turNet": 0.0,
         "puan": 0.0,
         "diff": 0.0,
+        "note": "Sınava Girmedi"
+      },
+      "intro1": {
+        "matD": 0,
+        "matY": 0,
+        "matB": 20,
+        "matNet": 0.0,
+        "fenNet": 0.0,
+        "turNet": 0.0,
+        "topNet": 0.0,
+        "puan": 0.0,
+        "yuzdelik": 0.0,
+        "subeSira": 99,
+        "okulSira": 999,
+        "diffMebi": 0.0,
+        "dogruKaz": [],
+        "yanlisKaz": [],
         "note": "Sınava Girmedi"
       }
     },
@@ -274,6 +413,23 @@
         "puan": 239.96,
         "diff": 2.0,
         "note": "🌟 BÜYÜK GELİŞİM! Sallamayı azalttı ve netini +2.0 Net artırdı!"
+      },
+      "intro1": {
+        "matD": 0,
+        "matY": 0,
+        "matB": 20,
+        "matNet": 0.0,
+        "fenNet": 1.67,
+        "turNet": 4.67,
+        "topNet": 20.01,
+        "puan": 246.67,
+        "yuzdelik": 63.32,
+        "subeSira": 14,
+        "okulSira": 41,
+        "diffMebi": -2.0,
+        "dogruKaz": [],
+        "yanlisKaz": [],
+        "note": "⏱️ SÜRE / TERCİH SORUNU! Puanı yüksek (246.67) ama Matematikte 20 soruyu da boş bırakmış (0D 0Y)!"
       }
     },
     {
@@ -308,6 +464,31 @@
         "puan": 215.67,
         "diff": -2.33,
         "note": "⚠️ 1 Doğrusu var ama hâlâ 6 yanlış işaretlemiş. Yanlışları kesmeli!"
+      },
+      "intro1": {
+        "matD": 3,
+        "matY": 3,
+        "matB": 14,
+        "matNet": 2.0,
+        "fenNet": -2.0,
+        "turNet": 6.33,
+        "topNet": 22.33,
+        "puan": 251.56,
+        "yuzdelik": 60.72,
+        "subeSira": 13,
+        "okulSira": 36,
+        "diffMebi": 3.0,
+        "dogruKaz": [
+          "Karekök Toplama/Çıkarma",
+          "Karekök Çarpma/Bölme",
+          "Aralarında Asal Sayılar"
+        ],
+        "yanlisKaz": [
+          "Üslü Temel Kurallar",
+          "Bilimsel Gösterim",
+          "Karekök Tahmin (İki Sayı Arası)"
+        ],
+        "note": "🚀 BÜYÜK SIÇRAMA! MEBİ'ye göre netini +3.0 Net artırdı (3D 3Y)! ✅ Doğru: Karekök Toplama/Çıkarma, Karekök Çarpma/Bölme, Aralarında Asal Sayılar. ❌ Yanlış: Üslü Temel Kurallar, Bilimsel Gösterim, Karekök Tahmin (İki Sayı Arası)."
       }
     },
     {
@@ -342,6 +523,29 @@
         "puan": 203.48,
         "diff": -0.33,
         "note": "👍 0D 1Y (19 Boş) - Sallamayı kontrol altına aldı."
+      },
+      "intro1": {
+        "matD": 0,
+        "matY": 5,
+        "matB": 15,
+        "matNet": -1.67,
+        "fenNet": 1.33,
+        "turNet": 2.67,
+        "topNet": 2.33,
+        "puan": 205.22,
+        "yuzdelik": 87.46,
+        "subeSira": 22,
+        "okulSira": 85,
+        "diffMebi": -1.34,
+        "dogruKaz": [],
+        "yanlisKaz": [
+          "Karekök Toplama/Çıkarma",
+          "Üslü Temel Kurallar",
+          "Bilimsel Gösterim",
+          "Karekök Tahmin (İki Sayı Arası)",
+          "Tam Sayı Kuvvetleri"
+        ],
+        "note": "⚠️ 0 Doğru 5 Yanlış (-1.67 Net). ❌ Yanlış: Karekök Toplama/Çıkarma, Üslü Temel Kurallar, Bilimsel Gösterim."
       }
     },
     {
@@ -376,6 +580,33 @@
         "puan": 238.41,
         "diff": 0.67,
         "note": "📈 Netini +0.67 artırdı (3D 3Y, 14 Boş)."
+      },
+      "intro1": {
+        "matD": 4,
+        "matY": 4,
+        "matB": 12,
+        "matNet": 2.67,
+        "fenNet": 2.0,
+        "turNet": 2.67,
+        "topNet": 15.67,
+        "puan": 242.57,
+        "yuzdelik": 65.67,
+        "subeSira": 16,
+        "okulSira": 43,
+        "diffMebi": 0.67,
+        "dogruKaz": [
+          "Bilimsel Gösterim",
+          "Karekök Çarpma/Bölme",
+          "Çarpanlar ve Katlar",
+          "a√b ve Kök İçine Alma"
+        ],
+        "yanlisKaz": [
+          "Karekök Tahmin (İki Sayı Arası)",
+          "Tam Sayı Kuvvetleri",
+          "Aralarında Asal Sayılar",
+          "Ondalık Çözümleme"
+        ],
+        "note": "👑 SINIF ZİRVESİ & SÜPER SIÇRAMA! MEBİ'den +0.67 Net artışla 2.67 Nete çıktı (4D 4Y)! ✅ Doğru: Bilimsel Gösterim, Karekök Çarpma/Bölme, Çarpanlar ve Katlar, a√b ve Kök İçine Alma. ❌ Yanlış: Karekök Tahmin (İki Sayı Arası), Tam Sayı Kuvvetleri, Aralarında Asal Sayılar."
       }
     },
     {
@@ -410,6 +641,23 @@
         "puan": 229.97,
         "diff": -0.66,
         "note": "👍 2D 4Y (14 Boş) - Sallamayı kontrol altına aldı."
+      },
+      "intro1": {
+        "matD": 0,
+        "matY": 0,
+        "matB": 20,
+        "matNet": 0.0,
+        "fenNet": 0.0,
+        "turNet": 0.0,
+        "topNet": 0.0,
+        "puan": 0.0,
+        "yuzdelik": 0.0,
+        "subeSira": 99,
+        "okulSira": 999,
+        "diffMebi": 0.0,
+        "dogruKaz": [],
+        "yanlisKaz": [],
+        "note": "Sınava Girmedi"
       }
     },
     {
@@ -444,6 +692,25 @@
         "puan": 0.0,
         "diff": 0.0,
         "note": "Sınava Girmedi"
+      },
+      "intro1": {
+        "matD": 0,
+        "matY": 1,
+        "matB": 19,
+        "matNet": -0.33,
+        "fenNet": 0.0,
+        "turNet": 10.67,
+        "topNet": 22.34,
+        "puan": 260.29,
+        "yuzdelik": 56.23,
+        "subeSira": 8,
+        "okulSira": 29,
+        "diffMebi": -0.33,
+        "dogruKaz": [],
+        "yanlisKaz": [
+          "Bilimsel Gösterim"
+        ],
+        "note": "⚠️ 0 Doğru 1 Yanlış (-0.33 Net). ❌ Yanlış: Bilimsel Gösterim."
       }
     },
     {
@@ -478,6 +745,25 @@
         "puan": 220.32,
         "diff": 1.0,
         "note": "🎯 SIFIR HATA! 1 Doğru 0 Yanlış! Boş bırakma taktiğini harika uyguladı!"
+      },
+      "intro1": {
+        "matD": 0,
+        "matY": 1,
+        "matB": 19,
+        "matNet": -0.33,
+        "fenNet": 4.67,
+        "turNet": 7.33,
+        "topNet": 23.01,
+        "puan": 263.72,
+        "yuzdelik": 54.48,
+        "subeSira": 6,
+        "okulSira": 27,
+        "diffMebi": -1.33,
+        "dogruKaz": [],
+        "yanlisKaz": [
+          "Üslü Temel Kurallar"
+        ],
+        "note": "⚠️ 0 Doğru 1 Yanlış (-0.33 Net). ❌ Yanlış: Üslü Temel Kurallar."
       }
     },
     {
@@ -512,6 +798,25 @@
         "puan": 229.61,
         "diff": 4.33,
         "note": "🚀 SÜPER SIÇRAMA! İSEM'den +4.33 Net artışla 3.0 Nete çıktı (4D 3Y)!"
+      },
+      "intro1": {
+        "matD": 0,
+        "matY": 1,
+        "matB": 19,
+        "matNet": -0.33,
+        "fenNet": 0.0,
+        "turNet": 2.33,
+        "topNet": 11.0,
+        "puan": 220.82,
+        "yuzdelik": 78.28,
+        "subeSira": 20,
+        "okulSira": 66,
+        "diffMebi": -3.33,
+        "dogruKaz": [],
+        "yanlisKaz": [
+          "Çarpanlar ve Katlar"
+        ],
+        "note": "⚠️ 0 Doğru 1 Yanlış (-0.33 Net). ❌ Yanlış: Çarpanlar ve Katlar."
       }
     },
     {
@@ -546,6 +851,25 @@
         "puan": 216.33,
         "diff": -2.66,
         "note": "👍 1D 1Y (18 Boş) - Sallamayı kontrol altına aldı."
+      },
+      "intro1": {
+        "matD": 0,
+        "matY": 1,
+        "matB": 19,
+        "matNet": -0.33,
+        "fenNet": 2.67,
+        "turNet": 5.33,
+        "topNet": 13.67,
+        "puan": 238.03,
+        "yuzdelik": 68.37,
+        "subeSira": 17,
+        "okulSira": 46,
+        "diffMebi": -1.0,
+        "dogruKaz": [],
+        "yanlisKaz": [
+          "Ondalık Çözümleme"
+        ],
+        "note": "⚠️ 0 Doğru 1 Yanlış (-0.33 Net). ❌ Yanlış: Ondalık Çözümleme."
       }
     },
     {
@@ -580,6 +904,35 @@
         "puan": 237.31,
         "diff": 1.0,
         "note": "📈 Netini +1.0 artırdı (4D 4Y, 12 Boş)."
+      },
+      "intro1": {
+        "matD": 5,
+        "matY": 8,
+        "matB": 7,
+        "matNet": 2.33,
+        "fenNet": 0.33,
+        "turNet": 5.33,
+        "topNet": 23.32,
+        "puan": 256.9,
+        "yuzdelik": 57.99,
+        "subeSira": 10,
+        "okulSira": 31,
+        "diffMebi": -0.34,
+        "dogruKaz": [
+          "Karekök Toplama/Çıkarma",
+          "Karekök Çarpma/Bölme",
+          "Aralarında Asal Sayılar",
+          "Ondalık Çözümleme"
+        ],
+        "yanlisKaz": [
+          "Üslü Temel Kurallar",
+          "Bilimsel Gösterim",
+          "Karekök Tahmin (İki Sayı Arası)",
+          "Çarpanlar ve Katlar",
+          "Tam Kare Sayılar",
+          "Tam Sayı Kuvvetleri"
+        ],
+        "note": "🌟 İSTİKRARLI BAŞARI! 5D 8Y (2.33 Net) ile üst grupta! ✅ Doğru: Karekök Toplama/Çıkarma, Karekök Çarpma/Bölme, Aralarında Asal Sayılar, Ondalık Çözümleme. ❌ Yanlış: Üslü Temel Kurallar, Bilimsel Gösterim, Karekök Tahmin (İki Sayı Arası)."
       }
     },
     {
@@ -614,6 +967,30 @@
         "puan": 225.54,
         "diff": 0.0,
         "note": "👍 1D 5Y (14 Boş) - Sallamayı kontrol altına aldı."
+      },
+      "intro1": {
+        "matD": 2,
+        "matY": 3,
+        "matB": 15,
+        "matNet": 1.0,
+        "fenNet": 6.33,
+        "turNet": 6.33,
+        "topNet": 29.32,
+        "puan": 279.45,
+        "yuzdelik": 46.99,
+        "subeSira": 2,
+        "okulSira": 19,
+        "diffMebi": 1.67,
+        "dogruKaz": [
+          "Karekök Toplama/Çıkarma",
+          "Üslü Temel Kurallar"
+        ],
+        "yanlisKaz": [
+          "Bilimsel Gösterim",
+          "Karekök Tahmin (İki Sayı Arası)",
+          "Karekök Çarpma/Bölme"
+        ],
+        "note": "🚀 BÜYÜK SIÇRAMA! MEBİ'ye göre netini +1.67 Net artırdı (2D 3Y)! ✅ Doğru: Karekök Toplama/Çıkarma, Üslü Temel Kurallar. ❌ Yanlış: Bilimsel Gösterim, Karekök Tahmin (İki Sayı Arası), Karekök Çarpma/Bölme."
       }
     },
     {
@@ -648,6 +1025,31 @@
         "puan": 218.35,
         "diff": 0.33,
         "note": "📈 Netini +0.33 artırdı (0D 0Y, 20 Boş)."
+      },
+      "intro1": {
+        "matD": 3,
+        "matY": 3,
+        "matB": 14,
+        "matNet": 2.0,
+        "fenNet": 0.67,
+        "turNet": 7.0,
+        "topNet": 31.67,
+        "puan": 274.85,
+        "yuzdelik": 49.17,
+        "subeSira": 3,
+        "okulSira": 21,
+        "diffMebi": 2.0,
+        "dogruKaz": [
+          "Karekök Toplama/Çıkarma",
+          "Karekök Çarpma/Bölme",
+          "Aralarında Asal Sayılar"
+        ],
+        "yanlisKaz": [
+          "Üslü Temel Kurallar",
+          "Bilimsel Gösterim",
+          "Karekök Tahmin (İki Sayı Arası)"
+        ],
+        "note": "🚀 BÜYÜK SIÇRAMA! MEBİ'ye göre netini +2.0 Net artırdı (3D 3Y)! ✅ Doğru: Karekök Toplama/Çıkarma, Karekök Çarpma/Bölme, Aralarında Asal Sayılar. ❌ Yanlış: Üslü Temel Kurallar, Bilimsel Gösterim, Karekök Tahmin (İki Sayı Arası)."
       }
     },
     {
@@ -682,6 +1084,27 @@
         "puan": 286.33,
         "diff": 3.0,
         "note": "🚀 SÜPER SIÇRAMA! İSEM'den +3.0 Net artışla 3.67 Nete çıktı (4D 1Y)!"
+      },
+      "intro1": {
+        "matD": 1,
+        "matY": 1,
+        "matB": 18,
+        "matNet": 0.67,
+        "fenNet": 5.0,
+        "turNet": 4.33,
+        "topNet": 19.33,
+        "puan": 253.26,
+        "yuzdelik": 59.8,
+        "subeSira": 11,
+        "okulSira": 33,
+        "diffMebi": -3.0,
+        "dogruKaz": [
+          "Üslü Temel Kurallar"
+        ],
+        "yanlisKaz": [
+          "Ondalık Çözümleme"
+        ],
+        "note": "👍 1D 1Y (18B = 0.67 Net). ✅ Doğru: Üslü Temel Kurallar. ❌ Yanlış: Ondalık Çözümleme."
       }
     },
     {
@@ -716,6 +1139,26 @@
         "puan": 253.24,
         "diff": 1.0,
         "note": "📈 Netini +1.0 artırdı (0D 0Y, 20 Boş)."
+      },
+      "intro1": {
+        "matD": 0,
+        "matY": 2,
+        "matB": 18,
+        "matNet": -0.67,
+        "fenNet": 8.0,
+        "turNet": 6.0,
+        "topNet": 23.67,
+        "puan": 267.85,
+        "yuzdelik": 52.6,
+        "subeSira": 4,
+        "okulSira": 24,
+        "diffMebi": -0.67,
+        "dogruKaz": [],
+        "yanlisKaz": [
+          "Karekök Toplama/Çıkarma",
+          "Tam Sayı Kuvvetleri"
+        ],
+        "note": "⚠️ 0 Doğru 2 Yanlış (-0.67 Net). ❌ Yanlış: Karekök Toplama/Çıkarma, Tam Sayı Kuvvetleri."
       }
     },
     {
@@ -750,6 +1193,23 @@
         "puan": 240.43,
         "diff": -1.0,
         "note": "🎯 SIFIR HATA! 1 Doğru 0 Yanlış! Boş bırakma taktiğini harika uyguladı!"
+      },
+      "intro1": {
+        "matD": 0,
+        "matY": 0,
+        "matB": 20,
+        "matNet": 0.0,
+        "fenNet": 6.0,
+        "turNet": 10.0,
+        "topNet": 32.33,
+        "puan": 289.33,
+        "yuzdelik": 42.72,
+        "subeSira": 1,
+        "okulSira": 17,
+        "diffMebi": -1.0,
+        "dogruKaz": [],
+        "yanlisKaz": [],
+        "note": "⏱️ SÜRE / TERCİH SORUNU! Puanı yüksek (289.33) ama Matematikte 20 soruyu da boş bırakmış (0D 0Y)!"
       }
     },
     {
@@ -784,6 +1244,28 @@
         "puan": 226.67,
         "diff": -3.0,
         "note": "⏱️ Matematikte tüm soruları (20B) boş bırakmış, kolay soru seçmeli."
+      },
+      "intro1": {
+        "matD": 2,
+        "matY": 1,
+        "matB": 17,
+        "matNet": 1.67,
+        "fenNet": 4.33,
+        "turNet": 0.33,
+        "topNet": 7.0,
+        "puan": 223.78,
+        "yuzdelik": 76.55,
+        "subeSira": 19,
+        "okulSira": 60,
+        "diffMebi": 1.67,
+        "dogruKaz": [
+          "a√b ve Kök İçine Alma",
+          "Aralarında Asal Sayılar"
+        ],
+        "yanlisKaz": [
+          "Karekök Toplama/Çıkarma"
+        ],
+        "note": "🚀 BÜYÜK SIÇRAMA! MEBİ'ye göre netini +1.67 Net artırdı (2D 1Y)! ✅ Doğru: a√b ve Kök İçine Alma, Aralarında Asal Sayılar. ❌ Yanlış: Karekök Toplama/Çıkarma."
       }
     },
     {
@@ -818,6 +1300,23 @@
         "puan": 280.01,
         "diff": 1.0,
         "note": "📈 Netini +1.0 artırdı (1D 1Y, 18 Boş)."
+      },
+      "intro1": {
+        "matD": 0,
+        "matY": 0,
+        "matB": 20,
+        "matNet": 0.0,
+        "fenNet": 4.0,
+        "turNet": 7.0,
+        "topNet": 20.33,
+        "puan": 257.6,
+        "yuzdelik": 57.65,
+        "subeSira": 9,
+        "okulSira": 30,
+        "diffMebi": -0.67,
+        "dogruKaz": [],
+        "yanlisKaz": [],
+        "note": "⏱️ SÜRE / TERCİH SORUNU! Puanı yüksek (257.6) ama Matematikte 20 soruyu da boş bırakmış (0D 0Y)!"
       }
     },
     {
@@ -852,6 +1351,36 @@
         "puan": 211.56,
         "diff": -2.67,
         "note": "⚠️ 3 Doğrusu var ama hâlâ 9 yanlış işaretlemiş. Yanlışları kesmeli!"
+      },
+      "intro1": {
+        "matD": 5,
+        "matY": 7,
+        "matB": 8,
+        "matNet": 2.67,
+        "fenNet": -1.0,
+        "turNet": 6.0,
+        "topNet": 26.0,
+        "puan": 261.74,
+        "yuzdelik": 55.43,
+        "subeSira": 7,
+        "okulSira": 28,
+        "diffMebi": 2.67,
+        "dogruKaz": [
+          "Karekök Toplama/Çıkarma",
+          "Karekök Çarpma/Bölme",
+          "a√b ve Kök İçine Alma",
+          "Aralarında Asal Sayılar",
+          "Ondalık Çözümleme"
+        ],
+        "yanlisKaz": [
+          "Üslü Temel Kurallar",
+          "Karekök Tahmin (İki Sayı Arası)",
+          "Karekök Çarpma/Bölme",
+          "Çarpanlar ve Katlar",
+          "Tam Sayı Kuvvetleri",
+          "10'un Kuvvetleri"
+        ],
+        "note": "👑 SINIF ZİRVESİ & SÜPER SIÇRAMA! MEBİ'den +2.67 Net artışla 2.67 Nete çıktı (5D 7Y)! ✅ Doğru: Karekök Toplama/Çıkarma, Karekök Çarpma/Bölme, a√b ve Kök İçine Alma, Aralarında Asal Sayılar, Ondalık Çözümleme. ❌ Yanlış: Üslü Temel Kurallar, Karekök Tahmin (İki Sayı Arası), Karekök Çarpma/Bölme."
       }
     },
     {
@@ -886,6 +1415,23 @@
         "puan": 202.78,
         "diff": 4.0,
         "note": "🌟 BÜYÜK GELİŞİM! Sallamayı azalttı ve netini +4.0 Net artırdı!"
+      },
+      "intro1": {
+        "matD": 0,
+        "matY": 0,
+        "matB": 20,
+        "matNet": 0.0,
+        "fenNet": 0.0,
+        "turNet": 0.0,
+        "topNet": 0.0,
+        "puan": 0.0,
+        "yuzdelik": 0.0,
+        "subeSira": 99,
+        "okulSira": 999,
+        "diffMebi": 0.0,
+        "dogruKaz": [],
+        "yanlisKaz": [],
+        "note": "Sınava Girmedi"
       }
     },
     {
@@ -920,6 +1466,23 @@
         "puan": 265.94,
         "diff": 2.67,
         "note": "🚀 SÜPER SIÇRAMA! İSEM'den +2.67 Net artışla 3.0 Nete çıktı (3D 0Y)!"
+      },
+      "intro1": {
+        "matD": 0,
+        "matY": 0,
+        "matB": 20,
+        "matNet": 0.0,
+        "fenNet": 0.0,
+        "turNet": -0.33,
+        "topNet": 11.0,
+        "puan": 215.09,
+        "yuzdelik": 81.75,
+        "subeSira": 21,
+        "okulSira": 69,
+        "diffMebi": -3.0,
+        "dogruKaz": [],
+        "yanlisKaz": [],
+        "note": "⏱️ Matematikte hiç kalem oynatmamış (20 Boş). Kolay karekök ve ondalık soruları seçmeli."
       }
     },
     {
@@ -954,6 +1517,31 @@
         "puan": 243.75,
         "diff": -0.33,
         "note": "👍 4D 4Y (12 Boş) - Sallamayı kontrol altına aldı."
+      },
+      "intro1": {
+        "matD": 2,
+        "matY": 5,
+        "matB": 13,
+        "matNet": 0.33,
+        "fenNet": 1.0,
+        "turNet": 4.0,
+        "topNet": 13.0,
+        "puan": 232.07,
+        "yuzdelik": 71.91,
+        "subeSira": 18,
+        "okulSira": 49,
+        "diffMebi": -2.34,
+        "dogruKaz": [
+          "Üslü Temel Kurallar",
+          "Ondalık Çözümleme"
+        ],
+        "yanlisKaz": [
+          "Karekök Toplama/Çıkarma",
+          "Bilimsel Gösterim",
+          "Karekök Tahmin (İki Sayı Arası)",
+          "Tam Sayı Kuvvetleri"
+        ],
+        "note": "👍 2D 5Y (13B = 0.33 Net). ✅ Doğru: Üslü Temel Kurallar, Ondalık Çözümleme. ❌ Yanlış: Karekök Toplama/Çıkarma, Bilimsel Gösterim, Karekök Tahmin (İki Sayı Arası)."
       }
     },
     {
@@ -988,6 +1576,23 @@
         "puan": 0.0,
         "diff": 0.0,
         "note": "Sınava Girmedi"
+      },
+      "intro1": {
+        "matD": 0,
+        "matY": 0,
+        "matB": 20,
+        "matNet": 0.0,
+        "fenNet": 0.0,
+        "turNet": 0.0,
+        "topNet": 0.0,
+        "puan": 0.0,
+        "yuzdelik": 0.0,
+        "subeSira": 99,
+        "okulSira": 999,
+        "diffMebi": 0.0,
+        "dogruKaz": [],
+        "yanlisKaz": [],
+        "note": "Sınava Girmedi"
       }
     },
     {
@@ -1021,6 +1626,23 @@
         "turNet": 0.0,
         "puan": 0.0,
         "diff": 0.0,
+        "note": "Sınava Girmedi"
+      },
+      "intro1": {
+        "matD": 0,
+        "matY": 0,
+        "matB": 20,
+        "matNet": 0.0,
+        "fenNet": 0.0,
+        "turNet": 0.0,
+        "topNet": 0.0,
+        "puan": 0.0,
+        "yuzdelik": 0.0,
+        "subeSira": 99,
+        "okulSira": 999,
+        "diffMebi": 0.0,
+        "dogruKaz": [],
+        "yanlisKaz": [],
         "note": "Sınava Girmedi"
       }
     }
