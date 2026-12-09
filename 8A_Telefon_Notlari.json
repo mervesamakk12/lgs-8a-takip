@@ -61,6 +61,18 @@
           "Tam Sayı Kuvvetleri"
         ],
         "note": "🌟 İSTİKRARLI BAŞARI! 3D 3Y (2.0 Net) ile üst grupta! ✅ Doğru: a√b ve Kök İçine Alma, Aralarında Asal Sayılar, Ondalık Çözümleme. ❌ Yanlış: Üslü Temel Kurallar, Karekök Tahmin (İki Sayı Arası), Tam Sayı Kuvvetleri."
+      },
+      "mebi2": {
+        "matD": 2,
+        "matY": 5,
+        "matB": 13,
+        "matNet": 0.33,
+        "fenNet": 8.0,
+        "turNet": 1.0,
+        "topNet": 21.0,
+        "puan": 255.46,
+        "diffPrev": -1.67,
+        "note": "📈 POZİTİF NET! 2D 5Y (+0.33 Net) — Kontrollü çözüm."
       }
     },
     {
@@ -112,6 +124,18 @@
         "dogruKaz": [],
         "yanlisKaz": [],
         "note": "Sınava Girmedi"
+      },
+      "mebi2": {
+        "matD": 1,
+        "matY": 3,
+        "matB": 16,
+        "matNet": 0.0,
+        "fenNet": 1.0,
+        "turNet": 5.67,
+        "topNet": 20.0,
+        "puan": 245.06,
+        "diffPrev": -1.0,
+        "note": "👍 1D 3Y (16B = +0.00 Net)."
       }
     },
     {
@@ -162,6 +186,18 @@
         "diffMebi": 0.0,
         "dogruKaz": [],
         "yanlisKaz": [],
+        "note": "Sınava Girmedi"
+      },
+      "mebi2": {
+        "matD": 0,
+        "matY": 0,
+        "matB": 20,
+        "matNet": 0.0,
+        "fenNet": 0.0,
+        "turNet": 0.0,
+        "topNet": 0.0,
+        "puan": 0.0,
+        "diffPrev": 0.0,
         "note": "Sınava Girmedi"
       }
     },
@@ -224,6 +260,18 @@
           "Ondalık Çözümleme"
         ],
         "note": "👍 3D 7Y (10B = 0.67 Net). ✅ Doğru: Üslü Temel Kurallar, Karekök Çarpma/Bölme. ❌ Yanlış: Bilimsel Gösterim, Karekök Tahmin (İki Sayı Arası), Çarpanlar ve Katlar."
+      },
+      "mebi2": {
+        "matD": 2,
+        "matY": 11,
+        "matB": 7,
+        "matNet": -1.67,
+        "fenNet": 2.33,
+        "turNet": 1.33,
+        "topNet": 10.33,
+        "puan": 217.0,
+        "diffPrev": -2.34,
+        "note": "⚠️ 2D 11Y (-1.67 Net) — 11 yanlış neti aşağı çekmiş, sallamayı kesmeli!"
       }
     },
     {
@@ -277,6 +325,18 @@
           "Çarpanlar ve Katlar"
         ],
         "note": "⚠️ 0 Doğru 1 Yanlış (-0.33 Net). ❌ Yanlış: Çarpanlar ve Katlar."
+      },
+      "mebi2": {
+        "matD": 2,
+        "matY": 7,
+        "matB": 11,
+        "matNet": -0.33,
+        "fenNet": 7.67,
+        "turNet": 5.0,
+        "topNet": 25.0,
+        "puan": 266.88,
+        "diffPrev": 0.0,
+        "note": "⚠️ 2D 7Y (-0.33 Net) — 7 yanlış neti aşağı çekmiş, sallamayı kesmeli!"
       }
     },
     {
@@ -328,6 +388,18 @@
         "dogruKaz": [],
         "yanlisKaz": [],
         "note": "Sınava Girmedi"
+      },
+      "mebi2": {
+        "matD": 1,
+        "matY": 9,
+        "matB": 10,
+        "matNet": -2.0,
+        "fenNet": 0.0,
+        "turNet": 1.67,
+        "topNet": -2.33,
+        "puan": 189.62,
+        "diffPrev": -3.33,
+        "note": "⚠️ 1D 9Y (-2.00 Net) — 9 yanlış neti aşağı çekmiş, sallamayı kesmeli!"
       }
     },
     {
@@ -378,6 +450,18 @@
         "diffMebi": 0.0,
         "dogruKaz": [],
         "yanlisKaz": [],
+        "note": "Sınava Girmedi"
+      },
+      "mebi2": {
+        "matD": 0,
+        "matY": 0,
+        "matB": 20,
+        "matNet": 0.0,
+        "fenNet": 0.0,
+        "turNet": 0.0,
+        "topNet": 0.0,
+        "puan": 0.0,
+        "diffPrev": 0.0,
         "note": "Sınava Girmedi"
       }
     },
@@ -430,6 +514,18 @@
         "dogruKaz": [],
         "yanlisKaz": [],
         "note": "⏱️ SÜRE / TERCİH SORUNU! Puanı yüksek (246.67) ama Matematikte 20 soruyu da boş bırakmış (0D 0Y)!"
+      },
+      "mebi2": {
+        "matD": 0,
+        "matY": 1,
+        "matB": 19,
+        "matNet": -0.33,
+        "fenNet": -0.67,
+        "turNet": 3.67,
+        "topNet": 16.0,
+        "puan": 230.17,
+        "diffPrev": -0.33,
+        "note": "👍 0D 1Y (19B = -0.33 Net)."
       }
     },
     {
@@ -489,6 +585,18 @@
           "Karekök Tahmin (İki Sayı Arası)"
         ],
         "note": "🚀 BÜYÜK SIÇRAMA! MEBİ'ye göre netini +3.0 Net artırdı (3D 3Y)! ✅ Doğru: Karekök Toplama/Çıkarma, Karekök Çarpma/Bölme, Aralarında Asal Sayılar. ❌ Yanlış: Üslü Temel Kurallar, Bilimsel Gösterim, Karekök Tahmin (İki Sayı Arası)."
+      },
+      "mebi2": {
+        "matD": 0,
+        "matY": 6,
+        "matB": 14,
+        "matNet": -2.0,
+        "fenNet": 3.0,
+        "turNet": 5.67,
+        "topNet": 14.34,
+        "puan": 233.44,
+        "diffPrev": -4.0,
+        "note": "⚠️ 0D 6Y (-2.00 Net) — 6 yanlış neti aşağı çekmiş, sallamayı kesmeli!"
       }
     },
     {
@@ -546,6 +654,18 @@
           "Tam Sayı Kuvvetleri"
         ],
         "note": "⚠️ 0 Doğru 5 Yanlış (-1.67 Net). ❌ Yanlış: Karekök Toplama/Çıkarma, Üslü Temel Kurallar, Bilimsel Gösterim."
+      },
+      "mebi2": {
+        "matD": 0,
+        "matY": 0,
+        "matB": 20,
+        "matNet": 0.0,
+        "fenNet": 0.0,
+        "turNet": 4.0,
+        "topNet": 15.34,
+        "puan": 232.03,
+        "diffPrev": 1.67,
+        "note": "⏱️ Matematikte tüm soruları (20B) boş bırakmış (Puan: 232.0). Kolay soru seçmeli!"
       }
     },
     {
@@ -607,6 +727,18 @@
           "Ondalık Çözümleme"
         ],
         "note": "👑 SINIF ZİRVESİ & SÜPER SIÇRAMA! MEBİ'den +0.67 Net artışla 2.67 Nete çıktı (4D 4Y)! ✅ Doğru: Bilimsel Gösterim, Karekök Çarpma/Bölme, Çarpanlar ve Katlar, a√b ve Kök İçine Alma. ❌ Yanlış: Karekök Tahmin (İki Sayı Arası), Tam Sayı Kuvvetleri, Aralarında Asal Sayılar."
+      },
+      "mebi2": {
+        "matD": 2,
+        "matY": 2,
+        "matB": 16,
+        "matNet": 1.33,
+        "fenNet": 6.67,
+        "turNet": -1.33,
+        "topNet": 16.67,
+        "puan": 242.83,
+        "diffPrev": -1.34,
+        "note": "🌟 ÜST GRUPTA! 2D 2Y (+1.33 Net) — MEBİ 2 zorluğunda pozitif net!"
       }
     },
     {
@@ -658,6 +790,18 @@
         "dogruKaz": [],
         "yanlisKaz": [],
         "note": "Sınava Girmedi"
+      },
+      "mebi2": {
+        "matD": 2,
+        "matY": 5,
+        "matB": 13,
+        "matNet": 0.33,
+        "fenNet": 1.0,
+        "turNet": 2.33,
+        "topNet": 15.99,
+        "puan": 233.64,
+        "diffPrev": -0.34,
+        "note": "📈 POZİTİF NET! 2D 5Y (+0.33 Net) — Kontrollü çözüm."
       }
     },
     {
@@ -711,6 +855,18 @@
           "Bilimsel Gösterim"
         ],
         "note": "⚠️ 0 Doğru 1 Yanlış (-0.33 Net). ❌ Yanlış: Bilimsel Gösterim."
+      },
+      "mebi2": {
+        "matD": 1,
+        "matY": 5,
+        "matB": 14,
+        "matNet": -0.67,
+        "fenNet": 5.0,
+        "turNet": 8.67,
+        "topNet": 23.33,
+        "puan": 263.91,
+        "diffPrev": -0.34,
+        "note": "👍 1D 5Y (14B = -0.67 Net)."
       }
     },
     {
@@ -764,6 +920,18 @@
           "Üslü Temel Kurallar"
         ],
         "note": "⚠️ 0 Doğru 1 Yanlış (-0.33 Net). ❌ Yanlış: Üslü Temel Kurallar."
+      },
+      "mebi2": {
+        "matD": 0,
+        "matY": 0,
+        "matB": 20,
+        "matNet": 0.0,
+        "fenNet": 0.0,
+        "turNet": 0.0,
+        "topNet": 0.0,
+        "puan": 0.0,
+        "diffPrev": 0.0,
+        "note": "Sınava Girmedi"
       }
     },
     {
@@ -817,6 +985,18 @@
           "Çarpanlar ve Katlar"
         ],
         "note": "⚠️ 0 Doğru 1 Yanlış (-0.33 Net). ❌ Yanlış: Çarpanlar ve Katlar."
+      },
+      "mebi2": {
+        "matD": 3,
+        "matY": 6,
+        "matB": 11,
+        "matNet": 1.0,
+        "fenNet": 0.33,
+        "turNet": 2.33,
+        "topNet": 12.32,
+        "puan": 227.12,
+        "diffPrev": 1.33,
+        "note": "🌟 ÜST GRUPTA! 3D 6Y (+1.00 Net) — MEBİ 2 zorluğunda pozitif net!"
       }
     },
     {
@@ -870,6 +1050,18 @@
           "Ondalık Çözümleme"
         ],
         "note": "⚠️ 0 Doğru 1 Yanlış (-0.33 Net). ❌ Yanlış: Ondalık Çözümleme."
+      },
+      "mebi2": {
+        "matD": 1,
+        "matY": 1,
+        "matB": 18,
+        "matNet": 0.67,
+        "fenNet": 4.0,
+        "turNet": 4.33,
+        "topNet": 13.0,
+        "puan": 239.43,
+        "diffPrev": 1.0,
+        "note": "📈 POZİTİF NET! 1D 1Y (+0.67 Net) — Kontrollü çözüm."
       }
     },
     {
@@ -933,6 +1125,18 @@
           "Tam Sayı Kuvvetleri"
         ],
         "note": "🌟 İSTİKRARLI BAŞARI! 5D 8Y (2.33 Net) ile üst grupta! ✅ Doğru: Karekök Toplama/Çıkarma, Karekök Çarpma/Bölme, Aralarında Asal Sayılar, Ondalık Çözümleme. ❌ Yanlış: Üslü Temel Kurallar, Bilimsel Gösterim, Karekök Tahmin (İki Sayı Arası)."
+      },
+      "mebi2": {
+        "matD": 1,
+        "matY": 7,
+        "matB": 12,
+        "matNet": -1.33,
+        "fenNet": 5.33,
+        "turNet": 2.67,
+        "topNet": 18.67,
+        "puan": 243.0,
+        "diffPrev": -3.66,
+        "note": "⚠️ 1D 7Y (-1.33 Net) — 7 yanlış neti aşağı çekmiş, sallamayı kesmeli!"
       }
     },
     {
@@ -991,6 +1195,18 @@
           "Karekök Çarpma/Bölme"
         ],
         "note": "🚀 BÜYÜK SIÇRAMA! MEBİ'ye göre netini +1.67 Net artırdı (2D 3Y)! ✅ Doğru: Karekök Toplama/Çıkarma, Üslü Temel Kurallar. ❌ Yanlış: Bilimsel Gösterim, Karekök Tahmin (İki Sayı Arası), Karekök Çarpma/Bölme."
+      },
+      "mebi2": {
+        "matD": 1,
+        "matY": 6,
+        "matB": 13,
+        "matNet": -1.0,
+        "fenNet": 1.67,
+        "turNet": 10.0,
+        "topNet": 19.67,
+        "puan": 251.45,
+        "diffPrev": -2.0,
+        "note": "⚠️ 1D 6Y (-1.00 Net) — 6 yanlış neti aşağı çekmiş, sallamayı kesmeli!"
       }
     },
     {
@@ -1050,6 +1266,18 @@
           "Karekök Tahmin (İki Sayı Arası)"
         ],
         "note": "🚀 BÜYÜK SIÇRAMA! MEBİ'ye göre netini +2.0 Net artırdı (3D 3Y)! ✅ Doğru: Karekök Toplama/Çıkarma, Karekök Çarpma/Bölme, Aralarında Asal Sayılar. ❌ Yanlış: Üslü Temel Kurallar, Bilimsel Gösterim, Karekök Tahmin (İki Sayı Arası)."
+      },
+      "mebi2": {
+        "matD": 1,
+        "matY": 4,
+        "matB": 15,
+        "matNet": -0.33,
+        "fenNet": 4.33,
+        "turNet": 7.0,
+        "topNet": 22.67,
+        "puan": 259.36,
+        "diffPrev": -2.33,
+        "note": "👍 1D 4Y (15B = -0.33 Net)."
       }
     },
     {
@@ -1105,6 +1333,18 @@
           "Ondalık Çözümleme"
         ],
         "note": "👍 1D 1Y (18B = 0.67 Net). ✅ Doğru: Üslü Temel Kurallar. ❌ Yanlış: Ondalık Çözümleme."
+      },
+      "mebi2": {
+        "matD": 2,
+        "matY": 0,
+        "matB": 18,
+        "matNet": 2.0,
+        "fenNet": 3.33,
+        "turNet": 2.0,
+        "topNet": 14.99,
+        "puan": 240.22,
+        "diffPrev": 1.33,
+        "note": "👑 SIFIR HATA LİDERİ! 2D 0Y (+2.00 Net) — Boş bırakma disiplini harika!"
       }
     },
     {
@@ -1159,6 +1399,18 @@
           "Tam Sayı Kuvvetleri"
         ],
         "note": "⚠️ 0 Doğru 2 Yanlış (-0.67 Net). ❌ Yanlış: Karekök Toplama/Çıkarma, Tam Sayı Kuvvetleri."
+      },
+      "mebi2": {
+        "matD": 0,
+        "matY": 0,
+        "matB": 20,
+        "matNet": 0.0,
+        "fenNet": 0.0,
+        "turNet": 0.0,
+        "topNet": 0.0,
+        "puan": 0.0,
+        "diffPrev": 0.0,
+        "note": "Sınava Girmedi"
       }
     },
     {
@@ -1210,6 +1462,18 @@
         "dogruKaz": [],
         "yanlisKaz": [],
         "note": "⏱️ SÜRE / TERCİH SORUNU! Puanı yüksek (289.33) ama Matematikte 20 soruyu da boş bırakmış (0D 0Y)!"
+      },
+      "mebi2": {
+        "matD": 0,
+        "matY": 0,
+        "matB": 20,
+        "matNet": 0.0,
+        "fenNet": 0.0,
+        "turNet": 7.67,
+        "topNet": 17.67,
+        "puan": 242.36,
+        "diffPrev": 0.0,
+        "note": "⏱️ Matematikte tüm soruları (20B) boş bırakmış (Puan: 242.4). Kolay soru seçmeli!"
       }
     },
     {
@@ -1266,6 +1530,18 @@
           "Karekök Toplama/Çıkarma"
         ],
         "note": "🚀 BÜYÜK SIÇRAMA! MEBİ'ye göre netini +1.67 Net artırdı (2D 1Y)! ✅ Doğru: a√b ve Kök İçine Alma, Aralarında Asal Sayılar. ❌ Yanlış: Karekök Toplama/Çıkarma."
+      },
+      "mebi2": {
+        "matD": 0,
+        "matY": 0,
+        "matB": 20,
+        "matNet": 0.0,
+        "fenNet": 4.0,
+        "turNet": 3.33,
+        "topNet": 19.33,
+        "puan": 246.18,
+        "diffPrev": -1.67,
+        "note": "⏱️ Matematikte tüm soruları (20B) boş bırakmış (Puan: 246.2). Kolay soru seçmeli!"
       }
     },
     {
@@ -1317,6 +1593,18 @@
         "dogruKaz": [],
         "yanlisKaz": [],
         "note": "⏱️ SÜRE / TERCİH SORUNU! Puanı yüksek (257.6) ama Matematikte 20 soruyu da boş bırakmış (0D 0Y)!"
+      },
+      "mebi2": {
+        "matD": 0,
+        "matY": 1,
+        "matB": 19,
+        "matNet": -0.33,
+        "fenNet": 1.67,
+        "turNet": 4.67,
+        "topNet": 19.35,
+        "puan": 242.9,
+        "diffPrev": -0.33,
+        "note": "👍 0D 1Y (19B = -0.33 Net)."
       }
     },
     {
@@ -1381,6 +1669,18 @@
           "10'un Kuvvetleri"
         ],
         "note": "👑 SINIF ZİRVESİ & SÜPER SIÇRAMA! MEBİ'den +2.67 Net artışla 2.67 Nete çıktı (5D 7Y)! ✅ Doğru: Karekök Toplama/Çıkarma, Karekök Çarpma/Bölme, a√b ve Kök İçine Alma, Aralarında Asal Sayılar, Ondalık Çözümleme. ❌ Yanlış: Üslü Temel Kurallar, Karekök Tahmin (İki Sayı Arası), Karekök Çarpma/Bölme."
+      },
+      "mebi2": {
+        "matD": 1,
+        "matY": 8,
+        "matB": 11,
+        "matNet": -1.67,
+        "fenNet": 2.0,
+        "turNet": 7.0,
+        "topNet": 21.66,
+        "puan": 247.11,
+        "diffPrev": -4.34,
+        "note": "⚠️ 1D 8Y (-1.67 Net) — 8 yanlış neti aşağı çekmiş, sallamayı kesmeli!"
       }
     },
     {
@@ -1432,6 +1732,18 @@
         "dogruKaz": [],
         "yanlisKaz": [],
         "note": "Sınava Girmedi"
+      },
+      "mebi2": {
+        "matD": 0,
+        "matY": 0,
+        "matB": 20,
+        "matNet": 0.0,
+        "fenNet": 6.33,
+        "turNet": 4.0,
+        "topNet": 14.66,
+        "puan": 244.96,
+        "diffPrev": -1.67,
+        "note": "⏱️ Matematikte tüm soruları (20B) boş bırakmış (Puan: 245.0). Kolay soru seçmeli!"
       }
     },
     {
@@ -1483,6 +1795,18 @@
         "dogruKaz": [],
         "yanlisKaz": [],
         "note": "⏱️ Matematikte hiç kalem oynatmamış (20 Boş). Kolay karekök ve ondalık soruları seçmeli."
+      },
+      "mebi2": {
+        "matD": 1,
+        "matY": 0,
+        "matB": 19,
+        "matNet": 1.0,
+        "fenNet": 1.67,
+        "turNet": 3.67,
+        "topNet": 8.01,
+        "puan": 224.28,
+        "diffPrev": 1.0,
+        "note": "🌟 ÜST GRUPTA! 1D 0Y (+1.00 Net) — MEBİ 2 zorluğunda pozitif net!"
       }
     },
     {
@@ -1542,6 +1866,18 @@
           "Tam Sayı Kuvvetleri"
         ],
         "note": "👍 2D 5Y (13B = 0.33 Net). ✅ Doğru: Üslü Temel Kurallar, Ondalık Çözümleme. ❌ Yanlış: Karekök Toplama/Çıkarma, Bilimsel Gösterim, Karekök Tahmin (İki Sayı Arası)."
+      },
+      "mebi2": {
+        "matD": 1,
+        "matY": 9,
+        "matB": 10,
+        "matNet": -2.0,
+        "fenNet": 3.33,
+        "turNet": 3.67,
+        "topNet": 13.33,
+        "puan": 228.82,
+        "diffPrev": -2.33,
+        "note": "⚠️ 1D 9Y (-2.00 Net) — 9 yanlış neti aşağı çekmiş, sallamayı kesmeli!"
       }
     },
     {
@@ -1593,6 +1929,18 @@
         "dogruKaz": [],
         "yanlisKaz": [],
         "note": "Sınava Girmedi"
+      },
+      "mebi2": {
+        "matD": 0,
+        "matY": 0,
+        "matB": 20,
+        "matNet": 0.0,
+        "fenNet": 0.0,
+        "turNet": 0.0,
+        "topNet": 0.0,
+        "puan": 0.0,
+        "diffPrev": 0.0,
+        "note": "Sınava Girmedi"
       }
     },
     {
@@ -1643,6 +1991,18 @@
         "diffMebi": 0.0,
         "dogruKaz": [],
         "yanlisKaz": [],
+        "note": "Sınava Girmedi"
+      },
+      "mebi2": {
+        "matD": 0,
+        "matY": 0,
+        "matB": 20,
+        "matNet": 0.0,
+        "fenNet": 0.0,
+        "turNet": 0.0,
+        "topNet": 0.0,
+        "puan": 0.0,
+        "diffPrev": 0.0,
         "note": "Sınava Girmedi"
       }
     }
